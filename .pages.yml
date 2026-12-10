@@ -6,7 +6,7 @@ content:
   - name: sectors
     label: القطاعات
     type: file
-    path: data/sectors.json
+    path: sectors.json
     format: json
     fields:
       - name: sectors
@@ -26,7 +26,7 @@ content:
   - name: details
     label: تفاصيل الدورات
     type: file
-    path: data/details.json
+    path: details.json
     format: json
     fields:
       - name: courses

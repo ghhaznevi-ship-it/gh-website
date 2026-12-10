@@ -115,7 +115,7 @@ footer b{color:#fff}
 <script>
 (async()=>{
 const J=async p=>{try{const r=await fetch(p,{cache:'no-cache'});return r.ok?await r.json():null}catch(_){return null}};
-const [SJ,DJ]=await Promise.all([J('data/sectors.json'),J('data/details.json')]);
+const [SJ,DJ]=await Promise.all([J('sectors.json'),J('details.json')]);
 window.GH_SECTORS=((SJ&&SJ.sectors)||[]).map(s=>({id:s.id,name:s.name,home:!!s.home,d:s.description||'',area:s.area||s.name,cats:s.cats||[],q:s.search||'',scene:s.scene||'gov',img:s.image||''}));
 window.GH_DETAILS=Object.fromEntries(((DJ&&DJ.courses)||[]).map(c=>[c.name,c]));
 const $=id=>document.getElementById(id);
