@@ -30,6 +30,15 @@ a{color:inherit}
 .btn.g{border-color:currentColor;background:transparent}
 :focus-visible{outline:3px solid var(--flare);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.b3{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 20px;border-radius:10px;font:700 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s;border:0}
+.b3 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.b3.gold{background:linear-gradient(180deg,#f3d77e,#e4bd51 55%,#c99c2c);color:#282446;box-shadow:0 5px 0 #9c7718,0 10px 18px #0006,inset 0 1px 0 #fff8}
+.b3.glass{background:linear-gradient(180deg,#ffffff2e,#ffffff12);color:#fff;box-shadow:0 5px 0 #0000004d,0 10px 18px #0005,inset 0 1px 0 #ffffff55;border:1px solid #ffffff40;backdrop-filter:blur(6px)}
+.b3.navy{background:linear-gradient(180deg,#3d3870,#282446 60%,#1c1934);color:#f3d77e;box-shadow:0 4px 0 #0f0d22,0 8px 14px #28244640,inset 0 1px 0 #ffffff30;min-height:42px;padding:0 16px;font-size:15px}
+.b3:hover{transform:translateY(-2px)}.b3.gold:hover{box-shadow:0 7px 0 #9c7718,0 14px 22px #0006,inset 0 1px 0 #fff8}
+.b3:active{transform:translateY(4px)}.b3.gold:active{box-shadow:0 1px 0 #9c7718,0 4px 8px #0005}.b3.glass:active,.b3.navy:active{box-shadow:0 1px 0 #0000004d}
+.tc .b3{align-self:flex-start;margin-top:auto}.tc span:not(.b3){flex:none;margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -119,7 +128,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .spec .kick{display:inline-block;color:var(--flare);font-weight:700;letter-spacing:1px;font-size:13px;border:1px solid #e4bd5166;border-radius:20px;padding:4px 12px;margin-bottom:12px;direction:ltr}
 .sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
 .sc{position:relative;display:flex;flex-direction:column;min-height:330px;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid #ffffff1f;transition:transform .2s}
-.sc:hover{transform:translateY(-4px)}.sc:hover .go{background:var(--flare);color:#282446}
+.sc:hover{transform:translateY(-4px)}.sc .go2{margin-top:14px;min-height:42px;padding:0 16px;font-size:15px}
 .sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.85)}
 .sc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#14122af7 30%,#14122a99 65%,#14122a33)}
 .sc .bd{margin-top:auto;padding:18px}
@@ -136,10 +145,10 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <h2>برامج نوعية للأمن والسلامة</h2>
     <p class="lede">برامج ميدانية متخصصة نقدّمها مع مراكز تدريب متخصصة في تركيا، للجهات الأمنية وفرق الطوارئ والأمن الصناعي.</p>
     <div class="sg">
-      <a class="sc" href="topic.html#tccc"><img src="img-tccc.webp" alt="" loading="lazy"><span class="nm">01</span><div class="bd"><span class="tg2">TCCC</span><h3>الإسعاف التكتيكي في الميدان</h3><p>إنقاذ الأرواح في الدقائق الأولى، حين يكون الخطر ما زال قائمًا: إيقاف النزيف، ومجرى الهواء، والإخلاء.</p><span class="go">اقرأ الشرح ←</span></div></a>
-      <a class="sc" href="topic.html#eod"><img src="img-eod.webp" alt="" loading="lazy"><span class="nm">02</span><div class="bd"><span class="tg2">EOD</span><h3>التعامل مع الأجسام المشبوهة والمتفجرات</h3><p>توعية للعاملين في المنشآت الحيوية، وتأهيل متقدم لفنيي الجهات المختصة.</p><span class="go">اقرأ الشرح ←</span></div></a>
-      <a class="sc" href="programs.html#crime"><img src="img-crime.webp" alt="" loading="lazy"><span class="nm">03</span><div class="bd"><span class="tg2">CRIME SCENE</span><h3>التحقيق في مسرح الجريمة</h3><p>إدارة مسرح الجريمة وفق المعايير الدولية، وجمع الأدلة وتوثيقها بتقنيات جنائية متقدمة.</p><span class="go">تفاصيل البرنامج ←</span></div></a>
-      <a class="sc" href="topic.html#fire"><img src="img-hsse.webp" alt="" loading="lazy"><span class="nm">04</span><div class="bd"><span class="tg2">FIRE &amp; EMERGENCY</span><h3>مكافحة الحريق والتمرين العملي</h3><p>من استخدام الطفايات وتمارين الإخلاء إلى حرائق المنشآت النفطية وإعداد مدربي السلامة من الحرائق.</p><span class="go">اقرأ الشرح ←</span></div></a>
+      <a class="sc" href="topic.html#tccc"><img src="img-tccc.webp" alt="" loading="lazy"><span class="nm">01</span><div class="bd"><span class="tg2">TCCC</span><h3>الإسعاف التكتيكي في الميدان</h3><p>إنقاذ الأرواح في الدقائق الأولى، حين يكون الخطر ما زال قائمًا: إيقاف النزيف، ومجرى الهواء، والإخلاء.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+      <a class="sc" href="topic.html#eod"><img src="img-eod.webp" alt="" loading="lazy"><span class="nm">02</span><div class="bd"><span class="tg2">EOD</span><h3>التعامل مع الأجسام المشبوهة والمتفجرات</h3><p>توعية للعاملين في المنشآت الحيوية، وتأهيل متقدم لفنيي الجهات المختصة.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+      <a class="sc" href="programs.html#crime"><img src="img-crime.webp" alt="" loading="lazy"><span class="nm">03</span><div class="bd"><span class="tg2">CRIME SCENE</span><h3>التحقيق في مسرح الجريمة</h3><p>إدارة مسرح الجريمة وفق المعايير الدولية، وجمع الأدلة وتوثيقها بتقنيات جنائية متقدمة.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+      <a class="sc" href="topic.html#fire"><img src="img-hsse.webp" alt="" loading="lazy"><span class="nm">04</span><div class="bd"><span class="tg2">FIRE &amp; EMERGENCY</span><h3>مكافحة الحريق والتمرين العملي</h3><p>من استخدام الطفايات وتمارين الإخلاء إلى حرائق المنشآت النفطية وإعداد مدربي السلامة من الحرائق.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
     </div>
   </div>
 </section>
@@ -444,7 +453,7 @@ const slides=[
  ['quality','الجودة والبنية التحتية للجودة','منظومة تبني الثقة في المنتج الوطني','الاعتماد نحو الاعتراف الدولي، وإعداد المقيّمين والمفتشين والمدققين، والمختبرات والمعايرة، والمواصفات وعلامة الجودة.','quality','quality','اقرأ الشرح'],
  ['power','الكهرباء والطاقة','كوادر جاهزة لتشغيل الشبكات والمحطات وصيانتها','تدريب فني وإشرافي في التوليد والنقل والتوزيع، والسلامة الكهربائية والاعتمادية، ودبلومات مهنية في الكهرباء.','power','',''],
  ['bank','المصارف والمال','تطوير الكفاءات المصرفية والامتثال والتحول الرقمي','برامج في إدارة المخاطر ومكافحة غسل الأموال والصيرفة الإسلامية وخدمة العملاء والخدمات الرقمية للمصارف.','bank','','']];
-$('slides').innerHTML=slides.map(([k,sm,t,p,f,tp,tl],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${tp?`<a class="btn p" href="topic.html#${tp}">${tl}</a><a class="btn g" href="sector.html#${f}">الدورات</a>`:`<a class="btn p" href="sector.html#${f}">استعرض الدورات</a>`}<a class="btn g" href="#contact">اطلب عرضًا</a></div></div><div class="pic"><img src="img-${k}.webp" alt="${sm}" width="1600" height="1200"${n?' loading="lazy"':''}></div></div>`).join('');
+$('slides').innerHTML=slides.map(([k,sm,t,p,f,tp,tl],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${tp?`<a class="b3 gold" href="topic.html#${tp}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</a>`:''}<a class="b3 ${tp?'glass':'gold'}" href="sector.html#${f}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>الدورات</a><a class="b3 glass" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7 2.5 2.5 7z"/><path d="M10 13l11-10"/></svg>اطلب عرضًا</a></div></div><div class="pic"><img src="img-${k}.webp" alt="${sm}" width="1600" height="1200"${n?' loading="lazy"':''}></div></div>`).join('');
 const sl=$('slides'),items=[...sl.children];let cur=0,timer;
 $('dots').innerHTML=items.map((_,n)=>`<button aria-label="الشريحة ${n+1}"></button>`).join('');
 const dots=[...$('dots').children];
@@ -455,13 +464,13 @@ items.forEach(x=>io.observe(x));mark();
 dots.forEach((d,n)=>d.addEventListener('click',()=>{go(n);stop()}));
 $('next').addEventListener('click',()=>{go(cur+1);stop()});$('prev').addEventListener('click',()=>{go(cur-1);stop()});
 sl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(cur+1);stop()}if(e.key==='ArrowRight'){go(cur-1);stop()}});
-const start=()=>{if(!reduce){clearInterval(timer);timer=setInterval(()=>{const r=sl.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)go(cur+1)},6500)}};
-const stop=()=>clearInterval(timer);
-const hero=$('top');hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',start);sl.addEventListener('touchstart',stop,{passive:true});start();
+let rs;const start=()=>{clearInterval(timer);timer=setInterval(()=>{if(document.hidden)return;const r=sl.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)go(cur+1)},6000)};
+const stop=()=>{clearInterval(timer);clearTimeout(rs);rs=setTimeout(start,9000)};
+sl.addEventListener('touchstart',stop,{passive:true});start();
 
 
 const TP=window.GH_TOPICS||{};
-$('tg').innerHTML=['security','hse','applied','fire','digital','quality'].filter(k=>TP[k]).map((k,i)=>`<a class="tc${i<2?' big':''}" href="topic.html#${k}"><img src="${TP[k].img}" alt="" loading="lazy" width="1600" height="1000"><div><b>${TP[k].name}</b><span>${TP[k].lead}</span><em>اقرأ الشرح ←</em></div></a>`).join('');
+$('tg').innerHTML=['security','hse','applied','fire','digital','quality'].filter(k=>TP[k]).map((k,i)=>`<a class="tc${i<2?' big':''}" href="topic.html#${k}"><img src="${TP[k].img}" alt="" loading="lazy" width="1600" height="1000"><div><b>${TP[k].name}</b><span>${TP[k].lead}</span><span class="b3 navy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>`).join('');
 const SEC=window.GH_SECTORS||[];const AN={};(window.GH_AREAS||[]).forEach(x=>AN[x.s]=x.n);
 const tile=x=>`<a class="tile" href="sector.html#${x.id}"><div class="ph">${scene(x.scene)}<img src="${x.img||`images/sectors/${x.id}.jpg`}" alt="" loading="lazy" onerror="this.remove()"></div>${AN[x.area]?`<span class="n">${AN[x.area]} دورة</span>`:''}<div class="tx"><h3>${x.name}</h3><p>${x.d}</p></div></a>`;
 $('tiles').innerHTML=SEC.filter(x=>x.home).map(tile).join('');
