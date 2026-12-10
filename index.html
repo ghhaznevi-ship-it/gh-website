@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GH Group | جي إتش جروب</title>
+<meta name="claude:search" content="موقع شركة جي إتش جروب للتدريب والتطوير والتخطيط والاستشارات، بالعربية. سلايدات للقطاعات، وبطاقات قطاعات بصور وشرح، وبرامج مميزة مثل Oracle والأمن السيبراني، وبحث عن الدورات، ونموذج طلب عرض. ألوان كحلي وذهبي مع رسومات صناعية.">
+<meta name="description" content="GH Group — التحديث التكنولوجي والتطوير المؤسسي وبناء القدرات لقطاع النفط والطاقة والمؤسسات في ليبيا والمنطقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, confident, industrial — a serious partner for state oil & energy bodies
+   IDEA: an engineering plant drawing — blueprint lines, numbered tags, pipe runs
+   PICTURE: a layered refinery skyline at dusk with a live flare, drawn in SVG
+   COLOUR and TYPE: crude charcoal, steel blue, flare orange; Noto Kufi Arabic titles + IBM Plex Sans Arabic
+   LAYOUT: dark hero band, white working sections ruled like a drawing sheet, dark footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--steel:light-dark(#3a3570,#c9c3f0);--flare:#e4bd51;--crude:#282446}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.3;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font:600 16px "IBM Plex Sans Arabic",sans-serif}
+.btn.p{background:var(--flare);color:#282446}.btn.p:hover{background:#d4a93a}
+.btn.g{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--flare);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.mark{width:44px;height:44px;display:block}
+.logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
+.links{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:15px;padding:8px 10px;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}
+.lang{display:flex;gap:6px;font-size:13px;direction:ltr}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
+.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
+@media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}}
+</style>
+<header>
+  <nav class="nav" aria-label="القائمة الرئيسية">
+    <a class="logo" href="#top"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
+    <div class="links" id="links">
+      <a href="#sectors">القطاعات</a><a href="#areas">مجالات التدريب</a><a href="#featured">برامج مميزة</a><a href="#search">ابحث عن دورة</a><a href="#about">من نحن</a><a href="#method">منهجنا</a><a href="#academic">الدراسات العليا</a><a href="#contact">تواصل معنا</a>
+    </div>
+    <div class="lang"><a href="index.html" aria-current="true">ع</a><a href="en.html">EN</a><a href="tr.html">TR</a></div>
+  </nav>
+</header>
+
+<style>
+.hero{background:var(--crude);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(32px,5vw,64px) max(5vw,16px) 72px;max-width:100%}
+.slide .tx{max-width:560px;justify-self:end;width:100%}
+.slide small{display:inline-block;color:var(--flare);font-weight:600;font-size:15px;margin-bottom:10px}
+.slide h1,.slide h2{font-size:clamp(28px,4vw,46px);line-height:1.3}
+.slide p{color:#cfcbe3;font-size:17.5px;margin:16px 0 24px}
+.slide .pic{border-radius:8px;overflow:hidden;box-shadow:0 20px 50px #0006;max-width:640px;width:100%}
+.slide .pic svg{display:block;width:100%;height:auto}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.g{color:#fff}
+.ctl{position:absolute;bottom:18px;inset-inline:0;display:flex;justify-content:center;align-items:center;gap:14px}
+.ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}
+.dots{display:flex;gap:6px}.dots button{width:28px;height:6px;border-radius:3px;border:0;padding:0;background:#ffffff40;min-height:0}
+.dots button[aria-current=true]{background:var(--flare)}
+.facts{border-top:1px solid #ffffff1f;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1240px;margin:0 auto}
+.facts div{padding:20px 16px;border-inline-start:1px solid #ffffff1f}.facts div:first-child{border:0}
+.facts b{display:block;font:800 26px "Noto Kufi Arabic",sans-serif;color:var(--flare)}.facts span{font-size:14px;color:#c3bfd8}
+.flame{transform-origin:50% 100%;animation:fl 2.6s ease-in-out infinite}@keyframes fl{50%{transform:scaleY(1.12) scaleX(.94)}}
+@media(max-width:860px){.slide{grid-template-columns:minmax(0,1fr);padding-bottom:80px}.slide .tx{justify-self:start}.slide .pic{order:-1}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border:0}.facts div{border-top:1px solid #ffffff1f}}
+@media(max-width:600px){.ctl .arr{display:none}.slide p{font-size:16px}}
+</style>
+<section class="hero" id="top" aria-roledescription="carousel" aria-label="قطاعات GH">
+  <div class="slides" id="slides" tabindex="0"></div>
+  <div class="ctl"><button class="arr" id="prev" aria-label="السابق">›</button><div class="dots" id="dots"></div><button class="arr" id="next" aria-label="التالي">‹</button></div>
+</section>
+<div style="background:var(--crude);color:#fff"><div class="facts">
+  <div><b>24</b><span>مجالًا وإدارة يغطيها منهجنا</span></div>
+  <div><b>3</b><span>مستويات تطوير: تأسيس، تطبيق، تقدّم</span></div>
+  <div><b>4</b><span>مكاتب في ليبيا وتركيا والمملكة المتحدة</span></div>
+  <div><b>+5,000</b><span>دورة وبرنامج في 16 مجالًا</span></div>
+</div></div>
+
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.tile{position:relative;display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;color:#fff;text-decoration:none;background:var(--crude);isolation:isolate}
+.tile .ph,.tile .ph svg,.tile .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile .ph{z-index:-1;transition:transform .5s}.tile:hover .ph{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#1c1934f2 0%,#1c193499 38%,#1c193400 70%)}
+.tile .tx{position:absolute;inset-inline:0;bottom:0;padding:18px 20px}
+.tile h3{font-size:21px}.tile p{margin:6px 0 0;font-size:14.5px;color:#dcd8ee;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .n{position:absolute;top:14px;inset-inline-start:14px;background:var(--flare);color:#282446;font-weight:700;font-size:13px;border-radius:4px;padding:2px 10px}
+.allsec{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.allsec a{border:1px solid var(--line);border-radius:20px;padding:8px 14px;text-decoration:none;font-size:14.5px;min-height:40px}
+.allsec a:hover{border-color:var(--steel)}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sectors">
+  <div class="wrap">
+    <h2>القطاعات</h2>
+    <p class="lede">اختر قطاعك لتشاهد مجالاته التدريبية والدورات المتاحة فيه.</p>
+    <div class="tiles" id="tiles"></div>
+    <div class="allsec" id="allsec"></div>
+  </div>
+</section>
+
+<style>
+.areas{background:var(--panel)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-top:26px;scrollbar-width:thin}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--crude);color:#fff;border-color:var(--crude)}
+.tabs button span{color:var(--flare);font-weight:700;margin-inline-start:6px}
+.ahead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin:18px 0 16px}
+.ahead h3{font-size:24px}.ahead p{margin:0;color:var(--mute)}
+.ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ac2{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.ac2 h4{margin:0;font-size:16.5px;line-height:1.5;display:flex;justify-content:space-between;gap:10px}
+.ac2 h4 span{flex:none;background:var(--crude);color:var(--flare);border-radius:4px;padding:0 8px;font-size:13px;line-height:24px;height:24px}
+.ac2 ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--mute)}
+.ac2 li{padding:5px 0;border-top:1px dashed var(--line)}
+@media(max-width:900px){.ag{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ag{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band areas" id="areas">
+  <div class="wrap">
+    <h2>مجالات التدريب</h2>
+    <p class="lede">اختر القطاع لتشاهد مجالاته التخصصية وعدد الدورات في كل مجال وأمثلة منها.</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="القطاعات"></div>
+    <div id="apanel" role="tabpanel"></div>
+  </div>
+</section>
+
+<style>
+.feat{background:var(--panel)}
+.fp{display:grid;gap:28px;margin-top:36px}
+.fi{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,32px)}
+.fi:nth-child(even) .pic{order:2}
+.fi .pic{border-radius:6px;overflow:hidden}.fi .pic svg{display:block;width:100%;height:auto}
+.fi small{color:var(--steel);font-weight:600}
+.fi p{color:var(--mute);margin:10px 0 12px}
+.fi ul{margin:0 0 16px;padding-inline-start:20px;columns:2;column-gap:24px;font-size:15px}.fi li{break-inside:avoid;margin-bottom:4px}
+@media(max-width:820px){.fi{grid-template-columns:minmax(0,1fr)}.fi:nth-child(even) .pic{order:0}.fi ul{columns:1}}
+</style>
+<section class="band feat" id="featured">
+  <div class="wrap">
+    <h2>برامج مميزة</h2>
+    <p class="lede">برامج كبيرة نقدّمها كمشروعات متكاملة: تحليل احتياج، ثم تدريب حسب الأدوار، ثم دعم التطبيق في العمل.</p>
+    <div class="fp" id="fp"></div>
+  </div>
+</section>
+
+<style>
+.finder{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) minmax(0,.8fr);gap:12px;margin-top:28px}
+.finder label{font-size:13.5px}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.cr{border:1px solid var(--line);border-inline-start:4px solid var(--flare);border-radius:6px;padding:14px 16px;background:var(--bg)}
+.cr b{display:block;font-size:16px;line-height:1.5}
+.cr .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cr .m span{font-size:13px;background:var(--panel);border-radius:3px;padding:2px 8px;color:var(--mute)}
+.cnt{margin-top:18px;color:var(--mute);font-size:14.5px}
+.empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mute)}
+.more{margin-top:18px}
+@media(max-width:900px){.finder{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.finder label:first-child{grid-column:1/-1}.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="search">
+  <div class="wrap">
+    <h2>ابحث عن دورة</h2>
+    <p class="lede">أكثر من 5,000 دورة وبرنامج في 16 مجالًا. ابحث بالاسم أو اختر المجال. لم تجد ما تحتاجه؟ نصمّم برنامجًا خاصًا لجهتك.</p>
+    <div class="finder">
+      <label>اسم الدورة أو كلمة<input id="q" type="search" placeholder="مثال: سلامة، Oracle، صيانة"></label>
+      <label>المجال<select id="fs"></select></label>
+      <label>النوع<select id="ff"></select></label>
+    </div>
+    <p class="cnt" id="cnt"></p>
+    <div class="res" id="res"></div>
+    <button class="btn g more" id="more" type="button" hidden>عرض المزيد</button>
+    
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.pillars{display:grid;gap:0;border-top:2px solid var(--ink)}
+.pillars div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}
+.pillars i{font-style:normal;font:700 13px "IBM Plex Sans Arabic";color:var(--flare);direction:ltr;padding-top:3px}
+.pillars p{margin:4px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <img src="logo480.png" alt="شعار مجموعة GH للتدريب والتطوير والتخطيط والاستشارات" width="150" height="150" style="display:block;margin-bottom:20px">
+      <h2>من نحن</h2>
+      <p class="lede">مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات (GH Group) جهة لتطوير وتنسيق وإدارة مشروعات التحديث التكنولوجي والتطوير المؤسسي، وبناء الشراكات التي تمكّن تنفيذها واستدامتها.</p>
+      <p class="lede">نبدأ دائمًا من احتياج الجهة والنتيجة التي تريدها، ثم نختار الحل التقني والتنظيمي المناسب، ونحدد دورنا ودور الشركاء، ونضع خطة للتنفيذ والتبنّي وقياس الأثر. والتدريب عندنا جزء من مشروع متكامل، لا غاية بحد ذاته.</p>
+    </div>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<style>
+.services{background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
+.card{background:var(--bg);padding:26px 24px 28px;display:flex;flex-direction:column;gap:10px}
+.card svg{width:40px;height:40px;color:var(--steel)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card ul{margin:4px 0 0;padding-inline-start:18px;font-size:14.5px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band services" id="services">
+  <div class="wrap">
+    <h2>مجالات العمل</h2>
+    <p class="lede">ستة خطوط عمل متكاملة، يمكن للجهة أن تبدأ بأيٍّ منها أو تجمع بينها في مشروع واحد.</p>
+    <div class="grid" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.method{background:var(--crude);color:#fff}.method .lede{color:#c4ccd4}
+.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{position:relative;padding:44px 14px 0 10px;border-top:2px solid #ffffff33;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:-17px;inset-inline-start:10px;width:32px;height:32px;border-radius:50%;background:var(--flare);color:#282446;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;font-size:16px}.steps span{display:block;color:#aeb8c2;font-size:14px;margin-top:6px}
+.tracks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:52px}
+.tracks>div{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:6px;padding:22px}
+.tracks p{color:#c4ccd4;margin:8px 0 0;font-size:15px}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.lv div{background:#ffffff12;border-radius:4px;padding:10px}.lv b{color:var(--flare);font-size:14px;direction:ltr;display:block}.lv span{font-size:13.5px;color:#d6dde4}
+@media(max-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.tracks{grid-template-columns:minmax(0,1fr)}.lv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.tracks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band method" id="method">
+  <div class="wrap">
+    <h2>منهجنا: من الوظيفة إلى الأثر</h2>
+    <p class="lede">نربط ما تحتاجه المؤسسة، وما تتطلبه الوظيفة، وما يستطيع الموظف إثباته، في خطة تطوير قابلة للتفسير والمتابعة.</p>
+    <ol class="steps" id="steps"></ol>
+    <div class="tracks">
+      <div><h3>المسار الرأسي VT</h3><p>تعمّق فني أو مهني داخل التخصص، مثل تحليل أعطال الصيانة وجودة المنتج والتخطيط المالي.</p></div>
+      <div><h3>المسار الأفقي HT</h3><p>الإشراف والقيادة والتنسيق والقدرات المشتركة بين الأدوار، مثل قيادة فرق الصيانة ومشروعات التحسين.</p></div>
+    </div>
+    <div class="lv">
+      <div><b>L1 / H1</b><span>التأسيس: المفاهيم والمهارات الأساسية للدور</span></div>
+      <div><b>L2 / H2</b><span>التطبيق: استخدام التعلم في مواقف العمل وحل المشكلات</span></div>
+      <div><b>L3 / H3</b><span>التقدّم: حالات مركّبة وقيادة التحسين والتطوير</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.prog{width:100%;border-collapse:collapse;margin-top:28px;font-size:15.5px}
+.prog th{text-align:start;font-size:14px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink);padding:10px 12px}
+.prog td{border-bottom:1px solid var(--line);padding:14px 12px;vertical-align:top}
+.prog td:first-child{font-weight:600;width:28%}.prog td:nth-child(2){white-space:nowrap;color:var(--steel);font-weight:600}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:400}.stack td:nth-child(2){white-space:normal}}
+</style>
+<section class="band" id="programs">
+  <div class="wrap">
+    <h2>صيغ البرامج والمسارات</h2>
+    <p class="lede">من الدورة القصيرة إلى الدراسات العليا، نختار الصيغة التي تناسب الفئة والهدف والوقت المتاح.</p>
+    <table class="prog stack"><thead><tr><th>الصيغة</th><th>المدة</th><th>لمن تناسب</th></tr></thead><tbody id="prog"></tbody></table>
+    <p class="note">نحسب مدد البرامج بالأسبوع على أساس 30 ساعة تدريبية أسبوعيًا، وتُنفَّذ حضوريًا في مواقع الجهة أو في مراكز التدريب داخل ليبيا وخارجها، أو عن بُعد أو بصيغة مدمجة.</p>
+  </div>
+</section>
+
+<style>
+.academic{background:var(--panel)}
+.ac{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.seal{border:2px solid var(--steel);border-radius:6px;padding:26px;background:var(--bg)}
+.seal b{font:800 22px "Noto Kufi Arabic",sans-serif;display:block}.seal p{margin:8px 0 0;color:var(--mute)}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.opts div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px}.opts p{margin:6px 0 0;font-size:14.5px;color:var(--mute)}
+@media(max-width:860px){.ac{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band academic" id="academic">
+  <div class="wrap">
+    <div class="ac">
+      <div>
+        <h2>الماجستير المهني والدراسات العليا</h2>
+        <p class="lede">بموجب اتفاقية مع معهد التخطيط في طرابلس، نقدّم برامج ماجستير مهني ودبلومات للعاملين في المؤسسات، إلى جانب مسارات ماجستير ودكتوراه أكاديمية، منها مسار في الصحة والسلامة المهنية لقطاع النفط والغاز.</p>
+      </div>
+      <div class="seal"><b>بالشراكة مع معهد التخطيط</b><p>طرابلس، ليبيا: ماجستير مهني ودبلومات مهنية</p></div>
+    </div>
+    <h3 style="margin-top:56px">كيف نبدأ معكم</h3>
+    <div class="opts" id="opts"></div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+form{display:grid;gap:14px;margin-top:24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px "IBM Plex Sans Arabic",sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+.out{display:none;border:1px solid var(--steel);border-radius:6px;padding:16px;background:var(--panel)}.out.show{display:block}
+.out pre{white-space:pre-wrap;font:14px/1.7 "IBM Plex Sans Arabic";margin:8px 0 12px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.offs{display:grid;gap:0;margin-top:24px;border-top:2px solid var(--ink)}
+.offs div{padding:14px 0;border-bottom:1px solid var(--line)}.offs b{display:block}.offs span{display:block;color:var(--mute);font-size:14.5px}
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>اطلب برنامجًا أو عرضًا</h2>
+      <p class="lede">أخبرنا بما تحتاجه جهتك، ونعود إليك بتصوّر أولي ونطاق عمل مقترح.</p>
+      <form id="f" novalidate>
+        <div class="row"><label>الاسم الكامل *<input id="n" required autocomplete="name"></label><label>الجهة *<input id="o" required autocomplete="organization"></label></div>
+        <div class="row"><label>البريد الإلكتروني *<input id="e" type="email" required autocomplete="email" dir="ltr"></label><label>الهاتف أو واتساب<input id="ph" type="tel" autocomplete="tel" dir="ltr"></label></div>
+        <div class="row"><label>المجال *<select id="t" required></select></label><label>عدد المشاركين التقريبي<input id="c" inputmode="numeric"></label></div>
+        <label>التفاصيل والأهداف<textarea id="d"></textarea></label>
+        <button class="btn p" type="submit">جهّز الطلب</button>
+      </form>
+      <div class="out" id="out" aria-live="polite"><b>طلبك جاهز. أرسله بإحدى الطريقتين:</b><pre id="msg"></pre>
+        <div class="acts"><a class="btn p" id="wa" href="#">إرسال عبر واتساب</a><a class="btn g" id="ml" href="#">إرسال بالبريد</a><button class="btn g" id="cp" type="button">نسخ النص</button></div></div>
+    </div>
+    <div>
+      <h2>مكاتبنا</h2>
+      <div class="offs">
+        <div><b>طرابلس، ليبيا</b><span>حي الأندلس</span><span class="ltr">+218 94 247 0000</span></div>
+        <div><b>أنقرة، تركيا</b><span class="ltr">Korkutreis Mah., Necatibey Cad. No:20/21, Çankaya</span><span class="ltr">+90 312 809 26 56</span></div>
+        <div><b>إسطنبول، تركيا</b><span class="ltr">Ayvansaray Cad. 45, Balat</span><span class="ltr">+90 850 474 74 75</span></div>
+        <div><b>المملكة المتحدة</b><span class="ltr">Smeaton Manor Stables, North Yorkshire, DL6 2NF</span></div>
+        <div><b>البريد الإلكتروني</b><span class="ltr">info@ghgroup.tr</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--crude);color:#aeb8c2;padding:32px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer b{color:#fff}
+</style>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</span><span>© <span id="yr"></span> جميع الحقوق محفوظة</span></div></footer>
+
+<script src="scenes.js"></script>
+<script src="sectors.js"></script>
+<script src="courses.js"></script>
+<script src="areas.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const ic={
+ cap:'<path d="M4 18l16-8 16 8-16 8-16-8z"/><path d="M10 21v8c3 3 7 4 10 4s7-1 10-4v-8"/>',
+ shield:'<path d="M20 4l13 5v9c0 9-6 15-13 18C13 33 7 27 7 18V9z"/><path d="M14 20l4 4 8-8"/>',
+ check:'<circle cx="20" cy="20" r="14"/><path d="M13 20l5 5 9-10"/>',
+ chip:'<rect x="10" y="10" width="20" height="20" rx="2"/><path d="M15 4v6M25 4v6M15 30v6M25 30v6M4 15h6M4 25h6M30 15h6M30 25h6"/>',
+ org:'<rect x="15" y="4" width="10" height="8"/><rect x="4" y="28" width="10" height="8"/><rect x="26" y="28" width="10" height="8"/><path d="M20 12v8M9 28v-8h22v8"/>',
+ gear:'<circle cx="20" cy="20" r="6"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6M9 9l4 4M27 27l4 4M31 9l-4 4M13 27l-4 4"/>'};
+const svc=[
+ ['cap','التدريب وبناء القدرات','برامج ومسارات متدرجة مبنية على تحليل الوظائف والكفاءات، من التأسيس إلى التقدّم.',['دورات قصيرة وبرامج تأهيلية','مسارات فنية وإشرافية','دبلومات مهنية وHND']],
+ ['shield','السلامة والأمن الصناعي','الصحة والسلامة والبيئة (HSSE) وحماية المنشآت وسلامة العمليات في بيئات النفط والغاز.',['سلامة العمليات والاستجابة للطوارئ','حماية المنشآت ومراقبة خطوط الأنابيب','التحقيق في الحوادث']],
+ ['check','الجودة والبنية التحتية للجودة','نظم الجودة والاعتماد والتفتيش والمواصفات، وتأهيل المدققين وفرق الجودة.',['نظم إدارة الجودة والتدقيق','التفتيش ونزاهة الأصول والقياس','المعايرة وجودة المختبرات']],
+ ['chip','التحول الرقمي وOracle','تبنّي أنظمة إدارة الموارد المؤسسية وتدريب المستخدمين حسب أدوارهم.',['تدريب Oracle EBS حسب الأدوار','خطط التبنّي الرقمي','البيانات والأنظمة وأمن المعلومات']],
+ ['org','التطوير المؤسسي','الاستراتيجية والحوكمة ونماذج التشغيل والهياكل والإجراءات وإدارة الأداء والمخاطر والتغيير.',['التخطيط الاستراتيجي والمؤشرات','تطوير الهياكل والإجراءات','إدارة التغيير']],
+ ['gear','إدخال التكنولوجيا الحديثة','دراسة الحاجة واختيار الشركاء المؤهلين وتنسيق التكامل والتشغيل والدعم، وفق ما يُتّفق عليه تعاقديًا.',['أنظمة المراقبة والتحكم والاستشعار','تحليل البيانات والذكاء الاصطناعي الصناعي','نقل المعرفة وتشغيل الحلول']]];
+$('svc').innerHTML=svc.map(([k,t,p,l])=>`<div class="card"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">${ic[k]}</svg><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const pil=[['01','إدخال التكنولوجيا','دراسة الملاءمة والمتطلبات وتنسيق التطبيق مع شركاء مؤهلين.'],['02','التطوير المؤسسي','الحوكمة والعمليات والجودة والأداء والمخاطر.'],['03','بناء القدرات','تجهيز الفرق لتشغيل الحلول وإدارتها وصيانتها.'],['04','إدارة المشروعات والشراكات','دراسات الجدوى ونطاق العمل والتنفيذ والقبول وقياس الأثر.']];
+$('pillars').innerHTML=pil.map(([n,t,p])=>`<div><i>${n}</i><span><b>${t}</b><p>${p}</p></span></div>`).join('');
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scene=window.ghScene;
+const slides=[
+ ['oil','النفط والغاز','شريككم في التحديث والتطوير وبناء القدرات لقطاع النفط والغاز','برامج ومشروعات للمؤسسات النفطية والشركات التابعة لها: الإنتاج والتكرير والتسويق والنقل والصيانة والسلامة.','oil'],
+ ['power','الكهرباء والطاقة','كوادر جاهزة لتشغيل الشبكات والمحطات وصيانتها','تدريب فني وإشرافي في التوليد والنقل والتوزيع، والسلامة الكهربائية والاعتمادية، ودبلومات مهنية في الكهرباء.','power'],
+ ['bank','المصارف والمال','تطوير الكفاءات المصرفية والامتثال والتحول الرقمي','برامج في إدارة المخاطر ومكافحة غسل الأموال وخدمة العملاء والخدمات الرقمية للمصارف والمؤسسات المالية.','bank'],
+ ['safety','السلامة والأمن الصناعي','سلامة العمليات وحماية المنشآت أولوية في كل مشروع','الصحة والسلامة والبيئة (HSSE)، والتفتيش ونزاهة الأصول، والأمن الصناعي ومراقبة خطوط الأنابيب، والاستجابة للطوارئ.','hse'],
+ ['digital','التحول الرقمي وOracle والأمن السيبراني','أنظمة حديثة وفرق تعرف كيف تستخدمها وتحميها','تدريب Oracle EBS حسب الأدوار وخطط التبنّي الرقمي، وبرامج الأمن السيبراني لحماية أنظمة المؤسسة والأنظمة الصناعية.','it'],
+ ['academic','الدراسات العليا','ماجستير مهني ودبلومات بالشراكة مع معهد التخطيط','مسارات أكاديمية ومهنية للعاملين في المؤسسات، منها الدبلوم الوطني العالي HND والماجستير المهني والدراسات العليا.','academic']];
+$('slides').innerHTML=slides.map(([k,sm,t,p,f],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${f==='academic'?'<a class="btn p" href="#academic">تعرّف على البرامج</a>':`<a class="btn p" href="sector.html#${f}">استعرض الدورات</a>`}<a class="btn g" href="#contact">اطلب عرضًا</a></div></div><div class="pic">${scene(k)}</div></div>`).join('');
+const sl=$('slides'),items=[...sl.children];let cur=0,timer;
+$('dots').innerHTML=items.map((_,n)=>`<button aria-label="الشريحة ${n+1}"></button>`).join('');
+const dots=[...$('dots').children];
+const go=n=>{cur=(n+items.length)%items.length;const rtl=getComputedStyle(sl).direction==='rtl';sl.scrollTo({left:(rtl?-1:1)*cur*sl.clientWidth,behavior:reduce?'auto':'smooth'})};
+const mark=()=>dots.forEach((d,n)=>d.setAttribute('aria-current',n===cur));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){cur=items.indexOf(e.target);mark()}}),{root:sl,threshold:[.6]});
+items.forEach(x=>io.observe(x));mark();
+dots.forEach((d,n)=>d.addEventListener('click',()=>{go(n);stop()}));
+$('next').addEventListener('click',()=>{go(cur+1);stop()});$('prev').addEventListener('click',()=>{go(cur-1);stop()});
+sl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(cur+1);stop()}if(e.key==='ArrowRight'){go(cur-1);stop()}});
+const start=()=>{if(!reduce){clearInterval(timer);timer=setInterval(()=>{const r=sl.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)go(cur+1)},6500)}};
+const stop=()=>clearInterval(timer);
+const hero=$('top');hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',start);sl.addEventListener('touchstart',stop,{passive:true});start();
+
+const SEC=window.GH_SECTORS||[];const AN={};(window.GH_AREAS||[]).forEach(x=>AN[x.s]=x.n);
+const tile=x=>`<a class="tile" href="sector.html#${x.id}"><div class="ph">${scene(x.scene)}<img src="images/sectors/${x.id}.jpg" alt="" loading="lazy" onerror="this.remove()"></div>${AN[x.area]?`<span class="n">${AN[x.area]} دورة</span>`:''}<div class="tx"><h3>${x.name}</h3><p>${x.d}</p></div></a>`;
+$('tiles').innerHTML=SEC.filter(x=>x.home).map(tile).join('');
+$('allsec').innerHTML='<b style="align-self:center;margin-inline-end:6px">قطاعات أخرى:</b>'+SEC.filter(x=>!x.home).map(x=>`<a href="sector.html#${x.id}">${x.name}</a>`).join('');
+
+const fp=[['digital','التحول الرقمي','تدريب Oracle EBS وتبنّي الأنظمة','نساعد الجهة على الاستفادة الكاملة من نظام Oracle E-Business Suite: نحلل أدوار المستخدمين، ونصمم تدريبًا لكل دور على العمليات التي ينفذها فعلًا، ثم ندعم التطبيق حتى يصبح النظام جزءًا من العمل اليومي.',['تحليل الأدوار والعمليات','المالية والحسابات العامة','المشتريات والمخازن','الموارد البشرية والرواتب','تقارير ولوحات متابعة','دعم ما بعد التدريب'],'Oracle'],
+ ['cyber','الأمن السيبراني','حماية الأنظمة والبيانات والمنشآت','برامج توعية للموظفين وتأهيل متخصص لفرق تقنية المعلومات، تشمل حماية أنظمة المؤسسة والأنظمة الصناعية والتشغيلية (OT) في منشآت النفط والطاقة، وإدارة الحوادث واستمرارية الأعمال.',['التوعية الأمنية للموظفين','أمن الشبكات والأنظمة','أمن الأنظمة الصناعية OT','الاستجابة للحوادث','إدارة أمن المعلومات','استمرارية الأعمال'],'السيبراني'],
+ ['safety','السلامة والأمن الصناعي','HSSE وحماية المنشآت','مسارات متدرجة في الصحة والسلامة المهنية والبيئة والتفتيش ونزاهة الأصول، والأمن الصناعي وحماية المنشآت ومراقبة خطوط الأنابيب، مبنية على أدوار العاملين ومخاطر مواقعهم.',['السلامة والصحة المهنية','سلامة العمليات','التفتيش ونزاهة الأصول','الإدارة البيئية','حماية المنشآت','الاستجابة للطوارئ'],'السلامة'],
+ ['gov','الجودة','الجودة والاعتماد والبنية التحتية للجودة','تأهيل فرق الجودة والمدققين والمفتشين، وبناء نظم إدارة الجودة والتوثيق والتدقيق والتحسين، بما يدعم الاعتماد والمطابقة للمواصفات.',['نظم إدارة الجودة','التدقيق الداخلي','تأهيل المدققين والمفتشين','المعايرة والمختبرات','توثيق العمليات','قياس الأداء والتميز'],'الجودة']];
+$('fp').innerHTML=fp.map(([k,sm,t,p,l,q])=>`<article class="fi"><div class="pic">${scene(k)}</div><div><small>${sm}</small><h3 style="font-size:24px">${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn p" href="#search" data-q="${q}">دورات ${sm}</a></div></article>`).join('');
+
+const CATS=window.GH_CATS||[],KINDS=window.GH_KINDS||[],C=window.GH_COURSES||[];
+const GRP={oil:[0,1,2],power:[3,4],bank:[8],gov:[9,10,6]};
+const GN={oil:'قطاع النفط والغاز',power:'قطاع الكهرباء والطاقة',bank:'قطاع المصارف والمال',gov:'الجهات الحكومية والإدارة'};
+const cnt=CATS.map((_,i)=>C.filter(c=>c[1]===i).length);
+$('fs').innerHTML='<option value="">كل المجالات</option><optgroup label="القطاعات">'+Object.keys(GRP).map(k=>`<option value="g:${k}">${GN[k]}</option>`).join('')+'</optgroup><optgroup label="المجالات">'+CATS.map((x,i)=>`<option value="${i}">${x} (${cnt[i]})</option>`).join('')+'</optgroup>';
+$('ff').innerHTML='<option value="">كل الأنواع</option>'+KINDS.map((x,i)=>`<option value="${i}">${x}</option>`).join('');
+let lim=12;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=t=>String(t).toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064B-\u0652]/g,'').replace(/اوراكل/g,'oracle');
+const N=C.map(c=>norm(c[0]));
+const render=()=>{const words=norm($('q').value.trim()).split(/\s+/).filter(Boolean),s=$('fs').value,f=$('ff').value;
+ const set=s.startsWith('g:')?GRP[s.slice(2)]:(s===''?null:[+s]);
+ const r=[];C.forEach((c,i)=>{if(set&&!set.includes(c[1]))return;if(f!==''&&c[2]!==+f)return;if(words.length&&!words.every(w=>N[i].includes(w)))return;r.push(c)});
+ $('cnt').textContent=r.length?`${r.length.toLocaleString('en')} نتيجة`:'';
+ $('res').innerHTML=r.length?r.slice(0,lim).map(c=>`<div class="cr"><b>${esc(c[0])}</b><div class="m"><span>${esc(CATS[c[1]])}</span><span>${esc(KINDS[c[2]])}${c[3]?` · ${c[3]} ساعة`:''}</span></div></div>`).join(''):'<div class="empty">لا توجد دورة مطابقة. <a href="#contact">اطلب برنامجًا مخصصًا</a> ونصمّمه لجهتك.</div>';
+ $('more').hidden=r.length<=lim};
+let tq;$('q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(()=>{lim=12;render()},150)});
+['fs','ff'].forEach(id=>$(id).addEventListener('input',()=>{lim=12;render()}));
+$('more').addEventListener('click',()=>{lim+=12;render()});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-sec],[data-q],[data-cat]');if(!t)return;
+ if(t.dataset.cat!==undefined){$('fs').value=t.dataset.cat;$('q').value='';$('ff').value='';lim=12;render();return}
+ if(t.dataset.sec!==undefined){$('fs').value=GRP[t.dataset.sec]?'g:'+t.dataset.sec:'';$('q').value=''}
+ if(t.dataset.q!==undefined){$('q').value=t.dataset.q;$('fs').value=''}
+ $('ff').value='';lim=12;render();
+
+ if(t.tagName==='BUTTON')$('search').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+render();
+const AR=window.GH_AREAS||[];let at=0;
+const paint=()=>{const S=AR[at];if(!S)return;
+ [...$('tabs').children].forEach((b,n)=>b.setAttribute('aria-selected',n===at));
+ const MAP={'الصحة والسلامة المهنية':'السلامة والصحة المهنية والأمن الصناعي','الموارد البشرية':'الإدارة والقيادة والموارد البشرية','الإدارة والقيادة':'الإدارة والقيادة والموارد البشرية','الأمن والجهات الأمنية':'الأمن والدفاع والجهات الأمنية','التعليم والتدريب الأكاديمي':'التعليم والتدريب','النقل والطيران':'النقل والطيران واللوجستيات','اللغات':'اللغات والمهارات العامة','التسويق والمبيعات وخدمة العملاء':'','التنمية المجتمعية والاجتماعية':''};
+ const ci=CATS.indexOf(S.s in MAP?MAP[S.s]:S.s);const fq={'التسويق والمبيعات وخدمة العملاء':'تسويق','التنمية المجتمعية والاجتماعية':'تنمية'}[S.s]||S.s;
+ $('apanel').innerHTML=`<div class="ahead"><h3>${esc(S.s)}</h3><p>${S.n} دورة في ${S.a.length} ${S.a.length>10?'مجالًا':'مجالات'}</p></div><div class="ag">${S.a.map(([n,k,ex])=>`<div class="ac2"><h4>${esc(n)}<span>${k}</span></h4><ul>${ex.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><p style="margin-top:20px"><a class="btn p" href="#search" data-q="${ci>=0?'':esc(fq)}" ${ci>=0?`data-cat="${ci}"`:''}>ابحث في دورات ${esc(S.s)}</a></p>`};
+$('tabs').innerHTML=AR.map((S,n)=>`<button role="tab" type="button">${esc(S.s)}<span>${S.n}</span></button>`).join('');
+[...$('tabs').children].forEach((b,n)=>b.addEventListener('click',()=>{at=n;paint()}));
+paint();
+
+
+const st=[['فهم الطلب','نطاق واضح وخطة عمل ومسؤوليات'],['تحليل الوظائف','خريطة وظائف ومتطلبات كفاءة'],['التشخيص','أدلة على نقاط القوة والفجوات'],['خطة التطوير','مسارات ومستويات دخول وجدول'],['التنفيذ والتقييم','سجلات تنفيذ ونتائج تقييم'],['متابعة الأثر','تقرير نتائج وتوصيات، بعد 30 و60 و90 يومًا']];
+$('steps').innerHTML=st.map(([t,p])=>`<li><b>${t}</b><span>${p}</span></li>`).join('');
+
+const pr=[['دورات قصيرة','1 – 2 أسبوع','احتياج محدد وفئة معروفة'],['برامج تأهيلية','2 · 6 · 13 · 26 أسبوعًا','تأهيل متكامل لوظيفة أو دور جديد'],['مسارات بمستويين','أسبوع لكل مستوى','تدرّج سريع، والمستوى الثاني غالبًا خارج ليبيا'],['مسارات متدرجة VT / HT','حسب المسار','تطوير فني أو إشرافي على 3 مستويات'],['دبلومات مهنية','1 – 3 أشهر','الراغبون في تخصص عملي دون مسار جامعي، كالكهرباء والذكاء الاصطناعي'],['الدبلوم الوطني العالي HND','52 أسبوعًا','مسار تقني ومهني معتمد'],['ماجستير مهني','حسب البرنامج','العاملون في المؤسسات، بالشراكة مع معهد التخطيط'],['ماجستير ودكتوراه','حسب البرنامج','القيادات والمتخصصون، منها مسار السلامة المهنية للنفط والغاز']];
+$('prog').innerHTML=pr.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const op=[['برنامج محدد','احتياج واضح وفئة معروفة'],['تشخيص وتطوير إدارة','فهم الكفاءات والفجوات وبناء خطة'],['مشروع تجريبي','تجربة المنهج في إدارة واحدة قبل التوسع'],['تطبيق على عدة إدارات','تنفيذ مرحلي حسب الأولويات']];
+$('opts').innerHTML=op.map(([t,p])=>`<div><b>${t}</b><p>${p}</p></div>`).join('');
+
+const topics=['التدريب وبناء القدرات','السلامة والأمن الصناعي','الجودة والاعتماد','التحول الرقمي وOracle','التطوير المؤسسي','إدخال التكنولوجيا الحديثة','الماجستير المهني والدراسات العليا','أخرى'];
+$('t').innerHTML='<option value="">اختر المجال</option>'+topics.map(x=>`<option>${x}</option>`).join('');
+
+const mb=$('menuBtn'),lk=$('links');
+mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+lk.addEventListener('click',e=>{if(e.target.tagName==='A'){lk.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+let txt='';
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>$(id).value.trim();const req=['n','o','e','t'];let ok=true;
+ req.forEach(id=>{const bad=!v(id)||(id==='e'&&!/^\S+@\S+\.\S+$/.test(v(id)));$(id).setAttribute('aria-invalid',bad);$(id).style.borderColor=bad?'#d9534f':'';if(bad&&ok){$(id).focus();ok=false}});
+ if(!ok)return;
+ txt=`طلب برنامج تدريبي — GH Group\nالاسم: ${v('n')}\nالجهة: ${v('o')}\nالبريد: ${v('e')}\nالهاتف: ${v('ph')||'—'}\nالمجال: ${v('t')}\nعدد المشاركين: ${v('c')||'—'}\nالتفاصيل: ${v('d')||'—'}`;
+ $('msg').textContent=txt;
+ $('wa').href='https://wa.me/218942470000?text='+encodeURIComponent(txt);
+ $('ml').href='mailto:info@ghgroup.tr?subject='+encodeURIComponent('طلب برنامج — '+v('o'))+'&body='+encodeURIComponent(txt);
+ $('out').classList.add('show');$('out').scrollIntoView({block:'nearest'});
+});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='تم النسخ'}catch(_){$('cp').textContent='انسخ النص يدويًا'}});
+$('yr').textContent=new Date().getFullYear();
+try{const rq=sessionStorage.getItem('gh_req');if(rq&&location.hash==='#contact'){$('d').value='أرغب في دورة: '+rq;sessionStorage.removeItem('gh_req')}}catch(_){}
+}
+</script>
+</body>
+</html>
