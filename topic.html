@@ -113,7 +113,7 @@ const $=id=>document.getElementById(id);
 const T=window.GH_TOPICS||{};const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mb=$('menuBtn'),lk=$('links');mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
 const show=()=>{const id=location.hash.slice(1);const k=T[id]?id:Object.keys(T)[0];const x=T[k];
- document.title=x.name+' | GH Group';$('hi').src=x.img;$('cn').textContent=x.name;$('en').textContent=x.en;$('t').textContent=x.name;$('lead').textContent=x.lead;$('intro').textContent=x.intro;
+ document.title=x.name+' | GH Group';$('hi').hidden=!x.img;if(x.img)$('hi').src=x.img;$('cn').textContent=x.name;$('en').textContent=x.en;$('t').textContent=x.name;$('lead').textContent=x.lead;$('intro').textContent=x.intro;
  $('crs').href='sector.html#'+x.sector;
  $('prg').hidden=!x.prog;if(x.prog)$('prg').href=x.prog;
  $('units').innerHTML=x.units?`<h2 style="margin-top:40px">${esc(x.unitsTitle||'وحدات البرنامج')}</h2><p class="ul">${esc(x.unitsLead||'اضغط على أي وحدة لعرض محاورها وتطبيقاتها العملية.')}</p><div class="uw">${x.units.map((u,i)=>`<details class="uc"${i==0?' open':''}><summary><span class="un">${i+1}</span><b>${esc(u[0])}</b><em>${esc(u[1])}</em></summary>${u[2]?`<p>${esc(u[2])}</p>`:''}${u[3]&&u[3].length?`<h4>${x.unitsTitle?'المكونات':'المحاور'}</h4><ul>${u[3].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${u[5]?`<div class="tw"><table class="at"><thead><tr><th>${esc(u[5][0][0])}</th><th>${esc(u[5][0][1])}</th></tr></thead><tbody>${u[5][1].map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div>`:''}${u[4]&&u[4].length?`<h4>${x.unitsTitle?'مهم أن تعرف':'التطبيق العملي'}</h4><ul class="ap">${u[4].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</details>`).join('')}</div>`:'';
@@ -121,7 +121,7 @@ const show=()=>{const id=location.hash.slice(1);const k=T[id]?id:Object.keys(T)[
  $('howsec').hidden=!x.how;$('ht').textContent=x.howTitle||'';$('hl').textContent=x.howLead||'';$('how').innerHTML=(x.how||[]).map(([h,p])=>`<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('');
  $('tr').innerHTML=x.tracks?`<div class="box">${esc(x.tracks)}</div>`:'';$('nt').textContent=x.note?'ⓘ '+x.note:'';
  if(!x.how&&x.note){$('howsec').hidden=false;$('ht').textContent='';$('hl').textContent=''}
- $('rel').innerHTML=(x.related||[]).filter(r=>T[r]).map(r=>`<a class="rc" href="#${r}"><img src="${T[r].img}" alt="" loading="lazy"><b>${esc(T[r].name)}</b></a>`).join('');
+ $('rel').innerHTML=(x.related||[]).filter(r=>T[r]).map(r=>`<a class="rc" href="#${r}"${T[r].img?'':' style="background:radial-gradient(circle at 80% 15%,#3a3570,#1c1934 70%)"'}>${T[r].img?`<img src="${T[r].img}" alt="" loading="lazy">`:''}<b>${esc(T[r].name)}</b></a>`).join('');
  scrollTo(0,0)};
 addEventListener('hashchange',show);show();
 $('yr').textContent=new Date().getFullYear();
