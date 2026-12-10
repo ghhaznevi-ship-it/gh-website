@@ -67,7 +67,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .slide h1,.slide h2{font-size:clamp(28px,4vw,46px);line-height:1.3}
 .slide p{color:#cfcbe3;font-size:17.5px;margin:16px 0 24px}
 .slide .pic{border-radius:8px;overflow:hidden;box-shadow:0 20px 50px #0006;max-width:640px;width:100%}
-.slide .pic svg{display:block;width:100%;height:auto}
+.slide .pic svg{display:block;width:100%;height:auto}.slide .pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.g{color:#fff}
 .ctl{position:absolute;bottom:18px;inset-inline:0;display:flex;justify-content:center;align-items:center;gap:14px}
 .ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}
@@ -145,7 +145,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .fp{display:grid;gap:28px;margin-top:36px}
 .fi{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,32px)}
 .fi:nth-child(even) .pic{order:2}
-.fi .pic{border-radius:6px;overflow:hidden}.fi .pic svg{display:block;width:100%;height:auto}
+.fi .pic{border-radius:6px;overflow:hidden}.fi .pic svg,.fi .pic img{display:block;width:100%;height:auto}.fi .pic img{aspect-ratio:5/3;object-fit:cover}
 .fi small{color:var(--steel);font-weight:600}
 .fi p{color:var(--mute);margin:10px 0 12px}
 .fi ul{margin:0 0 16px;padding-inline-start:20px;columns:2;column-gap:24px;font-size:15px}.fi li{break-inside:avoid;margin-bottom:4px}
@@ -384,7 +384,7 @@ const slides=[
  ['safety','السلامة والأمن الصناعي','سلامة العمليات وحماية المنشآت أولوية في كل مشروع','الصحة والسلامة والبيئة (HSSE)، والتفتيش ونزاهة الأصول، والأمن الصناعي ومراقبة خطوط الأنابيب، والاستجابة للطوارئ.','hse'],
  ['digital','التحول الرقمي وOracle والأمن السيبراني','أنظمة حديثة وفرق تعرف كيف تستخدمها وتحميها','تدريب Oracle EBS حسب الأدوار وخطط التبنّي الرقمي، وبرامج الأمن السيبراني لحماية أنظمة المؤسسة والأنظمة الصناعية.','it'],
  ['academic','الدراسات العليا','ماجستير مهني ودبلومات بالشراكة مع معهد التخطيط','مسارات أكاديمية ومهنية للعاملين في المؤسسات، منها الدبلوم الوطني العالي HND والماجستير المهني والدراسات العليا.','academic']];
-$('slides').innerHTML=slides.map(([k,sm,t,p,f],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${f==='academic'?'<a class="btn p" href="#academic">تعرّف على البرامج</a>':`<a class="btn p" href="sector.html#${f}">استعرض الدورات</a>`}<a class="btn g" href="#contact">اطلب عرضًا</a></div></div><div class="pic">${scene(k)}</div></div>`).join('');
+$('slides').innerHTML=slides.map(([k,sm,t,p,f],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${f==='academic'?'<a class="btn p" href="#academic">تعرّف على البرامج</a>':`<a class="btn p" href="sector.html#${f}">استعرض الدورات</a>`}<a class="btn g" href="#contact">اطلب عرضًا</a></div></div><div class="pic"><img src="img-${{oil:'oil',power:'power',bank:'bank',safety:'hse',digital:'it',academic:'academic'}[k]}.webp" alt="${sm}" width="1600" height="1200"${n?' loading="lazy"':''}></div></div>`).join('');
 const sl=$('slides'),items=[...sl.children];let cur=0,timer;
 $('dots').innerHTML=items.map((_,n)=>`<button aria-label="الشريحة ${n+1}"></button>`).join('');
 const dots=[...$('dots').children];
@@ -408,7 +408,7 @@ const fp=[['digital','التحول الرقمي','تدريب Oracle EBS وتبن
  ['cyber','الأمن السيبراني','حماية الأنظمة والبيانات والمنشآت','برامج توعية للموظفين وتأهيل متخصص لفرق تقنية المعلومات، تشمل حماية أنظمة المؤسسة والأنظمة الصناعية والتشغيلية (OT) في منشآت النفط والطاقة، وإدارة الحوادث واستمرارية الأعمال.',['التوعية الأمنية للموظفين','أمن الشبكات والأنظمة','أمن الأنظمة الصناعية OT','الاستجابة للحوادث','إدارة أمن المعلومات','استمرارية الأعمال'],'السيبراني'],
  ['safety','السلامة والأمن الصناعي','HSSE وحماية المنشآت','مسارات متدرجة في الصحة والسلامة المهنية والبيئة والتفتيش ونزاهة الأصول، والأمن الصناعي وحماية المنشآت ومراقبة خطوط الأنابيب، مبنية على أدوار العاملين ومخاطر مواقعهم.',['السلامة والصحة المهنية','سلامة العمليات','التفتيش ونزاهة الأصول','الإدارة البيئية','حماية المنشآت','الاستجابة للطوارئ'],'السلامة'],
  ['gov','الجودة','الجودة والاعتماد والبنية التحتية للجودة','تأهيل فرق الجودة والمدققين والمفتشين، وبناء نظم إدارة الجودة والتوثيق والتدقيق والتحسين، بما يدعم الاعتماد والمطابقة للمواصفات.',['نظم إدارة الجودة','التدقيق الداخلي','تأهيل المدققين والمفتشين','المعايرة والمختبرات','توثيق العمليات','قياس الأداء والتميز'],'الجودة']];
-$('fp').innerHTML=fp.map(([k,sm,t,p,l,q])=>`<article class="fi"><div class="pic">${scene(k)}</div><div><small>${sm}</small><h3 style="font-size:24px">${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn p" href="#search" data-q="${q}">دورات ${sm}</a></div></article>`).join('');
+$('fp').innerHTML=fp.map(([k,sm,t,p,l,q])=>`<article class="fi"><div class="pic"><img src="img-${{digital:'oracle',cyber:'cyber',safety:'hsse',gov:'audit'}[k]}.webp" alt="${t}" width="1500" height="900" loading="lazy"></div><div><small>${sm}</small><h3 style="font-size:24px">${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn p" href="#search" data-q="${q}">دورات ${sm}</a></div></article>`).join('');
 
 const CATS=window.GH_CATS||[],KINDS=window.GH_KINDS||[],C=window.GH_COURSES||[];
 const GRP={oil:[0,1,2],power:[3,4],bank:[8],gov:[9,10,6]};
