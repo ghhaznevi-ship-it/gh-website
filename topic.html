@@ -30,6 +30,15 @@ a{color:inherit}
 .btn.g{border-color:currentColor;background:transparent}
 :focus-visible{outline:3px solid var(--flare);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.uw{display:grid;gap:12px;margin-top:14px}.ul{color:#667;margin:6px 0 0}
+.uc{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:0 18px;box-shadow:0 2px 10px rgba(40,36,70,.05)}
+.uc summary{display:flex;align-items:center;gap:12px;padding:16px 0;cursor:pointer;list-style:none}
+.uc summary::-webkit-details-marker{display:none}.uc summary::after{content:'+';margin-inline-start:auto;font-size:22px;color:#b8922a}
+.uc[open] summary::after{content:'−'}.uc summary b{font-size:17px;color:var(--ink)}.uc summary em{font-style:normal;font-size:13px;background:#faf3df;color:#8a6a12;padding:3px 10px;border-radius:20px}
+.un{width:32px;height:32px;border-radius:50%;background:#282446;color:#e4bd51;display:grid;place-items:center;font-weight:700;flex:none}
+.uc p{margin:0 0 8px;color:var(--mute)}.uc h4{margin:12px 0 6px;color:var(--ink);font-size:15px}.uc ul{margin:0 0 14px;padding-inline-start:20px;line-height:1.9}
+.uc ul.ap li::marker{content:'✓  ';color:#b8922a}
+.tw{overflow-x:auto;margin:6px 0 16px}.at{width:100%;border-collapse:collapse;font-size:14.5px}.at th{background:#282446;color:#e4bd51;padding:9px 12px;text-align:right}.at td{padding:8px 12px;border-bottom:1px solid var(--line)}.at tr:nth-child(even) td{background:var(--panel)}.at td:first-child{font-weight:600;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -51,7 +60,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <a class="logo" href="index.html"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
     <div class="links" id="links">
-      <a href="index.html#why">ما يميزنا</a><a href="index.html#sectors">القطاعات</a><a href="index.html#areas">مجالات التدريب</a><a href="index.html#featured">برامج مميزة</a><a href="index.html#search">ابحث عن دورة</a><a href="index.html#about">من نحن</a><a href="index.html#method">منهجنا</a><a href="index.html#academic">الدراسات العليا</a><a href="index.html#contact">تواصل معنا</a>
+      <a href="index.html#why">ما يميزنا</a><a href="index.html#sectors">القطاعات</a><a href="index.html#areas">مجالات التدريب</a><a href="index.html#featured">برامج مميزة</a><a href="index.html#search">ابحث عن دورة</a><a href="about.html">من نحن</a><a href="index.html#method">منهجنا</a><a href="index.html#academic">الدراسات العليا</a><a href="index.html#contact">تواصل معنا</a>
     </div>
     <div class="lang"><a href="index.html" aria-current="true">ع</a><a href="en.html">EN</a><a href="tr.html">TR</a></div>
   </nav>
@@ -106,7 +115,7 @@ const mb=$('menuBtn'),lk=$('links');mb.addEventListener('click',()=>{const o=lk.
 const show=()=>{const id=location.hash.slice(1);const k=T[id]?id:Object.keys(T)[0];const x=T[k];
  document.title=x.name+' | GH Group';$('hi').src=x.img;$('cn').textContent=x.name;$('en').textContent=x.en;$('t').textContent=x.name;$('lead').textContent=x.lead;$('intro').textContent=x.intro;
  $('crs').href='sector.html#'+x.sector;
- $('units').innerHTML=x.units?`<h2 style="margin-top:40px">وحدات البرنامج</h2><table class="u"><thead><tr><th>#</th><th>الوحدة</th><th>المدة</th></tr></thead><tbody>${x.units.map((u,i)=>`<tr><td>${i+1}</td><td>${esc(u[0])}</td><td>${esc(u[1])}</td></tr>`).join('')}</tbody></table>`:'';
+ $('units').innerHTML=x.units?`<h2 style="margin-top:40px">وحدات البرنامج</h2><p class="ul">اضغط على أي وحدة لعرض محاورها وتطبيقاتها العملية.</p><div class="uw">${x.units.map((u,i)=>`<details class="uc"${i==0?' open':''}><summary><span class="un">${i+1}</span><b>${esc(u[0])}</b><em>${esc(u[1])}</em></summary>${u[2]?`<p>${esc(u[2])}</p>`:''}${u[3]&&u[3].length?`<h4>المحاور</h4><ul>${u[3].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${u[5]?`<div class="tw"><table class="at"><thead><tr><th>${esc(u[5][0][0])}</th><th>${esc(u[5][0][1])}</th></tr></thead><tbody>${u[5][1].map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div>`:''}${u[4]&&u[4].length?`<h4>التطبيق العملي</h4><ul class="ap">${u[4].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</details>`).join('')}</div>`:'';
  $('og').innerHTML=x.offer.map(([h,p])=>`<div class="oc"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
  $('howsec').hidden=!x.how;$('ht').textContent=x.howTitle||'';$('hl').textContent=x.howLead||'';$('how').innerHTML=(x.how||[]).map(([h,p])=>`<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('');
  $('tr').innerHTML=x.tracks?`<div class="box">${esc(x.tracks)}</div>`:'';$('nt').textContent=x.note?'ⓘ '+x.note:'';
