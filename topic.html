@@ -49,8 +49,8 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .mark{width:44px;height:44px;display:block}
 .logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
-.links{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:15px;padding:8px 10px;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}
+.links{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}.links a[aria-current=page]{color:#e4bd51;font-weight:600}
 .lang{display:flex;gap:6px;font-size:13px;direction:ltr}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
 .menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
 @media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}}
@@ -60,7 +60,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <a class="logo" href="index.html"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
     <div class="links" id="links">
-      <a href="index.html#why">ما يميزنا</a><a href="index.html#sectors">القطاعات</a><a href="index.html#areas">مجالات التدريب</a><a href="index.html#featured">برامج مميزة</a><a href="index.html#search">ابحث عن دورة</a><a href="about.html">من نحن</a><a href="index.html#method">منهجنا</a><a href="index.html#academic">الدراسات العليا</a><a href="index.html#contact">تواصل معنا</a>
+      <a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="index.html#why">ما يميزنا</a><a href="index.html#sectors">القطاعات</a><a href="index.html#method">منهجنا</a><a href="index.html#special">برامج نوعية</a><a href="programs.html">برامج الشهادات</a><a href="index.html#search">ابحث عن دورة</a><a href="index.html#academic">الدراسات العليا</a><a href="index.html#contact">تواصل معنا</a>
     </div>
     <div class="lang"><a href="index.html" aria-current="true">ع</a><a href="en.html">EN</a><a href="tr.html">TR</a></div>
   </nav>
@@ -94,7 +94,7 @@ table.u{width:100%;border-collapse:collapse;margin-top:22px}.u th,.u td{text-ali
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 @media(max-width:1000px){.og{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.og,.rel{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="shero"><img id="hi" alt=""><div class="wrap"><div class="crumb"><a href="index.html">الرئيسية</a> › <span id="cn"></span></div><span class="en" id="en"></span><h1 id="t"></h1><p id="lead"></p><div class="cta"><a class="btn p" id="crs" href="#">الدورات المرتبطة</a><a class="btn g" style="color:#fff" href="index.html#contact">اطلب عرضًا لجهتك</a></div></div></section>
+<section class="shero"><img id="hi" alt=""><div class="wrap"><div class="crumb"><a href="index.html">الرئيسية</a> › <span id="cn"></span></div><span class="en" id="en"></span><h1 id="t"></h1><p id="lead"></p><div class="cta"><a class="btn p" id="crs" href="#">الدورات المرتبطة</a><a class="btn g" style="color:#fff" id="prg" href="#" hidden>البرنامج التفصيلي</a><a class="btn g" style="color:#fff" href="index.html#contact">اطلب عرضًا لجهتك</a></div></div></section>
 <section class="band"><div class="wrap"><p class="intro" id="intro"></p><div id="units"></div><h2 style="margin-top:44px">ماذا نقدم</h2><div class="og" id="og"></div></div></section>
 <section class="band panel" id="howsec"><div class="wrap"><h2 id="ht"></h2><p class="lede" id="hl"></p><ol class="steps" id="how"></ol><div id="tr"></div><p class="note" id="nt"></p></div></section>
 <section class="band"><div class="wrap"><h2>مواضيع مرتبطة</h2><div class="rel" id="rel"></div></div></section>
@@ -115,6 +115,7 @@ const mb=$('menuBtn'),lk=$('links');mb.addEventListener('click',()=>{const o=lk.
 const show=()=>{const id=location.hash.slice(1);const k=T[id]?id:Object.keys(T)[0];const x=T[k];
  document.title=x.name+' | GH Group';$('hi').src=x.img;$('cn').textContent=x.name;$('en').textContent=x.en;$('t').textContent=x.name;$('lead').textContent=x.lead;$('intro').textContent=x.intro;
  $('crs').href='sector.html#'+x.sector;
+ $('prg').hidden=!x.prog;if(x.prog)$('prg').href=x.prog;
  $('units').innerHTML=x.units?`<h2 style="margin-top:40px">${esc(x.unitsTitle||'وحدات البرنامج')}</h2><p class="ul">${esc(x.unitsLead||'اضغط على أي وحدة لعرض محاورها وتطبيقاتها العملية.')}</p><div class="uw">${x.units.map((u,i)=>`<details class="uc"${i==0?' open':''}><summary><span class="un">${i+1}</span><b>${esc(u[0])}</b><em>${esc(u[1])}</em></summary>${u[2]?`<p>${esc(u[2])}</p>`:''}${u[3]&&u[3].length?`<h4>${x.unitsTitle?'المكونات':'المحاور'}</h4><ul>${u[3].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}${u[5]?`<div class="tw"><table class="at"><thead><tr><th>${esc(u[5][0][0])}</th><th>${esc(u[5][0][1])}</th></tr></thead><tbody>${u[5][1].map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div>`:''}${u[4]&&u[4].length?`<h4>${x.unitsTitle?'مهم أن تعرف':'التطبيق العملي'}</h4><ul class="ap">${u[4].map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</details>`).join('')}</div>`:'';
  $('og').innerHTML=x.offer.map(([h,p])=>`<div class="oc"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
  $('howsec').hidden=!x.how;$('ht').textContent=x.howTitle||'';$('hl').textContent=x.howLead||'';$('how').innerHTML=(x.how||[]).map(([h,p])=>`<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('');

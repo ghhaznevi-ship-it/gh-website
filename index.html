@@ -40,8 +40,8 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .mark{width:44px;height:44px;display:block}
 .logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
-.links{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:15px;padding:8px 10px;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}
+.links{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}.links a[aria-current=page]{color:#e4bd51;font-weight:600}
 .lang{display:flex;gap:6px;font-size:13px;direction:ltr}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
 .menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
 @media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}}
@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <a class="logo" href="#top"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
     <div class="links" id="links">
-      <a href="#why">ما يميزنا</a><a href="#sectors">القطاعات</a><a href="#areas">مجالات التدريب</a><a href="#featured">برامج مميزة</a><a href="#search">ابحث عن دورة</a><a href="about.html">من نحن</a><a href="#method">منهجنا</a><a href="#academic">الدراسات العليا</a><a href="#contact">تواصل معنا</a>
+      <a href="index.html" aria-current="page">الرئيسية</a><a href="about.html">من نحن</a><a href="#why">ما يميزنا</a><a href="#sectors">القطاعات</a><a href="#method">منهجنا</a><a href="#special">برامج نوعية</a><a href="programs.html">برامج الشهادات</a><a href="#search">ابحث عن دورة</a><a href="#academic">الدراسات العليا</a><a href="#contact">تواصل معنا</a>
     </div>
     <div class="lang"><a href="index.html" aria-current="true">ع</a><a href="en.html">EN</a><a href="tr.html">TR</a></div>
   </nav>
@@ -108,6 +108,38 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <h2>ما يميّز GH</h2>
     <p class="lede">مجالات نعمل فيها من الاستشارة إلى التأهيل والتطبيق. اضغط على أي مجال لتقرأ كيف نعمل فيه.</p>
     <div class="tg" id="tg"></div>
+  </div>
+</section>
+
+
+<style>
+.spec{background:#1c1934;color:#fff;position:relative;overflow:hidden}
+.spec::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,#e4bd5110 0 2px,transparent 2px 26px);pointer-events:none}
+.spec .wrap{position:relative}.spec h2{color:#fff}.spec .lede{color:#cfcbe3}
+.spec .kick{display:inline-block;color:var(--flare);font-weight:700;letter-spacing:1px;font-size:13px;border:1px solid #e4bd5166;border-radius:20px;padding:4px 12px;margin-bottom:12px;direction:ltr}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.sc{position:relative;display:flex;flex-direction:column;min-height:330px;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid #ffffff1f;transition:transform .2s}
+.sc:hover{transform:translateY(-4px)}.sc:hover .go{background:var(--flare);color:#282446}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.85)}
+.sc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#14122af7 30%,#14122a99 65%,#14122a33)}
+.sc .bd{margin-top:auto;padding:18px}
+.sc .tg2{font-size:12.5px;color:var(--flare);font-weight:700;direction:ltr;display:block;text-align:right}
+.sc h3{font-size:19px;margin:6px 0 8px;line-height:1.45}.sc p{margin:0;color:#d9d5ea;font-size:14.5px;line-height:1.7}
+.sc .go{display:inline-block;margin-top:14px;border:1px solid var(--flare);color:var(--flare);border-radius:6px;padding:6px 12px;font-weight:600;font-size:14px}
+.sc .nm{position:absolute;top:14px;inset-inline-start:16px;font:800 34px "Noto Kufi Arabic",sans-serif;color:#e4bd5155}
+@media(max-width:1000px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.sg{grid-template-columns:minmax(0,1fr)}.sc{min-height:280px}}
+</style>
+<section class="band spec" id="special">
+  <div class="wrap">
+    <span class="kick">SPECIALIZED PROGRAMS</span>
+    <h2>برامج نوعية للأمن والسلامة</h2>
+    <p class="lede">برامج ميدانية متخصصة نقدّمها مع مراكز تدريب متخصصة في تركيا، للجهات الأمنية وفرق الطوارئ والأمن الصناعي.</p>
+    <div class="sg">
+      <a class="sc" href="topic.html#tccc"><img src="img-hse.webp" alt="" loading="lazy"><span class="nm">01</span><div class="bd"><span class="tg2">TCCC</span><h3>الإسعاف التكتيكي في الميدان</h3><p>إنقاذ الأرواح في الدقائق الأولى، حين يكون الخطر ما زال قائمًا: إيقاف النزيف، ومجرى الهواء، والإخلاء.</p><span class="go">اقرأ الشرح ←</span></div></a>
+      <a class="sc" href="topic.html#eod"><img src="img-security.webp" alt="" loading="lazy"><span class="nm">02</span><div class="bd"><span class="tg2">EOD</span><h3>التعامل مع الأجسام المشبوهة والمتفجرات</h3><p>توعية للعاملين في المنشآت الحيوية، وتأهيل متقدم لفنيي الجهات المختصة.</p><span class="go">اقرأ الشرح ←</span></div></a>
+      <a class="sc" href="programs.html#crime"><img src="img-audit.webp" alt="" loading="lazy"><span class="nm">03</span><div class="bd"><span class="tg2">CRIME SCENE</span><h3>التحقيق في مسرح الجريمة</h3><p>إدارة مسرح الجريمة وفق المعايير الدولية، وجمع الأدلة وتوثيقها بتقنيات جنائية متقدمة.</p><span class="go">تفاصيل البرنامج ←</span></div></a>
+      <a class="sc" href="topic.html#fire"><img src="img-hsse.webp" alt="" loading="lazy"><span class="nm">04</span><div class="bd"><span class="tg2">FIRE &amp; EMERGENCY</span><h3>مكافحة الحريق والتمرين العملي</h3><p>من استخدام الطفايات وتمارين الإخلاء إلى حرائق المنشآت النفطية وإعداد مدربي السلامة من الحرائق.</p><span class="go">اقرأ الشرح ←</span></div></a>
+    </div>
   </div>
 </section>
 
@@ -175,6 +207,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <h2>برامج مميزة</h2>
     <p class="lede">برامج كبيرة نقدّمها كمشروعات متكاملة: تحليل احتياج، ثم تدريب حسب الأدوار، ثم دعم التطبيق في العمل.</p>
     <div class="fp" id="fp"></div>
+    <p style="margin-top:26px"><a class="btn p" href="programs.html">برامج الشهادات المتخصصة (25 برنامجًا) ←</a></p>
   </div>
 </section>
 
