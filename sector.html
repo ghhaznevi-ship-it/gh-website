@@ -110,12 +110,14 @@ footer b{color:#fff}
 <footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</span><span>© <span id="yr"></span> جميع الحقوق محفوظة</span></div></footer>
 
 <script src="scenes.js"></script>
-<script src="sectors.js"></script>
 <script src="courses.js"></script>
 <script src="areas.js"></script>
-<script src="details.js"></script>
 <script>
-{
+(async()=>{
+const J=async p=>{try{const r=await fetch(p,{cache:'no-cache'});return r.ok?await r.json():null}catch(_){return null}};
+const [SJ,DJ]=await Promise.all([J('data/sectors.json'),J('data/details.json')]);
+window.GH_SECTORS=((SJ&&SJ.sectors)||[]).map(s=>({id:s.id,name:s.name,home:!!s.home,d:s.description||'',area:s.area||s.name,cats:s.cats||[],q:s.search||'',scene:s.scene||'gov',img:s.image||''}));
+window.GH_DETAILS=Object.fromEntries(((DJ&&DJ.courses)||[]).map(c=>[c.name,c]));
 const $=id=>document.getElementById(id);
 const SEC=window.GH_SECTORS||[],CATS=window.GH_CATS||[],KINDS=window.GH_KINDS||[],C=window.GH_COURSES||[],AR=window.GH_AREAS||[],DET=window.GH_DETAILS||{};
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -126,7 +128,7 @@ let S,list=[],lim=12;
 const pick=()=>{S=SEC.find(x=>x.id===location.hash.slice(1))||SEC[0];
  document.title=S.name+' | GH Group';
  const A=AR.find(a=>a.s===S.area);
- $('ph').innerHTML=window.ghScene(S.scene)+`<img src="images/sectors/${S.id}.jpg" alt="" onerror="this.remove()">`;
+ $('ph').innerHTML=window.ghScene(S.scene)+`<img src="${S.img||`images/sectors/${S.id}.jpg`}" alt="" onerror="this.remove()">`;
  $('cn').textContent=S.name;$('t').textContent=S.name;$('d').textContent=S.d;
  const ci=S.cats.map(c=>CATS.indexOf(c)).filter(i=>i>=0),qq=S.q?norm(S.q):'';
  list=C.filter(c=>(ci.length?ci.includes(c[1]):true)&&(!qq||norm(c[0]).includes(qq)));
@@ -152,7 +154,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.cr');if(b){open
 $('dx').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 addEventListener('hashchange',pick);pick();
 $('yr').textContent=new Date().getFullYear();
-}
+})();
 </script>
 </body>
 </html>

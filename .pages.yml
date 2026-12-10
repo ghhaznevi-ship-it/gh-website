@@ -1,0 +1,41 @@
+# لوحة التحكم (Pages CMS) — app.pagescms.org
+media:
+  input: images
+  output: /images
+content:
+  - name: sectors
+    label: القطاعات
+    type: file
+    path: data/sectors.json
+    format: json
+    fields:
+      - name: sectors
+        label: القطاعات
+        type: object
+        list: true
+        fields:
+          - { name: name, label: اسم القطاع, type: string, required: true }
+          - { name: image, label: صورة القطاع, type: image }
+          - { name: description, label: الوصف, type: text }
+          - { name: home, label: يظهر في الصفحة الرئيسية, type: boolean }
+          - { name: id, label: "المعرّف (لا تغيّره)", type: string, required: true }
+          - { name: area, label: "اسم القطاع في ملف المجالات (لا تغيّره)", type: string }
+          - { name: cats, label: "مجالات البحث المرتبطة (لا تغيّرها)", type: string, list: true }
+          - { name: search, label: "كلمة بحث بديلة (اختياري)", type: string }
+          - { name: scene, label: "الرسم الاحتياطي: oil, power, bank, safety, digital, cyber, gov, academic", type: string }
+  - name: details
+    label: تفاصيل الدورات
+    type: file
+    path: data/details.json
+    format: json
+    fields:
+      - name: courses
+        label: الدورات
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "اسم الدورة (منسوخ حرفيًا من الموقع)", type: string, required: true }
+          - { name: about, label: نبذة عن الدورة, type: text }
+          - { name: who, label: الفئة المستهدفة, type: string }
+          - { name: goals, label: أهداف الدورة, type: string, list: true }
+          - { name: topics, label: محاور الدورة, type: string, list: true }

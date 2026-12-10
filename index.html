@@ -347,11 +347,14 @@ footer b{color:#fff}
 <footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</span><span>© <span id="yr"></span> جميع الحقوق محفوظة</span></div></footer>
 
 <script src="scenes.js"></script>
-<script src="sectors.js"></script>
 <script src="courses.js"></script>
 <script src="areas.js"></script>
 <script>
-{
+(async()=>{
+const J=async p=>{try{const r=await fetch(p,{cache:'no-cache'});return r.ok?await r.json():null}catch(_){return null}};
+const [SJ,DJ]=await Promise.all([J('data/sectors.json'),J('data/details.json')]);
+window.GH_SECTORS=((SJ&&SJ.sectors)||[]).map(s=>({id:s.id,name:s.name,home:!!s.home,d:s.description||'',area:s.area||s.name,cats:s.cats||[],q:s.search||'',scene:s.scene||'gov',img:s.image||''}));
+window.GH_DETAILS=Object.fromEntries(((DJ&&DJ.courses)||[]).map(c=>[c.name,c]));
 const $=id=>document.getElementById(id);
 const ic={
  cap:'<path d="M4 18l16-8 16 8-16 8-16-8z"/><path d="M10 21v8c3 3 7 4 10 4s7-1 10-4v-8"/>',
@@ -397,7 +400,7 @@ const stop=()=>clearInterval(timer);
 const hero=$('top');hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',start);sl.addEventListener('touchstart',stop,{passive:true});start();
 
 const SEC=window.GH_SECTORS||[];const AN={};(window.GH_AREAS||[]).forEach(x=>AN[x.s]=x.n);
-const tile=x=>`<a class="tile" href="sector.html#${x.id}"><div class="ph">${scene(x.scene)}<img src="images/sectors/${x.id}.jpg" alt="" loading="lazy" onerror="this.remove()"></div>${AN[x.area]?`<span class="n">${AN[x.area]} دورة</span>`:''}<div class="tx"><h3>${x.name}</h3><p>${x.d}</p></div></a>`;
+const tile=x=>`<a class="tile" href="sector.html#${x.id}"><div class="ph">${scene(x.scene)}<img src="${x.img||`images/sectors/${x.id}.jpg`}" alt="" loading="lazy" onerror="this.remove()"></div>${AN[x.area]?`<span class="n">${AN[x.area]} دورة</span>`:''}<div class="tx"><h3>${x.name}</h3><p>${x.d}</p></div></a>`;
 $('tiles').innerHTML=SEC.filter(x=>x.home).map(tile).join('');
 $('allsec').innerHTML='<b style="align-self:center;margin-inline-end:6px">قطاعات أخرى:</b>'+SEC.filter(x=>!x.home).map(x=>`<a href="sector.html#${x.id}">${x.name}</a>`).join('');
 
@@ -476,7 +479,7 @@ $('f').addEventListener('submit',e=>{
 $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='تم النسخ'}catch(_){$('cp').textContent='انسخ النص يدويًا'}});
 $('yr').textContent=new Date().getFullYear();
 try{const rq=sessionStorage.getItem('gh_req');if(rq&&location.hash==='#contact'){$('d').value='أرغب في دورة: '+rq;sessionStorage.removeItem('gh_req')}}catch(_){}
-}
+})();
 </script>
 </body>
 </html>
