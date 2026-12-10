@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <a class="logo" href="#top"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
     <div class="links" id="links">
-      <a href="#sectors">القطاعات</a><a href="#areas">مجالات التدريب</a><a href="#featured">برامج مميزة</a><a href="#search">ابحث عن دورة</a><a href="#about">من نحن</a><a href="#method">منهجنا</a><a href="#academic">الدراسات العليا</a><a href="#contact">تواصل معنا</a>
+      <a href="#why">ما يميزنا</a><a href="#sectors">القطاعات</a><a href="#areas">مجالات التدريب</a><a href="#featured">برامج مميزة</a><a href="#search">ابحث عن دورة</a><a href="#about">من نحن</a><a href="#method">منهجنا</a><a href="#academic">الدراسات العليا</a><a href="#contact">تواصل معنا</a>
     </div>
     <div class="lang"><a href="index.html" aria-current="true">ع</a><a href="en.html">EN</a><a href="tr.html">TR</a></div>
   </nav>
@@ -85,12 +85,31 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   <div class="ctl"><button class="arr" id="prev" aria-label="السابق">›</button><div class="dots" id="dots"></div><button class="arr" id="next" aria-label="التالي">‹</button></div>
 </section>
 <div style="background:var(--crude);color:#fff"><div class="facts">
-  <div><b>24</b><span>مجالًا وإدارة يغطيها منهجنا</span></div>
-  <div><b>3</b><span>مستويات تطوير: تأسيس، تطبيق، تقدّم</span></div>
-  <div><b>4</b><span>مكاتب في ليبيا وتركيا والمملكة المتحدة</span></div>
-  <div><b>+5,000</b><span>دورة وبرنامج في 16 مجالًا</span></div>
+  <div><b>2014</b><span>تأسست المجموعة في إسطنبول</span></div>
+  <div><b>10</b><span>مناهج متدرجة من الدورة القصيرة إلى الدكتوراه</span></div>
+  <div><b>+500</b><span>دورة في أكثر من 20 مجالًا</span></div>
+  <div><b>7</b><span>دول نُفّذت فيها برامجنا</span></div>
 </div></div>
 
+
+<style>
+.why .tg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.tc{position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.tc:hover{transform:translateY(-3px);box-shadow:0 12px 30px #28244622}
+.tc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
+.tc div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tc b{font-size:17px;line-height:1.45}.tc span{color:var(--mute);font-size:14px;flex:1}
+.tc em{font-style:normal;color:var(--steel);font-weight:600;font-size:14px}
+.tc.big{grid-column:span 2}.tc.big img{aspect-ratio:16/8.1}
+@media(max-width:1000px){.why .tg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.why .tg{grid-template-columns:minmax(0,1fr)}.tc.big{grid-column:auto}}
+</style>
+<section class="band why" id="why">
+  <div class="wrap">
+    <h2>ما يميّز GH</h2>
+    <p class="lede">مجالات نعمل فيها من الاستشارة إلى التأهيل والتطبيق. اضغط على أي مجال لتقرأ كيف نعمل فيه.</p>
+    <div class="tg" id="tg"></div>
+  </div>
+</section>
 
 <style>
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
@@ -175,7 +194,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 <section class="band" id="search">
   <div class="wrap">
     <h2>ابحث عن دورة</h2>
-    <p class="lede">أكثر من 5,000 دورة وبرنامج في 16 مجالًا. ابحث بالاسم أو اختر المجال. لم تجد ما تحتاجه؟ نصمّم برنامجًا خاصًا لجهتك.</p>
+    <p class="lede">ابحث في دليل دوراتنا بالاسم أو اختر المجال. لم تجد ما تحتاجه؟ نصمّم برنامجًا خاصًا لجهتك.</p>
     <div class="finder">
       <label>اسم الدورة أو كلمة<input id="q" type="search" placeholder="مثال: سلامة، Oracle، صيانة"></label>
       <label>المجال<select id="fs"></select></label>
@@ -201,7 +220,8 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <div>
       <img src="logo480.png" alt="شعار مجموعة GH للتدريب والتطوير والتخطيط والاستشارات" width="150" height="150" style="display:block;margin-bottom:20px">
       <h2>من نحن</h2>
-      <p class="lede">مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات (GH Group) جهة لتطوير وتنسيق وإدارة مشروعات التحديث التكنولوجي والتطوير المؤسسي، وبناء الشراكات التي تمكّن تنفيذها واستدامتها.</p>
+      <p class="lede">مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات (GH Group) مجموعة تركية تأسست في إسطنبول عام 2014، بدأت بفتح أبواب الدراسات العليا لمئات الطلبة في الجامعات التركية، ثم تحولت إلى شريك مؤسسي يصمم ويدير برامج بناء القدرات للجهات الحكومية والشركات، وفي مقدمتها شركات القطاع النفطي. تعمل في ليبيا عبر فرع معتمد ومسجل لدى وزارة الاقتصاد في طرابلس، وفي المملكة المتحدة عبر فرع للتنسيق الأكاديمي.</p>
+      <p class="lede">نُفّذت برامج المجموعة في ليبيا وتركيا وبريطانيا وتونس ومصر وسلطنة عُمان والإمارات. ونرى أن الاستثمار في الإنسان هو أعظم استثمار للمستقبل.</p>
       <p class="lede">نبدأ دائمًا من احتياج الجهة والنتيجة التي تريدها، ثم نختار الحل التقني والتنظيمي المناسب، ونحدد دورنا ودور الشركاء، ونضع خطة للتنفيذ والتبنّي وقياس الأثر. والتدريب عندنا جزء من مشروع متكامل، لا غاية بحد ذاته.</p>
     </div>
     <div class="pillars" id="pillars"></div>
@@ -266,8 +286,8 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 </style>
 <section class="band" id="programs">
   <div class="wrap">
-    <h2>صيغ البرامج والمسارات</h2>
-    <p class="lede">من الدورة القصيرة إلى الدراسات العليا، نختار الصيغة التي تناسب الفئة والهدف والوقت المتاح.</p>
+    <h2>المناهج التدريبية العشرة</h2>
+    <p class="lede">عشرة مناهج في سلّم واحد؛ وما يُنجز في درجة يُحتسب في الدرجة التي بعدها. يُحدَّد المنهج الأنسب بعد تحليل الاحتياج.</p>
     <table class="prog stack"><thead><tr><th>الصيغة</th><th>المدة</th><th>لمن تناسب</th></tr></thead><tbody id="prog"></tbody></table>
     <p class="note">نحسب مدد البرامج بالأسبوع على أساس 30 ساعة تدريبية أسبوعيًا، وتُنفَّذ حضوريًا في مواقع الجهة أو في مراكز التدريب داخل ليبيا وخارجها، أو عن بُعد أو بصيغة مدمجة.</p>
   </div>
@@ -329,10 +349,11 @@ textarea{min-height:110px;resize:vertical}
     <div>
       <h2>مكاتبنا</h2>
       <div class="offs">
-        <div><b>طرابلس، ليبيا</b><span>حي الأندلس</span><span class="ltr">+218 94 247 0000</span></div>
-        <div><b>أنقرة، تركيا</b><span class="ltr">Korkutreis Mah., Necatibey Cad. No:20/21, Çankaya</span><span class="ltr">+90 312 809 26 56</span></div>
-        <div><b>إسطنبول، تركيا</b><span class="ltr">Ayvansaray Cad. 45, Balat</span><span class="ltr">+90 850 474 74 75</span></div>
-        <div><b>المملكة المتحدة</b><span class="ltr">Smeaton Manor Stables, North Yorkshire, DL6 2NF</span></div>
+        <div><b>طرابلس، ليبيا</b><span>شارع طريف بن مالك، حي الأندلس</span><span class="ltr">+218 94 247 0000</span></div>
+        <div><b>إسطنبول، تركيا</b><span class="ltr">Topkapı, Ayvansaray Cad. No:45, Balat</span><span class="ltr">+90 505 417 77 19</span></div>
+        <div><b>أنقرة، تركيا</b><span class="ltr">Korkutreis Mah. Necatibey Cad. No:21/20</span><span class="ltr">+90 553 171 71 96</span></div>
+        <div><b>المملكة المتحدة</b><span class="ltr">Great Smeaton, Northallerton, DL6 2NF</span><span class="ltr">+44 7971 868129</span></div>
+        <div><b>تونس</b><span>وجهة إقليمية لتنفيذ الدورات وورش العمل</span></div>
         <div><b>البريد الإلكتروني</b><span class="ltr">info@ghgroup.tr</span></div>
       </div>
     </div>
@@ -344,9 +365,10 @@ footer{background:var(--crude);color:#aeb8c2;padding:32px max(5vw,16px);font-siz
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
 footer b{color:#fff}
 </style>
-<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</span><span>© <span id="yr"></span> جميع الحقوق محفوظة</span></div></footer>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</span><span>© <span id="yr"></span> جميع الحقوق محفوظة</span><small style="flex-basis:100%;color:#9a96b5;font-size:12.5px">الصور في هذا الموقع توضيحية مولّدة بالذكاء الاصطناعي. ذكر أسماء الجهات والمعايير والمنتجات لأغراض الوصف فقط، ولا يعني اعتمادًا أو شراكة مباشرة ما لم يُنص على ذلك. تُحدَّد البرامج والرسوم والشهادات والجهات المانحة في العرض الفني والمالي المعتمد.</small></div></footer>
 
 <script src="scenes.js"></script>
+<script src="topics.js"></script>
 <script src="courses.js"></script>
 <script src="areas.js"></script>
 <script>
@@ -378,13 +400,16 @@ $('pillars').innerHTML=pil.map(([n,t,p])=>`<div><i>${n}</i><span><b>${t}</b><p>$
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const scene=window.ghScene;
 const slides=[
- ['oil','النفط والغاز','شريككم في التحديث والتطوير وبناء القدرات لقطاع النفط والغاز','برامج ومشروعات للمؤسسات النفطية والشركات التابعة لها: الإنتاج والتكرير والتسويق والنقل والصيانة والسلامة.','oil'],
- ['power','الكهرباء والطاقة','كوادر جاهزة لتشغيل الشبكات والمحطات وصيانتها','تدريب فني وإشرافي في التوليد والنقل والتوزيع، والسلامة الكهربائية والاعتمادية، ودبلومات مهنية في الكهرباء.','power'],
- ['bank','المصارف والمال','تطوير الكفاءات المصرفية والامتثال والتحول الرقمي','برامج في إدارة المخاطر ومكافحة غسل الأموال وخدمة العملاء والخدمات الرقمية للمصارف والمؤسسات المالية.','bank'],
- ['safety','السلامة والأمن الصناعي','سلامة العمليات وحماية المنشآت أولوية في كل مشروع','الصحة والسلامة والبيئة (HSSE)، والتفتيش ونزاهة الأصول، والأمن الصناعي ومراقبة خطوط الأنابيب، والاستجابة للطوارئ.','hse'],
- ['digital','التحول الرقمي وOracle والأمن السيبراني','أنظمة حديثة وفرق تعرف كيف تستخدمها وتحميها','تدريب Oracle EBS حسب الأدوار وخطط التبنّي الرقمي، وبرامج الأمن السيبراني لحماية أنظمة المؤسسة والأنظمة الصناعية.','it'],
- ['academic','الدراسات العليا','ماجستير مهني ودبلومات بالشراكة مع معهد التخطيط','مسارات أكاديمية ومهنية للعاملين في المؤسسات، منها الدبلوم الوطني العالي HND والماجستير المهني والدراسات العليا.','academic']];
-$('slides').innerHTML=slides.map(([k,sm,t,p,f],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${f==='academic'?'<a class="btn p" href="#academic">تعرّف على البرامج</a>':`<a class="btn p" href="sector.html#${f}">استعرض الدورات</a>`}<a class="btn g" href="#contact">اطلب عرضًا</a></div></div><div class="pic"><img src="img-${{oil:'oil',power:'power',bank:'bank',safety:'hse',digital:'it',academic:'academic'}[k]}.webp" alt="${sm}" width="1600" height="1200"${n?' loading="lazy"':''}></div></div>`).join('');
+ ['oil','النفط والغاز','شريككم في التحديث والتطوير وبناء القدرات لقطاع النفط والغاز','برامج ومشروعات للمؤسسات النفطية والشركات التابعة لها: الإنتاج والتكرير والتسويق والنقل والصيانة والسلامة.','oil','applied','التدريب التطبيقي'],
+ ['security','الأمن الصناعي','نحمي المنشآت والأفراد والأصول','تقييم التهديدات، والخطط الأمنية، وغرف المراقبة، وأمن الموانئ وخطوط الأنابيب، وأمن أنظمة التحكم الصناعي، مع تأهيل الكوادر على مسارات متدرجة.','security','security','اقرأ الشرح'],
+ ['hse','الصحة والسلامة والبيئة','من الالتزام على الورق إلى ثقافة سلامة يومية','أنظمة ISO 45001 وISO 14001، وتحليل المخاطر، والطوارئ والإخلاء، والوقاية من الحريق، وحماية البيئة، وتأهيل الأفراد والقادة.','hse','hse','اقرأ الشرح'],
+ ['hsse','مكافحة الحريق والطوارئ','تدريب عملي على الأرض لفرق الإطفاء والطوارئ','مكافحة الحريق في المنشآت النفطية، وتخطيط الاستجابة، وتمارين الإخلاء والإطفاء، والإسعافات الأولية، والتوعية بغاز H₂S.','hse','fire','اقرأ الشرح'],
+ ['maint','التدريب التطبيقي','نحوّل المعرفة إلى ممارسة، والممارسة إلى أداء','برنامج من سبع وحدات على 36 أسبوعًا في مختبرات جامعات شريكة: تحاليل الوقود، والمحفزات، وتصميم المنشآت، والذكاء الاصطناعي.','oil','applied','اقرأ الشرح'],
+ ['oracle','Oracle والتحول الرقمي','نظام يُستخدم بشكل صحيح، لا نظام مركّب فقط','تأهيل مستخدمي Oracle EBS وFusion حسب الدور، والتبنّي الرقمي داخل لحظة العمل، والبيانات والذكاء الاصطناعي والأمن السيبراني.','it','digital','اقرأ الشرح'],
+ ['quality','الجودة والبنية التحتية للجودة','منظومة تبني الثقة في المنتج الوطني','الاعتماد نحو الاعتراف الدولي، وإعداد المقيّمين والمفتشين والمدققين، والمختبرات والمعايرة، والمواصفات وعلامة الجودة.','quality','quality','اقرأ الشرح'],
+ ['power','الكهرباء والطاقة','كوادر جاهزة لتشغيل الشبكات والمحطات وصيانتها','تدريب فني وإشرافي في التوليد والنقل والتوزيع، والسلامة الكهربائية والاعتمادية، ودبلومات مهنية في الكهرباء.','power','',''],
+ ['bank','المصارف والمال','تطوير الكفاءات المصرفية والامتثال والتحول الرقمي','برامج في إدارة المخاطر ومكافحة غسل الأموال والصيرفة الإسلامية وخدمة العملاء والخدمات الرقمية للمصارف.','bank','','']];
+$('slides').innerHTML=slides.map(([k,sm,t,p,f,tp,tl],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${tp?`<a class="btn p" href="topic.html#${tp}">${tl}</a><a class="btn g" href="sector.html#${f}">الدورات</a>`:`<a class="btn p" href="sector.html#${f}">استعرض الدورات</a>`}<a class="btn g" href="#contact">اطلب عرضًا</a></div></div><div class="pic"><img src="img-${k}.webp" alt="${sm}" width="1600" height="1200"${n?' loading="lazy"':''}></div></div>`).join('');
 const sl=$('slides'),items=[...sl.children];let cur=0,timer;
 $('dots').innerHTML=items.map((_,n)=>`<button aria-label="الشريحة ${n+1}"></button>`).join('');
 const dots=[...$('dots').children];
@@ -399,6 +424,9 @@ const start=()=>{if(!reduce){clearInterval(timer);timer=setInterval(()=>{const r
 const stop=()=>clearInterval(timer);
 const hero=$('top');hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',start);sl.addEventListener('touchstart',stop,{passive:true});start();
 
+
+const TP=window.GH_TOPICS||{};
+$('tg').innerHTML=['security','hse','applied','fire','digital','quality'].filter(k=>TP[k]).map((k,i)=>`<a class="tc${i<2?' big':''}" href="topic.html#${k}"><img src="${TP[k].img}" alt="" loading="lazy" width="1600" height="1000"><div><b>${TP[k].name}</b><span>${TP[k].lead}</span><em>اقرأ الشرح ←</em></div></a>`).join('');
 const SEC=window.GH_SECTORS||[];const AN={};(window.GH_AREAS||[]).forEach(x=>AN[x.s]=x.n);
 const tile=x=>`<a class="tile" href="sector.html#${x.id}"><div class="ph">${scene(x.scene)}<img src="${x.img||`images/sectors/${x.id}.jpg`}" alt="" loading="lazy" onerror="this.remove()"></div>${AN[x.area]?`<span class="n">${AN[x.area]} دورة</span>`:''}<div class="tx"><h3>${x.name}</h3><p>${x.d}</p></div></a>`;
 $('tiles').innerHTML=SEC.filter(x=>x.home).map(tile).join('');
@@ -451,7 +479,7 @@ paint();
 const st=[['فهم الطلب','نطاق واضح وخطة عمل ومسؤوليات'],['تحليل الوظائف','خريطة وظائف ومتطلبات كفاءة'],['التشخيص','أدلة على نقاط القوة والفجوات'],['خطة التطوير','مسارات ومستويات دخول وجدول'],['التنفيذ والتقييم','سجلات تنفيذ ونتائج تقييم'],['متابعة الأثر','تقرير نتائج وتوصيات، بعد 30 و60 و90 يومًا']];
 $('steps').innerHTML=st.map(([t,p])=>`<li><b>${t}</b><span>${p}</span></li>`).join('');
 
-const pr=[['دورات قصيرة','1 – 2 أسبوع','احتياج محدد وفئة معروفة'],['برامج تأهيلية','2 · 6 · 13 · 26 أسبوعًا','تأهيل متكامل لوظيفة أو دور جديد'],['مسارات بمستويين','أسبوع لكل مستوى','تدرّج سريع، والمستوى الثاني غالبًا خارج ليبيا'],['مسارات متدرجة VT / HT','حسب المسار','تطوير فني أو إشرافي على 3 مستويات'],['دبلومات مهنية','1 – 3 أشهر','الراغبون في تخصص عملي دون مسار جامعي، كالكهرباء والذكاء الاصطناعي'],['الدبلوم الوطني العالي HND','52 أسبوعًا','مسار تقني ومهني معتمد'],['ماجستير مهني','حسب البرنامج','العاملون في المؤسسات، بالشراكة مع معهد التخطيط'],['ماجستير ودكتوراه','حسب البرنامج','القيادات والمتخصصون، منها مسار السلامة المهنية للنفط والغاز']];
+const pr=[['الدورات القصيرة','أسبوع أو أسبوعان','تدخل سريع لمهارة محددة، بشهادة إتمام'],['الدورات التأهيلية','حزم 2 · 6 · 13 · 26 أسبوعًا','من 60 إلى 780 ساعة، بورش ومحاكاة وقياس قبلي وبعدي'],['المسارات ثنائية المستوى','أسبوع لكل مستوى','تأسيس داخلي ثم تطبيق، والمستوى الثاني غالبًا خارجي'],['المسارات المتدرجة VT / HT','ثلاثة مستويات','مسارات عمودية للتخصص وأفقية للإشراف، ببوابات انتقال'],['الدبلومات المتدرجة','3 مراحل × 360 ساعة','36 أسبوعًا: تأسيس ومتوسط ومتقدم مع مشروع'],['التدريب المهني (الدبلومات المهنية)','شهر إلى 3 أشهر','120 – 360 ساعة للشباب والمرأة والموظفين، مع معهد التخطيط'],['التدريب التطبيقي','7 وحدات · 36 أسبوعًا','مختبرات جامعات تركية في النفط والبتروكيماويات'],['الدبلوم الوطني العالي HND','52 أسبوعًا','مناهج بريطانية تُنفَّذ في جامعات شريكة في تركيا'],['الماجستير المهني','وفق لوائح المعهد','داخل ليبيا مع معهد التخطيط – طرابلس'],['الدراسات العليا: ماجستير ودكتوراه','حسب الجامعة','جامعات تركية وأوروبية، حضورًا في تركيا أو عن بُعد']];
 $('prog').innerHTML=pr.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
 
 const op=[['برنامج محدد','احتياج واضح وفئة معروفة'],['تشخيص وتطوير إدارة','فهم الكفاءات والفجوات وبناء خطة'],['مشروع تجريبي','تجربة المنهج في إدارة واحدة قبل التوسع'],['تطبيق على عدة إدارات','تنفيذ مرحلي حسب الأولويات']];
