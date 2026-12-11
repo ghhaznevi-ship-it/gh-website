@@ -1,0 +1,20 @@
+{
+ "courses": [
+  {
+   "name": "Oracle EBS: General Ledger (GL)",
+   "about": "A practical course on the General Ledger module of Oracle E-Business Suite, built around the daily operations of finance departments.",
+   "who": "Accountants and finance staff using Oracle EBS",
+   "goals": [
+    "Entering, reviewing and posting daily journal entries",
+    "Managing and closing accounting periods",
+    "Producing the core financial reports from the system"
+   ],
+   "topics": [
+    "Account structure and chart of accounts",
+    "Manual and recurring journals",
+    "Month-end and year-end closing",
+    "Financial reports"
+   ]
+  }
+ ]
+}

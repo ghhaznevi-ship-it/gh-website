@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sectors | GH Group</title>
+<meta name="claude:search" content="A sector page on the GH Group website: the sector’s image and description, its training areas with examples, and the course list with search and details for each course. Navy and gold colours.">
+<meta name="description" content="GH Group — technology modernization, institutional development and capacity building for the oil, energy and public sectors in Libya and the region.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, confident, industrial — a serious partner for state oil & energy bodies
+   IDEA: an engineering plant drawing — blueprint lines, numbered tags, pipe runs
+   PICTURE: a layered refinery skyline at dusk with a live flare, drawn in SVG
+   COLOUR and TYPE: crude charcoal, steel blue, flare orange; Noto Kufi Arabic titles + IBM Plex Sans Arabic
+   LAYOUT: dark hero band, white working sections ruled like a drawing sheet, dark footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--steel:light-dark(#3a3570,#c9c3f0);--flare:#e4bd51;--crude:#282446}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans","IBM Plex Sans",sans-serif;line-height:1.3;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font:600 16px "IBM Plex Sans",sans-serif}
+.btn.p{background:var(--flare);color:#282446}.btn.p:hover{background:#d4a93a}
+.btn.g{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--flare);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.mark{width:44px;height:44px;display:block}
+.logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
+.links{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}.links a[aria-current=page]{color:#e4bd51;font-weight:600}
+.lang{display:flex;gap:6px;font-size:13px;direction:ltr}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
+.lang-m{display:none!important}.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
+@media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}.links .lang-m{display:block!important;color:#e4bd51}}
+</style>
+<header>
+  <nav class="nav" aria-label="Main menu">
+    <a class="logo" href="en.html"><img class="mark" src="logo96.png" alt="GH Group logo" width="44" height="44"><span><b>GH Group</b><small>Training · Development · Consulting</small></span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="en.html">Home</a><a href="about-en.html">About Us</a><a href="en.html#why">Why GH</a><a href="en.html#sectors">Sectors</a><a href="en.html#method">Our Approach</a><a href="en.html#special">Specialized Programs</a><a href="programs-en.html">Certificate Programs</a><a href="en.html#search">Find a Course</a><a href="en.html#academic">Postgraduate Studies</a><a href="en.html#contact">Contact Us</a><a class="lang-m" lang="ar" href="sector.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">العربية</a>
+    </div>
+    <div class="lang"><a href="sector.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">ع</a><a href="sector-en.html" aria-current="true" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">EN</a></div>
+  </nav>
+</header>
+
+<style>
+.shero{position:relative;color:#fff;background:var(--crude);isolation:isolate;min-height:360px;display:flex;align-items:flex-end}
+.shero .ph,.shero .ph svg,.shero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.shero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#1c1934f5 10%,#1c1934b3 55%,#1c193466)}
+.shero .wrap{width:100%;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.crumb{font-size:14px;color:#cfcbe3}.crumb a{color:#cfcbe3}
+.shero h1{font-size:clamp(30px,4.4vw,48px);margin-top:10px}
+.shero p{max-width:70ch;color:#e3e0f1;font-size:17.5px;margin:14px 0 20px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:22px}.stats b{color:var(--flare);font:800 26px "IBM Plex Sans",sans-serif}.stats span{color:#cfcbe3;font-size:14px;margin-inline-start:6px}
+.ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.ac2{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.ac2 h3{margin:0;font-size:16.5px;line-height:1.5;display:flex;justify-content:space-between;gap:10px}
+.ac2 h3 span{flex:none;background:var(--crude);color:var(--flare);border-radius:4px;padding:0 8px;font-size:13px;line-height:24px;height:24px}
+.ac2 ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px}
+.ac2 li{border-top:1px dashed var(--line)}.ac2 li button{all:unset;cursor:pointer;display:block;padding:6px 0;color:var(--mute);min-height:24px}.ac2 li button:hover{color:var(--ink);text-decoration:underline}
+.panel{background:var(--panel)}
+.finder{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;margin-top:22px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select{font:16px "IBM Plex Sans",sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.cr{all:unset;box-sizing:border-box;cursor:pointer;border:1px solid var(--line);border-inline-start:4px solid var(--flare);border-radius:6px;padding:14px 16px;background:var(--bg);display:block}
+.cr:hover{border-color:var(--steel)}.cr:focus-visible{outline:3px solid var(--flare)}
+.cr b{display:block;font-size:16px;line-height:1.5}.cr .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cr .m span{font-size:13px;background:var(--panel);border-radius:3px;padding:2px 8px;color:var(--mute)}
+.cnt{margin-top:16px;color:var(--mute);font-size:14.5px}.empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mute)}
+.others{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.others a{border:1px solid var(--line);border-radius:20px;padding:8px 14px;text-decoration:none;font-size:14.5px}
+dialog{border:0;border-radius:10px;padding:0;max-width:620px;width:calc(100% - 32px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px #0008}
+dialog::backdrop{background:#14122acc}
+.dh{background:var(--crude);color:#fff;padding:22px 24px}.dh small{color:var(--flare)}.dh h2{font-size:22px;margin-top:6px}
+.db{padding:20px 24px}.db dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:0}.db dt{color:var(--mute)}.db dd{margin:0;font-weight:600}
+.db h3{font-size:17px;margin:18px 0 8px}.db ul{margin:0;padding-inline-start:20px}
+.db .soon{background:var(--panel);border-radius:6px;padding:12px 14px;color:var(--mute);font-size:14.5px;margin-top:16px}
+.df{display:flex;gap:10px;flex-wrap:wrap;padding:0 24px 22px}
+@media(max-width:900px){.ag,.res{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ag,.res{grid-template-columns:minmax(0,1fr)}.finder{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="shero"><div class="ph" id="ph"></div><div class="wrap"><div class="crumb"><a href="en.html">Home</a> › <a href="en.html#sectors">Sectors</a> › <span id="cn"></span></div><h1 id="t"></h1><p id="d"></p><div class="stats" id="st"></div><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn p" href="#courses">Courses</a><a class="btn g" style="color:#fff" href="en.html#contact">Request a proposal for your organization</a></div></div></section>
+
+<section class="band" id="areas"><div class="wrap"><h2>Training Areas in the Sector</h2><p class="lede">Click any example course to search for it in the list.</p><div class="ag" id="ag"></div></div></section>
+
+<section class="band panel" id="courses"><div class="wrap"><h2>Sector Courses</h2>
+<div class="finder"><label>Search the sector’s courses<input id="q" type="search" placeholder="Course name or a word from it"></label><label>Type<select id="ff"></select></label></div>
+<p class="cnt" id="cnt"></p><div class="res" id="res"></div><button class="btn g" id="more" type="button" style="margin-top:16px" hidden>Show more</button>
+<h3 style="margin-top:44px">Other sectors</h3><div class="others" id="oth"></div></div></section>
+
+<dialog id="dlg"><div class="dh"><small id="dc"></small><h2 id="dt"></h2></div><div class="db" id="db"></div><div class="df"><a class="btn p" id="dreq" href="en.html#contact">Request this course</a><button class="btn g" type="button" id="dx">Close</button></div></dialog>
+
+<style>
+footer{background:var(--crude);color:#aeb8c2;padding:32px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer b{color:#fff}
+</style>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · GH Group for Training, Development, Planning and Consulting</span><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;background:#1877f2;padding:7px 14px;border-radius:8px;font-weight:600"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor;flex:none"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Follow us on Facebook</a><span>© <span id="yr"></span> All rights reserved</span></div></footer>
+
+<script src="scenes.js"></script>
+<script src="courses-en.js"></script>
+<script src="areas-en.js"></script>
+<script>
+(async()=>{
+const J=async p=>{try{const r=await fetch(p,{cache:'no-cache'});return r.ok?await r.json():null}catch(_){return null}};
+const [SJ,DJ]=await Promise.all([J('sectors-en.json'),J('details-en.json')]);
+window.GH_SECTORS=((SJ&&SJ.sectors)||[]).map(s=>({id:s.id,name:s.name,home:!!s.home,d:s.description||'',area:s.area||s.name,cats:s.cats||[],q:s.search||'',scene:s.scene||'gov',img:s.image||''}));
+window.GH_DETAILS=Object.fromEntries(((DJ&&DJ.courses)||[]).map(c=>[c.name,c]));
+const $=id=>document.getElementById(id);
+const SEC=window.GH_SECTORS||[],CATS=window.GH_CATS||[],KINDS=window.GH_KINDS||[],C=window.GH_COURSES||[],AR=window.GH_AREAS||[],DET=window.GH_DETAILS||{};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=t=>String(t).toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ً-ْ]/g,'').replace(/اوراكل/g,'oracle');
+const mb=$('menuBtn'),lk=$('links');mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+$('ff').innerHTML='<option value="">All types</option>'+KINDS.map((x,i)=>`<option value="${i}">${x}</option>`).join('');
+let S,list=[],lim=12;
+const pick=()=>{S=SEC.find(x=>x.id===location.hash.slice(1))||SEC[0];
+ document.title=S.name+' | GH Group';
+ const A=AR.find(a=>a.s===S.area);
+ $('ph').innerHTML=window.ghScene(S.scene)+`<img src="${S.img||`images/sectors/${S.id}.jpg`}" alt="" onerror="this.remove()">`;
+ $('cn').textContent=S.name;$('t').textContent=S.name;$('d').textContent=S.d;
+ const ci=S.cats.map(c=>CATS.indexOf(c)).filter(i=>i>=0),qq=S.q?norm(S.q):'';
+ list=C.filter(c=>(ci.length?ci.includes(c[1]):true)&&(!qq||norm(c[0]).includes(qq)));
+ $('st').innerHTML=(A?`<div><b>${A.a.length}</b><span>training areas</span></div>`:'')+`<div><b>${(A?A.n:list.length).toLocaleString('en')}</b><span>courses</span></div>`;
+ $('ag').innerHTML=A?A.a.map(([n,k,ex])=>`<div class="ac2"><h3>${esc(n)}<span>${k}</span></h3><ul>${ex.slice(0,3).map(x=>`<li><button type="button" data-x="${esc(x)}">${esc(x)}</button></li>`).join('')}</ul></div>`).join(''):'<p class="lede">This sector’s training areas will be added soon.</p>';
+ $('oth').innerHTML=SEC.filter(x=>x!==S).map(x=>`<a href="#${x.id}">${x.name}</a>`).join('');
+ $('q').value='';$('ff').value='';lim=12;render();scrollTo(0,0)};
+const render=()=>{const w=norm($('q').value.trim()).split(/\s+/).filter(Boolean),f=$('ff').value;
+ const r=list.filter(c=>(f===''||c[2]===+f)&&(!w.length||w.every(x=>norm(c[0]).includes(x))));
+ $('cnt').textContent=r.length?`${r.length.toLocaleString('en')} courses`:'';
+ $('res').innerHTML=r.length?r.slice(0,lim).map(c=>`<button type="button" class="cr" data-i="${C.indexOf(c)}"><b>${esc(c[0])}</b><div class="m"><span>${esc(KINDS[c[2]])}</span>${c[3]?`<span>${c[3]} hrs</span>`:''}${DET[c[0]]?'<span>Details available</span>':''}</div></button>`).join(''):'<div class="empty">No matching course. <a href="en.html#contact">Request a custom program</a>.</div>';
+ $('more').hidden=r.length<=lim};
+let tq;$('q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(()=>{lim=12;render()},150)});
+$('ff').addEventListener('input',()=>{lim=12;render()});$('more').addEventListener('click',()=>{lim+=12;render()});
+const dlg=$('dlg');
+const open=c=>{const d=DET[c[0]]||{};$('dc').textContent=S.name;$('dt').textContent=c[0];
+ const sec=(h,a)=>a&&a.length?`<h3>${h}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+ $('db').innerHTML=`<dl><dt>Field</dt><dd>${esc(CATS[c[1]])}</dd><dt>Type</dt><dd>${esc(KINDS[c[2]])}</dd>${c[3]?`<dt>Duration</dt><dd>${c[3]} training hours</dd>`:''}${d.who?`<dt>Target audience</dt><dd>${esc(d.who)}</dd>`:''}</dl>${d.about?`<p>${esc(d.about)}</p>`:''}${sec('Course objectives',d.goals)}${sec('Course topics',d.topics)}${d.goals?'':'<div class="soon">We are preparing a detailed description of this course. You can request the full content and objectives now, and the course can be adapted to your organization’s needs.</div>'}`;
+ $('dreq').href='en.html#contact';try{sessionStorage.setItem('gh_req',c[0])}catch(_){}
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')};
+document.addEventListener('click',e=>{const b=e.target.closest('.cr');if(b){open(C[+b.dataset.i]);return}
+ const x=e.target.closest('[data-x]');if(x){$('q').value=x.dataset.x.split(' ').slice(0,3).join(' ');lim=12;render();$('courses').scrollIntoView()}});
+$('dx').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+addEventListener('hashchange',pick);pick();
+$('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

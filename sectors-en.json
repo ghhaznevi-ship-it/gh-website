@@ -1,0 +1,247 @@
+{
+ "sectors": [
+  {
+   "id": "oil",
+   "name": "Oil & Gas",
+   "home": true,
+   "image": "img-oil.webp",
+   "description": "Programs for oil institutions and their subsidiaries covering production and field operations, refining, pipeline transportation, depots and ports, marketing and fuel stations, and inspection and asset integrity.",
+   "area": "Oil & Gas",
+   "cats": [
+    "Oil & Gas"
+   ],
+   "search": "",
+   "scene": "oil"
+  },
+  {
+   "id": "power",
+   "name": "Electricity",
+   "home": true,
+   "image": "img-power.webp",
+   "description": "Technical and supervisory qualification in generation, transmission and distribution, protection and SCADA systems, transformers and cables, electrical safety and smart grids.",
+   "area": "Electricity",
+   "cats": [
+    "Electricity"
+   ],
+   "search": "",
+   "scene": "power"
+  },
+  {
+   "id": "energy",
+   "name": "Energy & Renewable Energy",
+   "home": true,
+   "image": "img-energy.webp",
+   "description": "Solar and wind energy, energy efficiency and ISO 50001, storage and hybrid systems, hydrogen, and the economics of energy projects.",
+   "area": "Energy & Renewable Energy",
+   "cats": [
+    "Energy & Renewable Energy"
+   ],
+   "search": "",
+   "scene": "power"
+  },
+  {
+   "id": "bank",
+   "name": "Banking & Finance",
+   "home": true,
+   "image": "img-bank.webp",
+   "description": "Anti-money laundering and counter-terrorist financing, accounting and financial reporting, Islamic banking, risk management and compliance, and digital transformation in banks.",
+   "area": "Banking & Finance",
+   "cats": [
+    "Banking & Finance"
+   ],
+   "search": "",
+   "scene": "bank"
+  },
+  {
+   "id": "it",
+   "name": "Digital Transformation & IT",
+   "home": true,
+   "image": "img-it.webp",
+   "description": "Oracle EBS and ERP systems, cybersecurity, networks and cloud computing, data analytics and artificial intelligence, institutional digital transformation and e-government.",
+   "area": "Digital Transformation & IT",
+   "cats": [
+    "Digital Transformation & IT"
+   ],
+   "search": "",
+   "scene": "digital"
+  },
+  {
+   "id": "hse",
+   "name": "Occupational Health & Safety",
+   "home": true,
+   "image": "img-hse.webp",
+   "description": "Safety systems and ISO 45001, fire, emergencies and evacuation, work permits and high-risk work, process safety and first aid.",
+   "area": "Occupational Health & Safety",
+   "cats": [
+    "Occupational Safety, Health & Industrial Security"
+   ],
+   "search": "",
+   "scene": "safety"
+  },
+  {
+   "id": "quality",
+   "name": "Quality, Standards & Accreditation",
+   "home": true,
+   "image": "img-quality.webp",
+   "description": "Technical inspection, accreditation and conformity assessment, qualifying auditors and lead auditors, laboratories and ISO 17025, and institutional excellence.",
+   "area": "Quality, Standards & Accreditation",
+   "cats": [
+    "Quality, Standards & Accreditation"
+   ],
+   "search": "",
+   "scene": "gov"
+  },
+  {
+   "id": "security",
+   "name": "Security & Security Agencies",
+   "home": true,
+   "image": "img-security.webp",
+   "description": "Industrial and facility security, cybercrime and digital evidence, investigation and information analysis, border management, and security crisis management.",
+   "area": "Security & Security Agencies",
+   "cats": [
+    "Security, Defence & Security Agencies"
+   ],
+   "search": "",
+   "scene": "cyber"
+  },
+  {
+   "id": "mgmt",
+   "name": "Management & Leadership",
+   "home": true,
+   "image": "img-mgmt.webp",
+   "description": "Strategic planning, leadership and senior management, project management, procurement and supply chains, and risk, performance and change management.",
+   "area": "Management & Leadership",
+   "cats": [
+    "Management, Leadership & Human Resources"
+   ],
+   "search": "",
+   "scene": "gov"
+  },
+  {
+   "id": "hr",
+   "name": "Human Resources",
+   "home": false,
+   "image": "img-hr.webp",
+   "description": "Training needs analysis and impact measurement, performance and talent management, train-the-trainer, organizational structures and job analysis.",
+   "area": "Human Resources",
+   "cats": [
+    "Management, Leadership & Human Resources"
+   ],
+   "search": "Human Resources",
+   "scene": "gov"
+  },
+  {
+   "id": "env",
+   "name": "Environment",
+   "home": false,
+   "image": "img-env.webp",
+   "description": "Sustainability and ESG, environmental impact assessment, waste management, environmental monitoring and inspection, ISO 14001 and environmental auditing.",
+   "area": "Environment",
+   "cats": [
+    "Environment"
+   ],
+   "search": "",
+   "scene": "oil"
+  },
+  {
+   "id": "maint",
+   "name": "Maintenance, Engineering & Operations",
+   "home": false,
+   "image": "img-maint.webp",
+   "description": "Mechanical maintenance and equipment, maintenance and reliability management, welding, instrumentation and industrial control.",
+   "area": "Maintenance, Engineering & Operations",
+   "cats": [
+    "Maintenance, Engineering & Operations"
+   ],
+   "search": "",
+   "scene": "oil"
+  },
+  {
+   "id": "law",
+   "name": "Law & Contracts",
+   "home": false,
+   "image": "img-law.webp",
+   "description": "Legal affairs and legislation, contract drafting and management, arbitration and dispute resolution, and judicial procedures.",
+   "area": "Law & Contracts",
+   "cats": [
+    "Law & Contracts"
+   ],
+   "search": "",
+   "scene": "gov"
+  },
+  {
+   "id": "marketing",
+   "name": "Marketing, Sales & Customer Service",
+   "home": false,
+   "image": "img-marketing.webp",
+   "description": "Digital marketing and media, public relations, sales, customer service and customer experience.",
+   "area": "Marketing, Sales & Customer Service",
+   "cats": [],
+   "search": "marketing",
+   "scene": "bank"
+  },
+  {
+   "id": "edu",
+   "name": "Education & Training",
+   "home": false,
+   "image": "img-edu.webp",
+   "description": "Train-the-trainer, blended and e-learning, modern teaching methods, and educational program management.",
+   "area": "Education & Academic Training",
+   "cats": [
+    "Education & Training"
+   ],
+   "search": "",
+   "scene": "academic"
+  },
+  {
+   "id": "health",
+   "name": "Health & Medicine",
+   "home": false,
+   "image": "img-health.webp",
+   "description": "Primary care and nursing, occupational health and prevention, and healthcare institution management.",
+   "area": "Health & Medicine",
+   "cats": [
+    "Health & Medicine"
+   ],
+   "search": "",
+   "scene": "safety"
+  },
+  {
+   "id": "transport",
+   "name": "Transport & Aviation",
+   "home": false,
+   "image": "img-transport.webp",
+   "description": "Aviation and aviation safety, maritime transport and ports, logistics and cargo security.",
+   "area": "Transport & Aviation",
+   "cats": [
+    "Transport, Aviation & Logistics"
+   ],
+   "search": "",
+   "scene": "oil"
+  },
+  {
+   "id": "lang",
+   "name": "Languages",
+   "home": false,
+   "image": "img-lang.webp",
+   "description": "General and technical English, and communication skills.",
+   "area": "Languages",
+   "cats": [
+    "Languages & General Skills"
+   ],
+   "search": "",
+   "scene": "academic"
+  },
+  {
+   "id": "community",
+   "name": "Community Development",
+   "home": false,
+   "image": "img-community.webp",
+   "description": "Community development and empowerment programs.",
+   "area": "Community & Social Development",
+   "cats": [],
+   "search": "development",
+   "scene": "gov"
+  }
+ ]
+}
