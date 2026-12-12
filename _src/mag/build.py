@@ -264,7 +264,7 @@ idx = f"""
 </div></section>
 <section class="band"><div class="wrap">
 <span class="k">في هذا العدد</span>
-<h2 style="margin-top:6px">ثمانية ملفات لليبيا التي نريد</h2>
+<h2 style="margin-top:6px">افتتاحية وخمسة عشر ملفًا لليبيا التي نريد</h2>
 <div class="toc">{toc}</div>
 <p style="margin-top:26px"><a class="btn g" href="mag-news.html">أخبار وتقارير اقتصادية من ليبيا ←</a></p>
 </div></section>
