@@ -260,11 +260,11 @@ idx = f"""
 </section>
 <section class="band" style="background:#0f0d1c;color:#fff"><div class="wrap" style="display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center">
 <a href="mag/libyan-horizons-issue1.pdf" target="_blank"><img src="mag/cover-issue1.jpg" alt="غلاف العدد الأول" style="width:100%;border-radius:4px;box-shadow:0 12px 40px rgba(0,0,0,.5)"></a>
-<div><span class="k" style="color:#d8b45a">العدد الأول كاملًا · 92 صفحة</span><h2 style="color:#fff;margin-top:6px">آفاق ليبيا · Libyan Horizons</h2><p class="lede" style="color:#dcd8ef">تصدر المجلة شهريًا، إلكترونيًا على هذا الموقع، وبنسخة مطبوعة توزَّع على المؤسسات والجامعات والشركاء.</p><p style="margin-top:16px"><a class="btn g" style="color:#fff" href="mag/libyan-horizons-issue1.pdf" target="_blank" rel="noopener">اقرأ العدد كاملًا</a></p></div>
+<div><span class="k" style="color:#d8b45a">العدد الأول كاملًا · 96 صفحة</span><h2 style="color:#fff;margin-top:6px">آفاق ليبيا · Libyan Horizons</h2><p class="lede" style="color:#dcd8ef">تصدر المجلة شهريًا، إلكترونيًا على هذا الموقع، وبنسخة مطبوعة توزَّع على المؤسسات والجامعات والشركاء.</p><p style="margin-top:16px"><a class="btn g" style="color:#fff" href="mag/libyan-horizons-issue1.pdf" target="_blank" rel="noopener">اقرأ العدد كاملًا</a></p></div>
 </div></section>
 <section class="band"><div class="wrap">
 <span class="k">في هذا العدد</span>
-<h2 style="margin-top:6px">افتتاحية وخمسة عشر ملفًا لليبيا التي نريد</h2>
+<h2 style="margin-top:6px">افتتاحية وستة عشر ملفًا لليبيا التي نريد</h2>
 <div class="toc">{toc}</div>
 <p style="margin-top:26px"><a class="btn g" href="mag-news.html">أخبار وتقارير اقتصادية من ليبيا ←</a></p>
 </div></section>
