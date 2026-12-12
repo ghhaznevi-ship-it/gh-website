@@ -114,6 +114,29 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .tc.big{grid-column:span 2}.tc.big img{aspect-ratio:16/8.1}
 @media(max-width:1000px){.why .tg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.why .tg{grid-template-columns:minmax(0,1fr)}.tc.big{grid-column:auto}}
 </style>
+<style>
+.magcard{background:#1d1a3a;color:#fff}
+.magcard .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+.magcard img{width:100%;border-radius:10px;aspect-ratio:4/3;object-fit:cover;display:block}
+.magcard .k{color:#e4bd51;font-weight:700;letter-spacing:.12em;font-size:14px}
+.magcard h2{font:700 clamp(26px,3.4vw,40px)/1.35 "Amiri","Noto Naskh Arabic",serif;margin:8px 0 12px;color:#fff}
+.magcard p{color:#dcd8ef;line-height:1.9;margin:0 0 10px}
+.magcard ul{margin:6px 0 18px;padding-inline-start:20px;color:#dcd8ef;line-height:1.9}
+.magcard .btns{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.magcard .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band magcard" id="magazine">
+  <div class="wrap">
+    <a href="mag-ihya.html"><img src="mag/mag-coastal-city.webp" alt="مجلة الأفق العالمي، العدد الأول" loading="lazy"></a>
+    <div>
+      <span class="k">جديد · مجلة «الأفق العالمي» · العدد الأول</span>
+      <h2>توطين الخبرة: أن تبقى المعرفة في الدار</h2>
+      <p>مجلة ليبية اقتصادية اجتماعية تنموية تصدر عن مجموعة GH. افتتاحية العدد بقلم د. غياث الدين خزنوي، ومعها ملفات عن ليبيا التي نريد:</p>
+      <ul><li>محاور نهضة ليبيا: من أين نبدأ؟</li><li>الأمن الغذائي، والتعليم التقني، والوقود، وسوق العمل</li><li>تحت المجهر: بعد درنة، الجاهزية تبدأ قبل الكارثة</li></ul>
+      <div class="btns"><a class="btn p" href="magazine.html">اقرأ العدد الأول</a><a class="btn g" style="color:#fff" href="mag-ihya.html">الافتتاحية</a></div>
+    </div>
+  </div>
+</section>
 <section class="band why" id="why">
   <div class="wrap">
     <h2>ما يميّز GH</h2>
