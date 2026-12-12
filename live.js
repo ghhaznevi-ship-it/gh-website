@@ -22,7 +22,7 @@
   box.innerHTML='<div class="in"><span class="tag"><span class="dot"></span>'+T.live+'</span>'+
     '<div class="grp" id="ghl-rates"><span class="k">'+T.rates+'…</span></div><span class="sep"></span>'+
     '<div class="grp" id="ghl-city"></div><small id="ghl-src"></small></div>';
-  var nf=function(v,d){return Number(v).toLocaleString(L==='ar'?'ar-LY':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
+  var nf=function(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
   var it=function(k,v){return '<span class="it"><span class="k">'+k+'</span> <b>'+v+'</b></span>'};
   // أسعار الصرف: الدينار من market.json (يُحدَّث يوميًا)، والليرة التركية من ExchangeRate-API
   function rates(){
