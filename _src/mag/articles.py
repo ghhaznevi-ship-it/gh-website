@@ -240,3 +240,10 @@ body=[
 from new_articles import N as _N
 _m = {a['slug']: a for a in _N}
 A = [_m.get(a['slug'], a) for a in A]
+
+# Full (print-length) versions of all issue-1 articles, same order as the PDF issue
+from long_articles import L as _L
+_ORDER = ['mag-nahda', 'mag-agriculture', 'mag-technical-education', 'mag-labs', 'mag-fuel', 'mag-green', 'mag-quality', 'mag-safety', 'mag-labour', 'mag-competence', 'mag-digital', 'mag-oracle', 'mag-telecom', 'mag-osb', 'mag-disaster']
+_d = {a['slug']: a for a in A}
+_d.update(_L)
+A = [_d['mag-ihya']] + [_d[s] for s in _ORDER]
