@@ -292,3 +292,7 @@ nbody=f'''<div class="ahead"><div class="crumb2"><a href="index.html">الرئي
 <div class="pn"><a href="mag-competence.html"><small>→ السابق</small><b>مركز الكفاءة المهنية</b></a><a class="nx" href="magazine.html#next"><small>التالي ←</small><b>في العدد القادم</b></a></div>'''
 open(f'{REPO}/mag-news.html','w',encoding='utf-8').write(page(f'أخبار وتقارير | {MAG}','أبرز أخبار الاقتصاد والطاقة والعمل في ليبيا.','mag/mag-city-panorama.webp',nbody,'أخبار وتقارير'))
 print('done')
+
+# keep SEO tags (canonical, hreflang, Open Graph, JSON-LD, sitemap) after every rebuild
+import subprocess as _sp
+_sp.run(["python3", os.path.join(REPO, "_src", "seo.py")], check=False)
