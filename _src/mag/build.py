@@ -177,8 +177,8 @@ def page(title, desc, img, body, cur=''):
 </html>
 """
 
-NIMG={"النفط والطاقة":"mag/mag-desert-rig.webp","المال والاقتصاد":"mag/mag-city-panorama.webp","المصارف":"img-bank.webp","التحول الرقمي":"img-cyber.webp","سوق العمل":"mag/workshop-youth.webp","القطاع الخاص":"img-mgmt.webp","الزراعة والمناخ":"mag/agri-farm.webp"}
-NI=["mag/mag-refinery-eng.webp","mag/mag-desert-rig.webp","mag/mag-refinery-libya.webp","mag/mag-city-panorama.webp","img-bank.webp","img-cyber.webp","mag/workshop-youth.webp","img-mgmt.webp","mag/agri-farm.webp"]
+NIMG={"النفط والطاقة":"mag/mag-desert-rig.webp","المال والاقتصاد":"mag/mag-city-refinery.webp","المصارف":"img-bank.webp","التحول الرقمي":"img-cyber.webp","سوق العمل":"mag/workshop-youth.webp","القطاع الخاص":"img-mgmt.webp","الزراعة والمناخ":"mag/agri-farm.webp"}
+NI=["mag/mag-desert-rig.webp","img-oil.webp","mag/mag-city-refinery.webp","img-bank.webp","img-power.webp","img-cyber.webp","mag/workshop-youth.webp","img-mgmt.webp","mag/mag-pipeline-inspect.webp"]
 SECS=[("الغلاف","magazine.html"),("الافتتاحية","mag-ihya.html"),("ملف العدد","mag-nahda.html"),("تحت المجهر","mag-disaster.html"),("الاقتصاد والطاقة","mag-agriculture.html"),("التنمية والمجتمع","mag-technical-education.html"),("رؤى وحلول","mag-competence.html"),("أخبار وتقارير","mag-news.html"),("العدد القادم","magazine.html#next")]
 def strip(cur):
     return '<nav class="sec" aria-label="أبواب المجلة"><div><b>'+MAG+'</b>'+''.join(f'<a href="{h}"{" class=\"on\"" if n==cur else ""}>{n}</a>' for n,h in SECS)+'</div></nav>'
@@ -250,7 +250,7 @@ toc = ''.join(
     f'<a class="it{" big" if i == 1 else ""}" href="{a["slug"]}.html"><img src="{a["hero"]}" alt="" loading="lazy"><span class="n">{i+1:02d}</span><span class="k">{E(a["section"])}</span><h3>{E(a["title"])}</h3><p>{E(a["dek"])}</p></a>'
     for i, a in enumerate(A))
 NEXTHTML=''.join(f'<div><small>العدد الثاني</small>{E(x)}</div>' for x in NEXT)
-NI=["mag/mag-refinery-eng.webp","mag/mag-desert-rig.webp","mag/mag-refinery-libya.webp","mag/mag-city-panorama.webp","img-bank.webp","img-cyber.webp","mag/workshop-youth.webp","img-mgmt.webp","mag/agri-farm.webp"]
+NI=["mag/mag-desert-rig.webp","img-oil.webp","mag/mag-city-refinery.webp","img-bank.webp","img-power.webp","img-cyber.webp","mag/workshop-youth.webp","img-mgmt.webp","mag/mag-pipeline-inspect.webp"]
 NIMG2=[(n,NI[i]) for i,n in enumerate(NEWS[:6])]
 rail=''.join(f'<a class="ri" href="mag-news.html"><span><small>{E(n[1])} · {E(n[0])}</small><b>{E(n[2])}</b></span><img src="{im}" alt="" loading="lazy"></a>' for n,im in NIMG2)
 idx = f"""
