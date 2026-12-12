@@ -21,7 +21,7 @@
   '#gh-live .it{white-space:nowrap;padding-inline:18px;border-inline-start:1px solid #ffffff1f}'+
   '#gh-live .h{color:#e4bd51;font-weight:600}'+
   '#gh-live b{color:#fff;font-variant-numeric:tabular-nums;font-weight:600}#gh-live .k{color:#aab3bd}'+
-  '@media (prefers-reduced-motion:reduce){#gh-live .track{animation:none;flex-wrap:wrap;width:auto}#gh-live .run+.run{display:none}#gh-live .dot{animation:none}}';
+  '@media (prefers-reduced-motion:reduce){#gh-live .track{animation-duration:calc(var(--d,60s) * 1.6)}#gh-live .dot{animation:none}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   box.setAttribute('role','region');box.setAttribute('aria-label',T.live);
   box.innerHTML='<span class="tag"><span class="dot"></span>'+T.live+'</span><div class="vp"><div class="track"><div class="run"></div><div class="run" aria-hidden="true"></div></div></div>';
