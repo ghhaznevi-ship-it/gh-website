@@ -48,6 +48,21 @@ a{color:inherit}
 :root{--g:#1f7a4d;--paper:light-dark(#fbfaf6,#16142c)}
 body{background:var(--paper)}
 .k{font:700 13px "IBM Plex Sans Arabic",sans-serif;letter-spacing:.3px;color:#b8922a}
+.sec{position:sticky;top:64px;z-index:15;background:var(--paper);border-bottom:1px solid var(--line)}
+.sec div{max-width:1240px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);scrollbar-width:none}
+.sec a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:12px 10px;color:var(--mute);border-bottom:2px solid transparent}
+.sec a:hover,.sec a.on{color:var(--ink);border-bottom-color:#e4bd51}
+.sec b{flex:none;font:800 15px "Noto Kufi Arabic",sans-serif;padding:11px 0;margin-inline-end:10px;color:#b8922a}
+.nw{display:grid;gap:0;margin-top:20px}
+.nw article{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.nw time{font-weight:700;color:#b8922a;font-size:14px}.nw time small{display:block;color:var(--mute);font-weight:600}
+.nw h3{font-size:20px;margin:0 0 6px}.nw p{margin:0 0 6px;color:var(--ink);font-size:16.5px;line-height:1.85}
+.nw a.src{font-size:13px;color:var(--mute)}
+@media(max-width:640px){.nw article{grid-template-columns:1fr;gap:6px}}
+.nx2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.nx2 div{border:1px dashed #b8922a;border-radius:6px;padding:16px;font-weight:600}
+.nx2 div small{display:block;color:#b8922a;font-size:12px;margin-bottom:4px}
+@media(max-width:820px){.nx2{grid-template-columns:1fr 1fr}}
 /* cover */
 .cover{position:relative;color:#fff;background:#1c1934;isolation:isolate;min-height:min(92vh,860px);display:flex;flex-direction:column}
 .cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
@@ -146,10 +161,11 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <div class="lang"><a href="magazine.html" aria-current="true" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">ع</a><a href="en.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">EN</a><a href="tr.html" lang="tr">TR</a><a href="ku.html" lang="ckb">کوردی</a></div>
   </nav>
 </header>
+<nav class="sec" aria-label="أبواب المجلة"><div><b>الأفق العالمي</b><a href="magazine.html">الغلاف</a><a href="mag-ihya.html">الافتتاحية</a><a href="mag-nahda.html">ملف العدد</a><a href="mag-disaster.html">تحت المجهر</a><a href="mag-agriculture.html" class="on">الاقتصاد والطاقة</a><a href="mag-technical-education.html">التنمية والمجتمع</a><a href="mag-competence.html">رؤى وحلول</a><a href="mag-news.html">أخبار وتقارير</a><a href="magazine.html#next">العدد القادم</a></div></nav>
 
 <div class="ahead">
 <div class="crumb2"><a href="index.html">الرئيسية</a> › <a href="magazine.html">الأفق العالمي</a> › العدد الأول</div>
-<span class="k">الطاقة</span>
+<span class="k">الاقتصاد والطاقة</span>
 <h1>الوقود الليبي: كيف يصل الدعم إلى أهله؟</h1>
 <p class="dek">يدعم الوقود الليبي حياة المواطن اليومية، لكن جزءًا منه يتسرب خارج الحدود. كيف نحمي هذا الدعم دون أن يتحمل المواطن عبئًا جديدًا؟</p>
 <div class="by"><span>بقلم: <b>هيئة التحرير</b></span><span>العدد الأول · كانون الأول / ديسمبر 2026</span><span>قراءة 8 دقائق</span></div>
