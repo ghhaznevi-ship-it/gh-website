@@ -44,7 +44,7 @@ body{background:var(--paper)}
 .nx2 div{border:1px dashed #b8922a;border-radius:6px;padding:16px;font-weight:600}
 .nx2 div small{display:block;color:#b8922a;font-size:12px;margin-bottom:4px}
 @media(max-width:820px){.nx2{grid-template-columns:1fr 1fr}}
-.topb{background:#14122a;color:#cfcbe3;font-size:13px}.topb div{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;gap:10px;padding:7px max(5vw,16px)}.topb a{color:#e4bd51;text-decoration:none;font-weight:600}
+.topb{background:#14122a;color:#cfcbe3;font-size:13px}.topb div{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;gap:10px;padding:7px max(5vw,16px)}.topb a{color:#e4bd51;text-decoration:none;font-weight:600}.topb div{align-items:center}.topb .gl{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.topb .home{background:#e4bd51;color:#14122a;padding:5px 12px;border-radius:20px;font-weight:700}
 .mh{text-align:center;padding:16px max(5vw,16px) 10px;background:var(--paper);border-bottom:3px double var(--ink)}
 .mh .mt{font:700 clamp(34px,5vw,52px)/1.1 Amiri,serif;color:var(--ink);text-decoration:none}
 .mh.big{padding:26px max(5vw,16px) 16px}.mh.big .mt{font-size:clamp(56px,11vw,120px)}
@@ -147,7 +147,7 @@ SCRIPT = """<script>{const y=document.getElementById('yr');if(y)y.textContent=ne
 
 def nav(cur):
     big = cur=='الغلاف'
-    return f'''<div class="topb"><div><span>{ISSUE_NO} · {ISSUE_DATE}</span><a href="index.html">تصدر عن GH Group ↗</a></div></div>
+    return f'''<div class="topb"><div><span>{ISSUE_NO} · {ISSUE_DATE}</span><span class="gl"><a class="home" href="index.html">⌂ الصفحة الرئيسية · GH Group</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a></span></div></div>
 <header class="mh{' big' if big else ''}"><a href="magazine.html" class="mt">{MAG}</a><div style="font:700 13px/1.6 sans-serif;letter-spacing:.5em;color:#9a7a2e;margin-top:2px">LIBYAN HORIZONS</div><div class="mtag">{TAG}</div></header>'''
 
 def page(title, desc, img, body, cur=''):
