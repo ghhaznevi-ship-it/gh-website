@@ -32,7 +32,7 @@ def meta(s, n):
     m = re.search(r'<meta\s+name="%s"\s+content="([^"]*)"' % n, s); return html.unescape(m.group(1)) if m else ''
 def process(f):
     p = os.path.join(ROOT, f); s = open(p, encoding='utf-8').read()
-    s = re.sub(r'\n?<!--seo-->.*?<!--/seo-->', '', s, flags=re.S)
+    s = re.sub(r'\s*<!--seo-->.*?<!--/seo-->\s*', '\n', s, flags=re.S)
     if f in TITLES: s = re.sub(r'<title>[^<]*</title>', '<title>%s</title>' % html.escape(TITLES[f], quote=False), s, count=1)
     t = ['<link rel="canonical" href="%s">' % u(f)]
     if f in ALT:

@@ -46,8 +46,9 @@ body{background:var(--paper)}
 @media(max-width:820px){.nx2{grid-template-columns:1fr 1fr}}
 .topb{background:#14122a;color:#cfcbe3;font-size:13px}.topb div{max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;gap:10px;padding:7px max(5vw,16px)}.topb a{color:#e4bd51;text-decoration:none;font-weight:600}.topb div{align-items:center}.topb .gl{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.topb .home{background:#e4bd51;color:#14122a;padding:5px 12px;border-radius:20px;font-weight:700}
 .mh{text-align:center;padding:16px max(5vw,16px) 10px;background:var(--paper);border-bottom:3px double var(--ink)}
-.mh .mt{font:700 clamp(34px,5vw,52px)/1.1 Amiri,serif;color:var(--ink);text-decoration:none}
-.mh.big{padding:26px max(5vw,16px) 16px}.mh.big .mt{font-size:clamp(56px,11vw,120px)}
+.mh .mt{display:block;font:700 clamp(30px,5.4vw,58px)/1.05 "Playfair Display",Georgia,serif;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+.mh .mar{font:400 clamp(20px,2.6vw,30px)/1.3 "Aref Ruqaa",Amiri,serif;color:#9a7a2e;margin-top:2px}
+.mh.big{padding:26px max(5vw,16px) 16px}.mh.big .mt{font-size:clamp(40px,8.5vw,104px)}.mh.big .mar{font-size:clamp(26px,4.4vw,52px)}
 .mtag{color:var(--mute);font-size:clamp(13px,1.6vw,16px);margin-top:4px}
 .sec{top:0}
 h1,h2,h3,.pq,.it .n{font-family:Amiri,"Noto Kufi Arabic",serif!important}
@@ -148,7 +149,7 @@ SCRIPT = """<script>{const y=document.getElementById('yr');if(y)y.textContent=ne
 def nav(cur):
     big = cur=='الغلاف'
     return f'''<div class="topb"><div><span>{ISSUE_NO} · {ISSUE_DATE}</span><span class="gl"><a class="home" href="index.html">⌂ الصفحة الرئيسية · GH Group</a><a href="about.html">من نحن</a><a href="contact.html">تواصل معنا</a></span></div></div>
-<header class="mh{' big' if big else ''}"><a href="magazine.html" class="mt">{MAG}</a><div style="font:700 13px/1.6 sans-serif;letter-spacing:.5em;color:#9a7a2e;margin-top:2px">LIBYAN HORIZONS</div><div class="mtag">{TAG}</div></header>'''
+<header class="mh{' big' if big else ''}"><a href="magazine.html" class="mt" lang="en" dir="ltr">LIBYAN HORIZONS</a><div class="mar">{MAG}</div><div class="mtag">{TAG}</div></header>'''
 
 def page(title, desc, img, body, cur=''):
     STRIP=strip(cur)
@@ -164,7 +165,7 @@ def page(title, desc, img, body, cur=''):
 <meta property="og:image" content="https://www.ghgroup.tr/{img}">
 <meta property="og:type" content="article">
 {head_css}
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 {CSS}
 </head>
 <body>
