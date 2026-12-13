@@ -101,7 +101,8 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}
 .dots{display:flex;gap:6px}.dots button{width:28px;height:6px;border-radius:3px;border:0;padding:0;background:#ffffff40;min-height:0}
 .dots button[aria-current=true]{background:var(--flare)}
-.facts{border-top:1px solid #ffffff1f;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1240px;margin:0 auto}
+.slog{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 18px;text-align:center}.slog b{display:block;font:800 clamp(20px,2.6vw,30px)/1.4 "Noto Kufi Arabic",sans-serif;color:#e4bd51}.slog span{display:block;margin-top:4px;color:#c3bfd8;font-size:15px;letter-spacing:.04em}
+.facts{border-top:1px solid #ffffff1f;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1240px;margin:0 auto}
 .facts div{padding:20px 16px;border-inline-start:1px solid #ffffff1f}.facts div:first-child{border:0}
 .facts b{display:block;font:800 26px "IBM Plex Sans",sans-serif;color:var(--flare)}.facts span{font-size:14px;color:#c3bfd8}
 .flame{transform-origin:50% 100%;animation:fl 2.6s ease-in-out infinite}@keyframes fl{50%{transform:scaleY(1.12) scaleX(.94)}}
@@ -114,11 +115,14 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 </section>
 <div id="gh-live" data-lang="en"></div>
 <script src="live.js" defer></script>
-<div style="background:var(--crude);color:#fff"><div class="facts">
+<div style="background:var(--crude);color:#fff"><div class="slog"><b>International Expertise. Local Capability.</b><span lang="ar" dir="rtl">خبرة عالمية. قدرات وطنية.</span></div><div class="facts">
   <div><b>2014</b><span>Group founded in Ankara</span></div>
   <div><b>10</b><span>progressive program formats, from short courses to PhD</span></div>
   <div><b>+500</b><span>courses in more than 20 fields</span></div>
   <div><b>7</b><span>countries where our programs have been delivered</span></div>
+
+  <div><b>10,000+</b><span>students supported at Turkish universities</span></div>
+  <div><b>4,000+</b><span>of them Libyan students</span></div>
 </div></div>
 
 
@@ -284,7 +288,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <div>
       <img src="logo480.png" alt="Logo of GH Group for Training, Development, Planning and Consulting" width="150" height="150" style="display:block;margin-bottom:20px">
       <h2>About Us</h2>
-      <p class="lede">GH Group for Training, Development, Planning and Consulting is an international group headquartered in Istanbul, founded in 2014. It began by opening the door to postgraduate studies for hundreds of students at Turkish universities, then grew into an institutional partner that designs and manages capacity-building programs for government bodies and companies, led by oil-sector companies. It operates in Libya through an accredited branch registered with the Ministry of Economy in Tripoli, and in the United Kingdom through an academic coordination branch.</p>
+      <p class="lede">GH Group for Training, Development, Planning and Consulting is an international group founded in Ankara in 2014 and headquartered in Istanbul. It began by opening the door to postgraduate studies for hundreds of students at Turkish universities, then grew into an institutional partner that designs and manages capacity-building programs for government bodies and companies, led by oil-sector companies. It operates in Libya through an accredited branch registered with the Ministry of Economy in Tripoli, and in the United Kingdom through an academic coordination branch.</p>
       <p class="lede">The Group’s programs have been delivered in Libya, Turkey, the United Kingdom, Tunisia and Egypt. We believe that investing in people is the greatest investment in the future.</p>
       <p style="margin-top:20px"><a class="btn p" href="about-en.html">Read more about GH and its ten program formats →</a></p>
       <p class="lede">We always start from the organization’s need and the result it wants, then choose the right technical and organizational solution, define our role and our partners’ roles, and set a plan for implementation, adoption and impact measurement. For us, training is part of an integrated project, not an end in itself.</p>
@@ -575,5 +579,5 @@ $('yr').textContent=new Date().getFullYear();
 try{const rq=sessionStorage.getItem('gh_req');if(rq&&location.hash==='#contact'){$('d').value='I would like the course: '+rq;sessionStorage.removeItem('gh_req')}}catch(_){}
 })();
 </script>
-</body>
+<!--fab--><style>.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.fab .w{background:#25d366}.fab .c{background:#282446;border:1px solid #e4bd51}.fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.fab a span{display:none}.fab a{padding:13px}}@media print{.fab{display:none}}</style><div class="fab"><a class="w" href="https://wa.me/218944527000?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20GH%20Group%20programs." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a><a class="c" href="tel:+218944527000" aria-label="Call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Call</span></a></div><!--/fab--></body>
 </html>
