@@ -66,9 +66,9 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .mark{width:44px;height:44px;display:block}
 .logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
-.links{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap}
+.links{display:flex;gap:2px;margin-inline-start:26px;flex-wrap:wrap}
 .links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}.links a[aria-current=page]{color:#e4bd51;font-weight:600}
-.lang{display:flex;gap:6px;font-size:13px;direction:ltr}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
+.lang{display:flex;gap:6px;font-size:13px;direction:ltr;margin-inline-start:auto}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
 .lang-m{display:none!important}.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
 @media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}.links .lang-m{display:block!important;color:#e4bd51}}
 </style>
@@ -77,7 +77,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
     <a class="logo" href="index.html"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
     <div class="links" id="links">
-      <a href="index.html">الرئيسية</a><a href="about.html" aria-current="page">من نحن</a><a href="magazine.html">المجلة</a><span class="dd"><a href="index.html#why">ما يميزنا</a><span class="sub"><a href="index.html#why">لماذا GH</a><a href="index.html#special">برامج نوعية</a></span></span><a href="index.html#sectors">القطاعات</a><a href="index.html#method">منهجنا</a><a href="programs.html">برامج الشهادات</a><a href="index.html#search">ابحث عن دورة</a><a href="index.html#academic">الدراسات العليا</a><a href="index.html#contact">تواصل معنا</a><a class="lang-m" lang="en" href="about-en.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">English</a><a class="lang-m" href="tr.html" lang="tr">Türkçe</a><a class="lang-m" href="ku.html" lang="ckb">کوردی</a>
+      <a href="index.html">الرئيسية</a><a href="about.html" aria-current="page">من نحن</a><a href="magazine.html">المجلة</a><span class="dd"><a href="index.html#why">ما يميزنا</a><span class="sub"><a href="index.html#why">لماذا GH</a><a href="index.html#special">برامج نوعية</a></span></span><span class="dd"><a href="index.html#method">مناهجنا التدريبية</a><span class="sub"><a href="index.html#sectors">القطاعات</a><a href="index.html#method">منهجنا</a><a href="programs.html">برامج الشهادات</a><a href="index.html#search">ابحث عن دورة</a><a href="index.html#academic">الدراسات العليا</a></span></span><a href="index.html#contact">تواصل معنا</a><a class="lang-m" lang="en" href="about-en.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">English</a><a class="lang-m" href="tr.html" lang="tr">Türkçe</a><a class="lang-m" href="ku.html" lang="ckb">کوردی</a>
     </div>
     <div class="lang"><a href="about.html" aria-current="true" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">ع</a><a href="about-en.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">EN</a><a href="tr.html" lang="tr">TR</a><a href="ku.html" lang="ckb">کوردی</a></div>
   </nav>
