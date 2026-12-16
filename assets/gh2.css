@@ -691,3 +691,8 @@ html:not(.js) .acc-x{display:grid}html:not(.js) .xbar,html:not(.js) .xlist{displ
 /* شارة التصور وزرّا التواصل لا يغطيان شريط الأسواق في الواجهة الرئيسية */
 .has-cine .fab,.has-cine .proto{transition:opacity .35s,transform .35s var(--ease)}
 .has-cine:not(.past) .fab,.has-cine:not(.past) .proto{opacity:0;transform:translateY(16px);pointer-events:none}
+/* تباين نص الهيرو على الهاتف: ستارة أعمق حين تنزل اللوحة تحت النص */
+@media(max-width:980px){
+ .ghero::after,html[dir] .ghero::after{background:linear-gradient(color-mix(in srgb,var(--tint,#14122a) 50%,transparent),color-mix(in srgb,var(--tint,#14122a) 50%,transparent)),linear-gradient(to top,var(--tint,#14122a) 4%,color-mix(in srgb,var(--tint,#14122a) 75%,transparent) 45%,color-mix(in srgb,var(--tint,#14122a) 30%,transparent))}
+ .ghero .mosaic img{filter:brightness(.72) saturate(.9)}
+}
