@@ -10,39 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: formal, confident, industrial — a serious partner for state oil & energy bodies
-   IDEA: an engineering plant drawing — blueprint lines, numbered tags, pipe runs
-   PICTURE: a layered refinery skyline at dusk with a live flare, drawn in SVG
-   COLOUR and TYPE: crude charcoal, steel blue, flare orange; Noto Kufi Arabic titles + IBM Plex Sans Arabic
-   LAYOUT: dark hero band, white working sections ruled like a drawing sheet, dark footer */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--steel:light-dark(#3a3570,#c9c3f0);--flare:#e4bd51;--crude:#282446}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"IBM Plex Sans","IBM Plex Sans",sans-serif;line-height:1.3;text-wrap:balance;margin:0}
-h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
-a{color:inherit}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-.lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font:600 16px "IBM Plex Sans",sans-serif}
-.btn.p{background:var(--flare);color:#282446}.btn.p:hover{background:#d4a93a}
-.btn.g{border-color:currentColor;background:transparent}
-:focus-visible{outline:3px solid var(--flare);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-.b3{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:10px;font:600 17px "IBM Plex Sans",sans-serif;line-height:1;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s;border:0}
-.b3 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.b3.gold{background:linear-gradient(180deg,#f3d77e,#e4bd51 55%,#c99c2c);color:#282446;box-shadow:0 5px 0 #9c7718,0 10px 18px #0006,inset 0 1px 0 #fff8}
-.b3.glass{background:linear-gradient(180deg,#ffffff2e,#ffffff12);color:#fff;box-shadow:0 5px 0 #0000004d,0 10px 18px #0005,inset 0 1px 0 #ffffff55;border:1px solid #ffffff40;backdrop-filter:blur(6px)}
-.b3.navy{font-size:18px;background:linear-gradient(180deg,#3d3870,#282446 60%,#1c1934);color:#f3d77e;box-shadow:0 4px 0 #0f0d22,0 8px 14px #28244640,inset 0 1px 0 #ffffff30;min-height:42px;padding:0 16px}
-.b3:hover{transform:translateY(-2px)}.b3.gold:hover{box-shadow:0 7px 0 #9c7718,0 14px 22px #0006,inset 0 1px 0 #fff8}
-.b3:active{transform:translateY(4px)}.b3.gold:active{box-shadow:0 1px 0 #9c7718,0 4px 8px #0005}.b3.glass:active,.b3.navy:active{box-shadow:0 1px 0 #0000004d}
-.tc .b3{align-self:flex-start;margin-top:auto;flex:none;height:44px;min-height:0;width:128px;padding:0}.tc span:not(.b3){flex:none;margin-bottom:12px}
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/gh2.css">
+<style>.legacy{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--steel:light-dark(#3a3570,#c9c3f0);--flare:#e4bd51;--crude:#282446}:root[data-theme=light] .legacy{color-scheme:light}:root[data-theme=dark] .legacy{color-scheme:dark}.legacy *{box-sizing:border-box;min-width:0}.legacy [hidden]{display:none!important}.legacy{scroll-behavior:smooth;scroll-padding-top:72px}.legacy{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans",Tahoma,sans-serif;overflow-x:clip}.legacy h1,.legacy h2,.legacy h3{font-family:"IBM Plex Sans","IBM Plex Sans",sans-serif;line-height:1.3;text-wrap:balance;margin:0}.legacy h2{font-size:clamp(26px,3.4vw,38px)}.legacy h3{font-size:19px}.legacy a{color:inherit}.legacy .band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.legacy .wrap{max-width:1240px;margin:0 auto}.legacy .lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}.legacy .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font:600 16px "IBM Plex Sans",sans-serif}.legacy .btn.p{background:var(--flare);color:#282446}.legacy .btn.p:hover{background:#d4a93a}.legacy .btn.g{border-color:currentColor;background:transparent}.legacy :focus-visible{outline:3px solid var(--flare);outline-offset:2px}@media (prefers-reduced-motion:reduce){.legacy *,.legacy *::before,.legacy *::after{animation:none!important;transition:none!important}.legacy{scroll-behavior:auto}}.legacy .b3{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:10px;font:600 17px "IBM Plex Sans",sans-serif;line-height:1;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s;border:0}.legacy .b3 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}.legacy .b3.gold{background:linear-gradient(180deg,#f3d77e,#e4bd51 55%,#c99c2c);color:#282446;box-shadow:0 5px 0 #9c7718,0 10px 18px #0006,inset 0 1px 0 #fff8}.legacy .b3.glass{background:linear-gradient(180deg,#ffffff2e,#ffffff12);color:#fff;box-shadow:0 5px 0 #0000004d,0 10px 18px #0005,inset 0 1px 0 #ffffff55;border:1px solid #ffffff40;backdrop-filter:blur(6px)}.legacy .b3.navy{font-size:18px;background:linear-gradient(180deg,#3d3870,#282446 60%,#1c1934);color:#f3d77e;box-shadow:0 4px 0 #0f0d22,0 8px 14px #28244640,inset 0 1px 0 #ffffff30;min-height:42px;padding:0 16px}.legacy .b3:hover{transform:translateY(-2px)}.legacy .b3.gold:hover{box-shadow:0 7px 0 #9c7718,0 14px 22px #0006,inset 0 1px 0 #fff8}.legacy .b3:active{transform:translateY(4px)}.legacy .b3.gold:active{box-shadow:0 1px 0 #9c7718,0 4px 8px #0005}.legacy .b3.glass:active,.legacy .b3.navy:active{box-shadow:0 1px 0 #0000004d}.legacy .tc .b3{align-self:flex-start;margin-top:auto;flex:none;height:44px;min-height:0;width:128px;padding:0}.legacy .tc span:not(.b3){flex:none;margin-bottom:12px}
 </style>
-<style id="dd-css">.dd{position:relative;display:inline-flex}.dd>a::after{content:" ▾";font-size:11px;opacity:.7}.dd .sub{display:none;position:absolute;top:100%;inset-inline-start:0;background:#282446;border:1px solid #ffffff1f;border-radius:8px;padding:6px;min-width:190px;z-index:50;flex-direction:column;box-shadow:0 10px 24px #0006}.dd:hover .sub,.dd:focus-within .sub{display:flex}.dd .sub a{padding:9px 10px}
-@media(max-width:980px){.dd{display:flex;flex-direction:column}.dd>a::after{content:""}.dd .sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:0 0 0 0;min-width:0}.dd .sub a{padding-inline-start:26px!important;font-size:14px;opacity:.9}}</style>
+<style id="dd-css">.legacy .dd{position:relative;display:inline-flex}.legacy .dd>a::after{content:" ▾";font-size:11px;opacity:.7}.legacy .dd .sub{display:none;position:absolute;top:100%;inset-inline-start:0;background:#282446;border:1px solid #ffffff1f;border-radius:8px;padding:6px;min-width:190px;z-index:50;flex-direction:column;box-shadow:0 10px 24px #0006}.legacy .dd:hover .sub,.legacy .dd:focus-within .sub{display:flex}.legacy .dd .sub a{padding:9px 10px}@media(max-width:980px){.legacy .dd{display:flex;flex-direction:column}.legacy .dd>a::after{content:""}.legacy .dd .sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:0 0 0 0;min-width:0}.legacy .dd .sub a{padding-inline-start:26px!important;font-size:14px;opacity:.9}}</style>
 
 <!--seo-->
 <link rel="canonical" href="https://www.ghgroup.tr/discover-en.html">
@@ -60,22 +32,41 @@ a{color:inherit}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "GH Group", "alternateName": ["جي إتش جروب", "GH Group for Training, Development, Planning & Consulting"], "url": "https://www.ghgroup.tr/", "logo": "https://www.ghgroup.tr/logo480.png", "foundingDate": "2014", "foundingLocation": "Ankara, Türkiye", "telephone": "+218944527000", "sameAs": ["https://www.facebook.com/ghgrup"], "address": [{"@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR"}, {"@type": "PostalAddress", "addressLocality": "Tripoli", "addressCountry": "LY"}], "areaServed": ["Libya", "Türkiye", "Iraq"], "knowsAbout": ["Oil and gas training", "Industrial security", "HSE", "Quality and accreditation", "Oracle EBS", "Postgraduate studies in Türkiye", "Capacity building"]}</script>
 <!--/seo-->
-</head>
-<body>
-
-<style>
-header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
-.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
-.mark{width:44px;height:44px;display:block}
-.logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
-.links{display:flex;gap:2px;margin-inline-start:26px;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}.links a[aria-current=page]{color:#e4bd51;font-weight:600}
-.lang{display:flex;gap:6px;font-size:13px;direction:ltr;margin-inline-start:auto}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
-.lang-m{display:none!important}.plat-m{display:none}.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
-@media(max-width:980px){.menu{display:block}.plat-m{display:inline-flex;align-items:center;gap:5px;margin-inline-start:auto;background:var(--flare);color:#2a2550;font-weight:700;font-size:12.5px;line-height:1;padding:0 12px;min-height:40px;border-radius:7px;text-decoration:none;white-space:nowrap}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}.links .lang-m{display:block!important;color:#e4bd51}}
+<style id="gh-compat">
+.legacy{color-scheme:light!important;padding-top:62px;position:relative;isolation:isolate}
+.legacy :where(p,ul,ol,dl,figure,blockquote,h4,h5){margin:revert}
+.legacy :where(ul,ol){padding-inline-start:revert}
+.legacy .sec{top:62px!important}
+.legacy .kick::before{content:none}
+body[data-legacy] .foot{margin-top:0}
+.legacy > header[hidden],.legacy > footer[hidden]{display:none!important}
 </style>
-<header>
+</head>
+<body data-solid data-legacy>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="bar">
+  <a class="brand" href="en.html" aria-label="GH Group"><img src="logo96.png" alt="" width="42" height="42"><span><b>GH Group</b><small>GH GROUP · SINCE 2014</small></span></a>
+  <nav class="nav" aria-label="Menu">
+   <div class="mm"><button type="button" aria-expanded="false" aria-controls="mega">Gateways<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="mega" id="mega"><a href="gate-academic-en.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="56" height="56"><span><b>Higher Education &amp; Postgraduate Studies</b><span>Academic and professional master’s, PhD and HND with partner universities and colleges</span></span></a><a href="gate-professional-en.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="56" height="56"><span><b>Professional Qualification &amp; Diplomas</b><span>A ladder of ten formats, from a short course to a progressive diploma</span></span></a><a href="gate-training-en.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="56" height="56"><span><b>Executive &amp; Specialist Training</b><span>A course directory, training areas and specialized security and safety programs</span></span></a><a href="gate-consulting-en.html"><img src="img-team.webp" alt="" loading="lazy" width="56" height="56"><span><b>Consulting &amp; Institutional Development</b><span>From job analysis to impact follow-up, in Libya and abroad</span></span></a><a href="gate-ai-en.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="56" height="56"><span><b>Technology &amp; Artificial Intelligence</b><span>Oracle, digital transformation, cybersecurity and smart safety</span></span></a><a href="gate-sectors-en.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="56" height="56"><span><b>Sectors</b><span>Nineteen sectors, each with its own areas and courses</span></span></a><div class="mfoot"><a href="platforms-en.html">Platforms &amp; smart tools <span class="arrow" aria-hidden="true">←</span></a><a href="programs-en.html">Program catalogue <span class="arrow" aria-hidden="true">←</span></a><a href="discover-en.html">Previous full content <span class="arrow" aria-hidden="true">←</span></a></div></div></div>
+   <a href="platforms-en.html">Platforms</a>
+   <a href="gate-sectors-en.html">Sectors</a>
+   <a href="magazine.html">Magazine</a>
+   <a href="about-en.html">About</a>
+   <a href="request-en.html">Contact</a>
+   <span class="langs"><a href="discover.html" lang="ar">ع</a><a href="discover-en.html" lang="en" aria-current="true">EN</a><a href="discover-tr.html" lang="tr">TR</a><a href="discover-ku.html" lang="ku">کوردی</a></span>
+   <a class="plat" href="https://training.ghgroup.tr/GH_Training_intro.html">Oil Platform</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><svg class="o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ </div>
+ <div class="sheet" id="sheet"><div class="grp">Gateways</div><a class="row" href="gate-academic-en.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="44" height="44"><span>Higher Education &amp; Postgraduate Studies<small>Academic and professional master’s, PhD and HND with partner universities and colleges</small></span></a><a class="row" href="gate-professional-en.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="44" height="44"><span>Professional Qualification &amp; Diplomas<small>A ladder of ten formats, from a short course to a progressive diploma</small></span></a><a class="row" href="gate-training-en.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="44" height="44"><span>Executive &amp; Specialist Training<small>A course directory, training areas and specialized security and safety programs</small></span></a><a class="row" href="gate-consulting-en.html"><img src="img-team.webp" alt="" loading="lazy" width="44" height="44"><span>Consulting &amp; Institutional Development<small>From job analysis to impact follow-up, in Libya and abroad</small></span></a><a class="row" href="gate-ai-en.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="44" height="44"><span>Technology &amp; Artificial Intelligence<small>Oracle, digital transformation, cybersecurity and smart safety</small></span></a><a class="row" href="gate-sectors-en.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="44" height="44"><span>Sectors<small>Nineteen sectors, each with its own areas and courses</small></span></a><div class="grp">GH</div><a class="row" href="platforms-en.html">Platforms</a><a class="row" href="magazine.html">Magazine</a><a class="row" href="about-en.html">About</a><a class="row" href="request-en.html">Contact</a><div class="langs2"><a href="discover.html" lang="ar">ع</a><a href="discover-en.html" lang="en" aria-current="true">EN</a><a href="discover-tr.html" lang="tr">TR</a><a href="discover-ku.html" lang="ku">کوردی</a></div><a class="btn gold" href="https://training.ghgroup.tr/GH_Training_intro.html">Oil Platform</a></div>
+</header>
+<div class="legacy" id="main">
+
+
+<style>.legacy header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}.legacy .nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}.legacy .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}.legacy .mark{width:44px;height:44px;display:block}.legacy .logo b{display:block;font-size:16px;line-height:1.2}.legacy .logo small{display:block;font-size:12px;color:#aeb8c2}.legacy .links{display:flex;gap:2px;margin-inline-start:26px;flex-wrap:wrap}.legacy .links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.legacy .links a:hover{color:#fff;background:#ffffff14}.legacy .links a[aria-current=page]{color:#e4bd51;font-weight:600}.legacy .lang{display:flex;gap:6px;font-size:13px;direction:ltr;margin-inline-start:auto}.legacy .lang a{color:#aeb8c2;text-decoration:none;padding:6px}.legacy .lang a[aria-current]{color:#fff;font-weight:600}.legacy .lang-m{display:none!important}.legacy .plat-m{display:none}.legacy .menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}@media(max-width:980px){.legacy .menu{display:block}.legacy .plat-m{display:inline-flex;align-items:center;gap:5px;margin-inline-start:auto;background:var(--flare);color:#2a2550;font-weight:700;font-size:12.5px;line-height:1;padding:0 12px;min-height:40px;border-radius:7px;text-decoration:none;white-space:nowrap}.legacy .links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.legacy .links.open{display:flex}.legacy .links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.legacy .lang{display:none}.legacy .links .lang-m{display:block!important;color:#e4bd51}}
+</style>
+<header hidden>
   <nav class="nav" aria-label="Main menu">
     <a class="logo" href="#top"><img class="mark" src="logo96.png" alt="GH Group logo" width="44" height="44"><span><b>GH Group</b><small>Training · Development · Consulting</small></span></a>
     <a class="plat-m" target="_blank" rel="noopener" href="https://training.ghgroup.tr/GH_Training_intro.html"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/></svg>Oil Platform</a>
@@ -87,29 +78,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </nav>
 </header>
 
-<style>
-.hero{background:var(--crude);color:#fff;position:relative}
-.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
-.slides::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(32px,5vw,64px) max(5vw,16px) 72px;max-width:100%}
-.slide .tx{max-width:560px;justify-self:end;width:100%}
-.slide small{display:inline-block;color:var(--flare);font-weight:600;font-size:15px;margin-bottom:10px}
-.slide h1,.slide h2{font-size:clamp(28px,4vw,46px);line-height:1.3}
-.slide p{color:#cfcbe3;font-size:17.5px;margin:16px 0 24px}
-.slide .pic{border-radius:8px;overflow:hidden;box-shadow:0 20px 50px #0006;max-width:640px;width:100%}
-.slide .pic svg{display:block;width:100%;height:auto}.slide .pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.g{color:#fff}
-.ctl{position:absolute;bottom:18px;inset-inline:0;display:flex;justify-content:center;align-items:center;gap:14px}
-.ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}
-.dots{display:flex;gap:6px}.dots button{width:28px;height:6px;border-radius:3px;border:0;padding:0;background:#ffffff40;min-height:0}
-.dots button[aria-current=true]{background:var(--flare)}
-.slog{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 18px;text-align:center}.slog b{display:block;font:800 clamp(20px,2.6vw,30px)/1.4 "Noto Kufi Arabic",sans-serif;color:#e4bd51}.slog span{display:block;margin-top:4px;color:#c3bfd8;font-size:15px;letter-spacing:.04em}
-.facts{border-top:1px solid #ffffff1f;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1240px;margin:0 auto}
-.facts div{padding:20px 16px;border-inline-start:1px solid #ffffff1f}.facts div:first-child{border:0}
-.facts b{display:block;font:800 26px "IBM Plex Sans",sans-serif;color:var(--flare)}.facts span{font-size:14px;color:#c3bfd8}
-.flame{transform-origin:50% 100%;animation:fl 2.6s ease-in-out infinite}@keyframes fl{50%{transform:scaleY(1.12) scaleX(.94)}}
-@media(max-width:860px){.slide{grid-template-columns:minmax(0,1fr);padding-bottom:80px}.slide .tx{justify-self:start}.slide .pic{order:-1}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border:0}.facts div{border-top:1px solid #ffffff1f}}
-@media(max-width:600px){.ctl .arr{display:none}.slide p{font-size:16px}}
+<style>.legacy .hero{background:var(--crude);color:#fff;position:relative}.legacy .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}.legacy .slides::-webkit-scrollbar{display:none}.legacy .slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(32px,5vw,64px) max(5vw,16px) 72px;max-width:100%}.legacy .slide .tx{max-width:560px;justify-self:end;width:100%}.legacy .slide small{display:inline-block;color:var(--flare);font-weight:600;font-size:15px;margin-bottom:10px}.legacy .slide h1,.legacy .slide h2{font-size:clamp(28px,4vw,46px);line-height:1.3}.legacy .slide p{color:#cfcbe3;font-size:17.5px;margin:16px 0 24px}.legacy .slide .pic{border-radius:8px;overflow:hidden;box-shadow:0 20px 50px #0006;max-width:640px;width:100%}.legacy .slide .pic svg{display:block;width:100%;height:auto}.legacy .slide .pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.legacy .cta{display:flex;gap:12px;flex-wrap:wrap}.legacy .hero .btn.g{color:#fff}.legacy .ctl{position:absolute;bottom:18px;inset-inline:0;display:flex;justify-content:center;align-items:center;gap:14px}.legacy .ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}.legacy .dots{display:flex;gap:6px}.legacy .dots button{width:28px;height:6px;border-radius:3px;border:0;padding:0;background:#ffffff40;min-height:0}.legacy .dots button[aria-current=true]{background:var(--flare)}.legacy .slog{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 18px;text-align:center}.legacy .slog b{display:block;font:800 clamp(20px,2.6vw,30px)/1.4 "Noto Kufi Arabic",sans-serif;color:#e4bd51}.legacy .slog span{display:block;margin-top:4px;color:#c3bfd8;font-size:15px;letter-spacing:.04em}.legacy .facts{border-top:1px solid #ffffff1f;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1240px;margin:0 auto}.legacy .facts div{padding:20px 16px;border-inline-start:1px solid #ffffff1f}.legacy .facts div:first-child{border:0}.legacy .facts b{display:block;font:800 26px "IBM Plex Sans",sans-serif;color:var(--flare)}.legacy .facts span{font-size:14px;color:#c3bfd8}.legacy .flame{transform-origin:50% 100%;animation:fl 2.6s ease-in-out infinite}@keyframes fl{50%{transform:scaleY(1.12) scaleX(.94)}}@media(max-width:860px){.legacy .slide{grid-template-columns:minmax(0,1fr);padding-bottom:80px}.legacy .slide .tx{justify-self:start}.legacy .slide .pic{order:-1}.legacy .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.legacy .facts div:nth-child(3){border:0}.legacy .facts div{border-top:1px solid #ffffff1f}}@media(max-width:600px){.legacy .ctl .arr{display:none}.legacy .slide p{font-size:16px}}
 </style>
 <section class="hero" id="top" aria-roledescription="carousel" aria-label="GH sectors">
   <div class="slides" id="slides" tabindex="0"></div>
@@ -128,16 +97,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 </div></div>
 
 
-<style>
-.why .tg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
-.tc{position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
-.tc:hover{transform:translateY(-3px);box-shadow:0 12px 30px #28244622}
-.tc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
-.tc div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.tc b{font-size:17px;line-height:1.45}.tc span{color:var(--mute);font-size:14px;flex:1}
-.tc em{font-style:normal;color:var(--steel);font-weight:600;font-size:14px}
-.tc.big{grid-column:span 2}.tc.big img{aspect-ratio:16/8.1}
-@media(max-width:1000px){.why .tg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.why .tg{grid-template-columns:minmax(0,1fr)}.tc.big{grid-column:auto}}
+<style>.legacy .why .tg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}.legacy .tc{position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}.legacy .tc:hover{transform:translateY(-3px);box-shadow:0 12px 30px #28244622}.legacy .tc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}.legacy .tc div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.legacy .tc b{font-size:17px;line-height:1.45}.legacy .tc span{color:var(--mute);font-size:14px;flex:1}.legacy .tc em{font-style:normal;color:var(--steel);font-weight:600;font-size:14px}.legacy .tc.big{grid-column:span 2}.legacy .tc.big img{aspect-ratio:16/8.1}@media(max-width:1000px){.legacy .why .tg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.legacy .why .tg{grid-template-columns:minmax(0,1fr)}.legacy .tc.big{grid-column:auto}}
 </style>
 <section class="band why" id="why">
   <div class="wrap">
@@ -148,23 +108,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
 </section>
 
 
-<style>
-.spec{background:#1c1934;color:#fff;position:relative;overflow:hidden}
-.spec::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,#e4bd5110 0 2px,transparent 2px 26px);pointer-events:none}
-.spec .wrap{position:relative}.spec h2{color:#fff}.spec .lede{color:#cfcbe3}
-.spec .kick{display:inline-block;color:var(--flare);font-weight:700;letter-spacing:1px;font-size:13px;border:1px solid #e4bd5166;border-radius:20px;padding:4px 12px;margin-bottom:12px;direction:ltr}
-.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
-.sc{position:relative;display:flex;flex-direction:column;min-height:330px;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid #ffffff1f;transition:transform .2s}
-.sc:hover{transform:translateY(-4px)}.sc .go2{margin-top:14px;height:44px;min-height:0;width:128px;padding:0}
-.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.85)}
-.sc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#14122af7 30%,#14122a99 65%,#14122a33)}
-.sc .bd{margin-top:auto;padding:18px}
-.sc .tg2{font-size:12.5px;color:var(--flare);font-weight:700;direction:ltr;display:block;text-align:left}
-.sc h3{font-size:19px;margin:6px 0 8px;line-height:1.45}.sc p{margin:0;color:#d9d5ea;font-size:14.5px;line-height:1.7}
-.sc .go{display:inline-block;margin-top:14px;border:1px solid var(--flare);color:var(--flare);border-radius:6px;padding:6px 12px;font-weight:600;font-size:14px}
-.sc.ni{background:radial-gradient(circle at 80% 15%,#3a3570 0,#1c1934 60%)}.sc.ni::after{display:none}.sc .ic{position:absolute;top:40px;left:50%;transform:translateX(-50%);width:96px;height:96px;color:#e4bd51;opacity:.85}.sc .ic svg{width:100%;height:100%}
-.sc .nm{position:absolute;top:14px;inset-inline-start:16px;font:800 34px "IBM Plex Sans",sans-serif;color:#e4bd5155}
-@media(max-width:1000px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.sg{grid-template-columns:minmax(0,1fr)}.sc{min-height:280px}}
+<style>.legacy .spec{background:#1c1934;color:#fff;position:relative;overflow:hidden}.legacy .spec::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,#e4bd5110 0 2px,transparent 2px 26px);pointer-events:none}.legacy .spec .wrap{position:relative}.legacy .spec h2{color:#fff}.legacy .spec .lede{color:#cfcbe3}.legacy .spec .kick{display:inline-block;color:var(--flare);font-weight:700;letter-spacing:1px;font-size:13px;border:1px solid #e4bd5166;border-radius:20px;padding:4px 12px;margin-bottom:12px;direction:ltr}.legacy .sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}.legacy .sc{position:relative;display:flex;flex-direction:column;min-height:330px;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid #ffffff1f;transition:transform .2s}.legacy .sc:hover{transform:translateY(-4px)}.legacy .sc .go2{margin-top:14px;height:44px;min-height:0;width:128px;padding:0}.legacy .sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.85)}.legacy .sc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#14122af7 30%,#14122a99 65%,#14122a33)}.legacy .sc .bd{margin-top:auto;padding:18px}.legacy .sc .tg2{font-size:12.5px;color:var(--flare);font-weight:700;direction:ltr;display:block;text-align:left}.legacy .sc h3{font-size:19px;margin:6px 0 8px;line-height:1.45}.legacy .sc p{margin:0;color:#d9d5ea;font-size:14.5px;line-height:1.7}.legacy .sc .go{display:inline-block;margin-top:14px;border:1px solid var(--flare);color:var(--flare);border-radius:6px;padding:6px 12px;font-weight:600;font-size:14px}.legacy .sc.ni{background:radial-gradient(circle at 80% 15%,#3a3570 0,#1c1934 60%)}.legacy .sc.ni::after{display:none}.legacy .sc .ic{position:absolute;top:40px;left:50%;transform:translateX(-50%);width:96px;height:96px;color:#e4bd51;opacity:.85}.legacy .sc .ic svg{width:100%;height:100%}.legacy .sc .nm{position:absolute;top:14px;inset-inline-start:16px;font:800 34px "IBM Plex Sans",sans-serif;color:#e4bd5155}@media(max-width:1000px){.legacy .sg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.legacy .sg{grid-template-columns:minmax(0,1fr)}.legacy .sc{min-height:280px}}
 </style>
 <section class="band spec" id="special">
   <div class="wrap">
@@ -180,19 +124,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
-.tile{position:relative;display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;color:#fff;text-decoration:none;background:var(--crude);isolation:isolate}
-.tile .ph,.tile .ph svg,.tile .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tile .ph{z-index:-1;transition:transform .5s}.tile:hover .ph{transform:scale(1.05)}
-.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#1c1934f2 0%,#1c193499 38%,#1c193400 70%)}
-.tile .tx{position:absolute;inset-inline:0;bottom:0;padding:18px 20px}
-.tile h3{font-size:21px}.tile p{margin:6px 0 0;font-size:14.5px;color:#dcd8ee;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tile .n{position:absolute;top:14px;inset-inline-start:14px;background:var(--flare);color:#282446;font-weight:700;font-size:13px;border-radius:4px;padding:2px 10px}
-.allsec{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
-.allsec a{border:1px solid var(--line);border-radius:20px;padding:8px 14px;text-decoration:none;font-size:14.5px;min-height:40px}
-.allsec a:hover{border-color:var(--steel)}
-@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.tiles{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}.legacy .tile{position:relative;display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;color:#fff;text-decoration:none;background:var(--crude);isolation:isolate}.legacy .tile .ph,.legacy .tile .ph svg,.legacy .tile .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.legacy .tile .ph{z-index:-1;transition:transform .5s}.legacy .tile:hover .ph{transform:scale(1.05)}.legacy .tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#1c1934f2 0%,#1c193499 38%,#1c193400 70%)}.legacy .tile .tx{position:absolute;inset-inline:0;bottom:0;padding:18px 20px}.legacy .tile h3{font-size:21px}.legacy .tile p{margin:6px 0 0;font-size:14.5px;color:#dcd8ee;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.legacy .tile .n{position:absolute;top:14px;inset-inline-start:14px;background:var(--flare);color:#282446;font-weight:700;font-size:13px;border-radius:4px;padding:2px 10px}.legacy .allsec{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}.legacy .allsec a{border:1px solid var(--line);border-radius:20px;padding:8px 14px;text-decoration:none;font-size:14.5px;min-height:40px}.legacy .allsec a:hover{border-color:var(--steel)}@media(max-width:900px){.legacy .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.legacy .tiles{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="sectors">
   <div class="wrap">
@@ -203,21 +135,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.areas{background:var(--panel)}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-top:26px;scrollbar-width:thin}
-.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px "IBM Plex Sans",sans-serif;cursor:pointer;white-space:nowrap}
-.tabs button[aria-selected=true]{background:var(--crude);color:#fff;border-color:var(--crude)}
-.tabs button span{color:var(--flare);font-weight:700;margin-inline-start:6px}
-.ahead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin:18px 0 16px}
-.ahead h3{font-size:24px}.ahead p{margin:0;color:var(--mute)}
-.ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ac2{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
-.ac2 h4{margin:0;font-size:16.5px;line-height:1.5;display:flex;justify-content:space-between;gap:10px}
-.ac2 h4 span{flex:none;background:var(--crude);color:var(--flare);border-radius:4px;padding:0 8px;font-size:13px;line-height:24px;height:24px}
-.ac2 ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--mute)}
-.ac2 li{padding:5px 0;border-top:1px dashed var(--line)}
-@media(max-width:900px){.ag{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ag{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .areas{background:var(--panel)}.legacy .tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-top:26px;scrollbar-width:thin}.legacy .tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px "IBM Plex Sans",sans-serif;cursor:pointer;white-space:nowrap}.legacy .tabs button[aria-selected=true]{background:var(--crude);color:#fff;border-color:var(--crude)}.legacy .tabs button span{color:var(--flare);font-weight:700;margin-inline-start:6px}.legacy .ahead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin:18px 0 16px}.legacy .ahead h3{font-size:24px}.legacy .ahead p{margin:0;color:var(--mute)}.legacy .ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.legacy .ac2{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}.legacy .ac2 h4{margin:0;font-size:16.5px;line-height:1.5;display:flex;justify-content:space-between;gap:10px}.legacy .ac2 h4 span{flex:none;background:var(--crude);color:var(--flare);border-radius:4px;padding:0 8px;font-size:13px;line-height:24px;height:24px}.legacy .ac2 ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--mute)}.legacy .ac2 li{padding:5px 0;border-top:1px dashed var(--line)}@media(max-width:900px){.legacy .ag{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.legacy .ag{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band areas" id="areas">
   <div class="wrap">
@@ -228,16 +146,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.feat{background:var(--panel)}
-.fp{display:grid;gap:28px;margin-top:36px}
-.fi{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,32px)}
-.fi:nth-child(even) .pic{order:2}
-.fi .pic{border-radius:6px;overflow:hidden}.fi .pic svg,.fi .pic img{display:block;width:100%;height:auto}.fi .pic img{aspect-ratio:5/3;object-fit:cover}
-.fi small{color:var(--steel);font-weight:600}
-.fi p{color:var(--mute);margin:10px 0 12px}
-.fi ul{margin:0 0 16px;padding-inline-start:20px;columns:2;column-gap:24px;font-size:15px}.fi li{break-inside:avoid;margin-bottom:4px}
-@media(max-width:820px){.fi{grid-template-columns:minmax(0,1fr)}.fi:nth-child(even) .pic{order:0}.fi ul{columns:1}}
+<style>.legacy .feat{background:var(--panel)}.legacy .fp{display:grid;gap:28px;margin-top:36px}.legacy .fi{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,32px)}.legacy .fi:nth-child(even) .pic{order:2}.legacy .fi .pic{border-radius:6px;overflow:hidden}.legacy .fi .pic svg,.legacy .fi .pic img{display:block;width:100%;height:auto}.legacy .fi .pic img{aspect-ratio:5/3;object-fit:cover}.legacy .fi small{color:var(--steel);font-weight:600}.legacy .fi p{color:var(--mute);margin:10px 0 12px}.legacy .fi ul{margin:0 0 16px;padding-inline-start:20px;columns:2;column-gap:24px;font-size:15px}.legacy .fi li{break-inside:avoid;margin-bottom:4px}@media(max-width:820px){.legacy .fi{grid-template-columns:minmax(0,1fr)}.legacy .fi:nth-child(even) .pic{order:0}.legacy .fi ul{columns:1}}
 </style>
 <section class="band feat" id="featured">
   <div class="wrap">
@@ -248,18 +157,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.finder{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) minmax(0,.8fr);gap:12px;margin-top:28px}
-.finder label{font-size:13.5px}
-.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-.cr{border:1px solid var(--line);border-inline-start:4px solid var(--flare);border-radius:6px;padding:14px 16px;background:var(--bg)}
-.cr b{display:block;font-size:16px;line-height:1.5}
-.cr .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cr .m span{font-size:13px;background:var(--panel);border-radius:3px;padding:2px 8px;color:var(--mute)}
-.cnt{margin-top:18px;color:var(--mute);font-size:14.5px}
-.empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mute)}
-.more{margin-top:18px}
-@media(max-width:900px){.finder{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.finder label:first-child{grid-column:1/-1}.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.res{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .finder{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) minmax(0,.8fr);gap:12px;margin-top:28px}.legacy .finder label{font-size:13.5px}.legacy .res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}.legacy .cr{border:1px solid var(--line);border-inline-start:4px solid var(--flare);border-radius:6px;padding:14px 16px;background:var(--bg)}.legacy .cr b{display:block;font-size:16px;line-height:1.5}.legacy .cr .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.legacy .cr .m span{font-size:13px;background:var(--panel);border-radius:3px;padding:2px 8px;color:var(--mute)}.legacy .cnt{margin-top:18px;color:var(--mute);font-size:14.5px}.legacy .empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mute)}.legacy .more{margin-top:18px}@media(max-width:900px){.legacy .finder{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.legacy .finder label:first-child{grid-column:1/-1}.legacy .res{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.legacy .res{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="search">
   <div class="wrap">
@@ -277,13 +175,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
-.pillars{display:grid;gap:0;border-top:2px solid var(--ink)}
-.pillars div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}
-.pillars i{font-style:normal;font:700 13px "IBM Plex Sans";color:var(--flare);direction:ltr;padding-top:3px}
-.pillars p{margin:4px 0 0;color:var(--mute);font-size:15px}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}.legacy .pillars{display:grid;gap:0;border-top:2px solid var(--ink)}.legacy .pillars div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}.legacy .pillars i{font-style:normal;font:700 13px "IBM Plex Sans";color:var(--flare);direction:ltr;padding-top:3px}.legacy .pillars p{margin:4px 0 0;color:var(--mute);font-size:15px}@media(max-width:820px){.legacy .about .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band about" id="about">
   <div class="wrap">
@@ -299,14 +191,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.services{background:var(--panel)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
-.card{background:var(--bg);padding:26px 24px 28px;display:flex;flex-direction:column;gap:10px}
-.card svg{width:40px;height:40px;color:var(--steel)}
-.card p{margin:0;color:var(--mute);font-size:15px}
-.card ul{margin:4px 0 0;padding-inline-start:18px;font-size:14.5px}
-@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .services{background:var(--panel)}.legacy .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}.legacy .card{background:var(--bg);padding:26px 24px 28px;display:flex;flex-direction:column;gap:10px}.legacy .card svg{width:40px;height:40px;color:var(--steel)}.legacy .card p{margin:0;color:var(--mute);font-size:15px}.legacy .card ul{margin:4px 0 0;padding-inline-start:18px;font-size:14.5px}@media(max-width:960px){.legacy .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.legacy .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band services" id="services">
   <div class="wrap">
@@ -316,19 +201,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.method{background:var(--crude);color:#fff}.method .lede{color:#c4ccd4}
-.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;counter-reset:s}
-.steps li{position:relative;padding:44px 14px 0 10px;border-top:2px solid #ffffff33;counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;top:-17px;inset-inline-start:10px;width:32px;height:32px;border-radius:50%;background:var(--flare);color:#282446;display:grid;place-items:center;font-weight:700}
-.steps b{display:block;font-size:16px}.steps span{display:block;color:#aeb8c2;font-size:14px;margin-top:6px}
-.tracks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:52px}
-.tracks>div{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:6px;padding:22px}
-.tracks p{color:#c4ccd4;margin:8px 0 0;font-size:15px}
-.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
-.lv div{background:#ffffff12;border-radius:4px;padding:10px}.lv b{color:var(--flare);font-size:14px;direction:ltr;display:block}.lv span{font-size:13.5px;color:#d6dde4}
-@media(max-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.tracks{grid-template-columns:minmax(0,1fr)}.lv{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.tracks{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .method{background:var(--crude);color:#fff}.legacy .method .lede{color:#c4ccd4}.legacy .steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;counter-reset:s}.legacy .steps li{position:relative;padding:44px 14px 0 10px;border-top:2px solid #ffffff33;counter-increment:s}.legacy .steps li::before{content:counter(s);position:absolute;top:-17px;inset-inline-start:10px;width:32px;height:32px;border-radius:50%;background:var(--flare);color:#282446;display:grid;place-items:center;font-weight:700}.legacy .steps b{display:block;font-size:16px}.legacy .steps span{display:block;color:#aeb8c2;font-size:14px;margin-top:6px}.legacy .tracks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:52px}.legacy .tracks>div{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:6px;padding:22px}.legacy .tracks p{color:#c4ccd4;margin:8px 0 0;font-size:15px}.legacy .lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}.legacy .lv div{background:#ffffff12;border-radius:4px;padding:10px}.legacy .lv b{color:var(--flare);font-size:14px;direction:ltr;display:block}.legacy .lv span{font-size:13.5px;color:#d6dde4}@media(max-width:980px){.legacy .steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}@media(max-width:560px){.legacy .steps{grid-template-columns:minmax(0,1fr)}.legacy .tracks{grid-template-columns:minmax(0,1fr)}.legacy .lv{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.legacy .tracks{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band method" id="method">
   <div class="wrap">
@@ -347,13 +220,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.prog{width:100%;border-collapse:collapse;margin-top:28px;font-size:15.5px}
-.prog th{text-align:start;font-size:14px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink);padding:10px 12px}
-.prog td{border-bottom:1px solid var(--line);padding:14px 12px;vertical-align:top}
-.prog td:first-child{font-weight:600;width:28%}.prog td:nth-child(2){white-space:nowrap;color:var(--steel);font-weight:600}
-.note{font-size:14px;color:var(--mute);margin-top:14px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:400}.stack td:nth-child(2){white-space:normal}}
+<style>.legacy .prog{width:100%;border-collapse:collapse;margin-top:28px;font-size:15.5px}.legacy .prog th{text-align:start;font-size:14px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink);padding:10px 12px}.legacy .prog td{border-bottom:1px solid var(--line);padding:14px 12px;vertical-align:top}.legacy .prog td:first-child{font-weight:600;width:28%}.legacy .prog td:nth-child(2){white-space:nowrap;color:var(--steel);font-weight:600}.legacy .note{font-size:14px;color:var(--mute);margin-top:14px}@media(max-width:600px){.legacy table{font-size:13px}.legacy .stack thead{display:none}.legacy .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.legacy .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important}.legacy .stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:400}.legacy .stack td:nth-child(2){white-space:normal}}
 </style>
 <section class="band" id="programs">
   <div class="wrap">
@@ -364,14 +231,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.academic{background:var(--panel)}
-.ac{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.seal{border:2px solid var(--steel);border-radius:6px;padding:26px;background:var(--bg)}
-.seal b{font:800 22px "IBM Plex Sans",sans-serif;display:block}.seal p{margin:8px 0 0;color:var(--mute)}
-.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
-.opts div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px}.opts p{margin:6px 0 0;font-size:14.5px;color:var(--mute)}
-@media(max-width:860px){.ac{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .academic{background:var(--panel)}.legacy .ac{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}.legacy .seal{border:2px solid var(--steel);border-radius:6px;padding:26px;background:var(--bg)}.legacy .seal b{font:800 22px "IBM Plex Sans",sans-serif;display:block}.legacy .seal p{margin:8px 0 0;color:var(--mute)}.legacy .opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}.legacy .opts div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px}.legacy .opts p{margin:6px 0 0;font-size:14.5px;color:var(--mute)}@media(max-width:860px){.legacy .ac{grid-template-columns:minmax(0,1fr)}.legacy .opts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.legacy .opts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band academic" id="academic">
   <div class="wrap">
@@ -387,20 +247,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
-form{display:grid;gap:14px;margin-top:24px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input,select,textarea{font:16px "IBM Plex Sans",sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px}
-textarea{min-height:110px;resize:vertical}
-.out{display:none;border:1px solid var(--steel);border-radius:6px;padding:16px;background:var(--panel)}.out.show{display:block}
-.out pre{white-space:pre-wrap;font:14px/1.7 "IBM Plex Sans";margin:8px 0 12px}
-.acts{display:flex;gap:10px;flex-wrap:wrap}
-.offs{display:grid;gap:0;margin-top:24px;border-top:2px solid var(--ink)}
-.offs div{padding:14px 0;border-bottom:1px solid var(--line)}.offs b{display:block}.offs span{display:block;color:var(--mute);font-size:14.5px}
-.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+<style>.legacy .contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}.legacy form{display:grid;gap:14px;margin-top:24px}.legacy .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.legacy label{display:grid;gap:6px;font-size:14px;font-weight:600}.legacy input,.legacy select,.legacy textarea{font:16px "IBM Plex Sans",sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px}.legacy textarea{min-height:110px;resize:vertical}.legacy .out{display:none;border:1px solid var(--steel);border-radius:6px;padding:16px;background:var(--panel)}.legacy .out.show{display:block}.legacy .out pre{white-space:pre-wrap;font:14px/1.7 "IBM Plex Sans";margin:8px 0 12px}.legacy .acts{display:flex;gap:10px;flex-wrap:wrap}.legacy .offs{display:grid;gap:0;margin-top:24px;border-top:2px solid var(--ink)}.legacy .offs div{padding:14px 0;border-bottom:1px solid var(--line)}.legacy .offs b{display:block}.legacy .offs span{display:block;color:var(--mute);font-size:14.5px}.legacy .ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}@media(max-width:860px){.legacy .contact .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.legacy .row{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band contact" id="contact">
   <div class="wrap">
@@ -427,17 +274,14 @@ textarea{min-height:110px;resize:vertical}
         <div><b>Tunisia (delivery partner)</b><span>Institut des Nouvelles Technologies (INT)</span><span class="ltr">08, rue Ibn Al Jazzar – Lafayette – 1002 Tunis</span><span class="ltr">+216 71 781 515</span></div>
         <div><b>Email</b><span class="ltr">info@ghgroup.tr</span></div>
         <div><b>Facebook</b><a class="ltr" href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="color:inherit">facebook.com/ghgrup</a></div>
-      </div><style>.qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.qrb img{width:132px;height:132px;flex:none}.qrb b{display:block;margin-bottom:4px}.qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="QR code for our contact page"><span><b>Scan with your phone</b>Opens our contact page: phones, addresses, email and map</span></div>
+      </div><style>.legacy .qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.legacy .qrb img{width:132px;height:132px;flex:none}.legacy .qrb b{display:block;margin-bottom:4px}.legacy .qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="QR code for our contact page"><span><b>Scan with your phone</b>Opens our contact page: phones, addresses, email and map</span></div>
     </div>
   </div>
 </section>
 
-<style>
-footer{background:var(--crude);color:#aeb8c2;padding:32px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
-footer b{color:#fff}
+<style>.legacy footer{background:var(--crude);color:#aeb8c2;padding:32px max(5vw,16px);font-size:14px}.legacy footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}.legacy footer b{color:#fff}
 </style>
-<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · GH Group for Training, Development, Planning and Consulting</span><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;background:#1877f2;padding:7px 14px;border-radius:8px;font-weight:600"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor;flex:none"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Follow us on Facebook</a><span>© <span id="yr"></span> All rights reserved</span></div></footer>
+<footer hidden><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · GH Group for Training, Development, Planning and Consulting</span><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;background:#1877f2;padding:7px 14px;border-radius:8px;font-weight:600"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor;flex:none"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Follow us on Facebook</a><span>© <span id="yr"></span> All rights reserved</span></div></footer>
 
 <script src="scenes.js"></script>
 <script src="topics-en.js"></script>
@@ -580,5 +424,25 @@ $('yr').textContent=new Date().getFullYear();
 try{const rq=sessionStorage.getItem('gh_req');if(rq&&location.hash==='#contact'){$('d').value='I would like the course: '+rq;sessionStorage.removeItem('gh_req')}}catch(_){}
 })();
 </script>
-<!--fab--><style>.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.fab .w{background:#1C4266;border:1px solid #e4bd51}.fab .c{background:#282446;border:1px solid #e4bd51}.fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.fab a span{display:none}.fab a{padding:13px}}@media print{.fab{display:none}}</style><div class="fab"><a class="w" href="mailto:info@ghgroup.tr?subject=Enquiry%20about%20GH%20Group%20programmes" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>Email</span></a><a class="c" href="tel:+218944527000" aria-label="Call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Call</span></a></div><!--/fab--></body>
+<!--fab--><style>.legacy .fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.legacy .fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.legacy .fab .w{background:#1C4266;border:1px solid #e4bd51}.legacy .fab .c{background:#282446;border:1px solid #e4bd51}.legacy .fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.legacy .fab a span{display:none}.legacy .fab a{padding:13px}}@media print{.legacy .fab{display:none}}</style><div class="fab"><a class="w" href="mailto:info@ghgroup.tr?subject=Enquiry%20about%20GH%20Group%20programmes" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>Email</span></a><a class="c" href="tel:+218944527000" aria-label="Call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Call</span></a></div><!--/fab-->
+</div>
+<footer class="foot">
+ <div class="wrap">
+  <div class="cols">
+   <div><a class="brand" href="en.html" style="color:#fff"><img src="logo96.png" alt="" width="42" height="42" loading="lazy"><span><b>GH Group</b><small>GH GROUP · SINCE 2014</small></span></a>
+    <p class="slogan" style="margin-top:22px">International Expertise.<span>Local Capability.</span></p>
+    <p style="margin-top:14px">GH Group for Training, Development, Planning and Consulting</p></div>
+   <div><h4>Gateways</h4><ul><li><a href="gate-academic-en.html">Higher Education &amp; Postgraduate Studies</a></li><li><a href="gate-professional-en.html">Professional Qualification &amp; Diplomas</a></li><li><a href="gate-training-en.html">Executive &amp; Specialist Training</a></li><li><a href="gate-consulting-en.html">Consulting &amp; Institutional Development</a></li><li><a href="gate-ai-en.html">Technology &amp; Artificial Intelligence</a></li><li><a href="gate-sectors-en.html">Sectors</a></li></ul></div>
+   <div><h4>Platforms &amp; tools</h4><ul><li><a href="platforms-en.html">Platforms &amp; tools</a></li><li><a href="https://training.ghgroup.tr/GH_Training_intro.html">Oil training platform</a></li><li><a href="gate-training-en.html#finder">Find a course</a></li><li><a href="programs-en.html">Program catalogue</a></li><li><a href="magazine.html">Afaq Libya magazine (Arabic)</a></li><li><a href="mag-news.html">Libya business news (Arabic)</a></li></ul></div>
+   <div><h4>The Group</h4><ul><li><a href="about-en.html">About GH</a></li><li><a href="discover-en.html">Previous full English site</a></li><li><a href="tr.html">Türkçe</a></li><li><a href="ku.html">کوردی</a></li><li><a href="index.html">العربية</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="mailto:info@ghgroup.tr" class="ltr">info@ghgroup.tr</a></li><li><a href="tel:+218944527000" class="ltr">+218 94 452 7000</a></li><li><a href="tel:+905054177719" class="ltr">+90 505 417 77 19</a></li><li><a href="request-en.html">Contact</a></li><li><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <div class="secs"><a href="topic-en.html#tccc">Tactical casualty care (TCCC)</a><a href="topic-en.html#eod">Suspicious objects (EOD)</a><a href="programs-en.html#crime">Crime scene</a><a href="topic-en.html#fire">Firefighting</a><a href="topic-en.html#security">Industrial security</a><a href="topic-en.html#hse">Health, safety &amp; environment</a><a href="topic-en.html#smart">Smart safety</a><a href="topic-en.html#quality">Quality</a><a href="topic-en.html#digital">Oracle &amp; digital</a><a href="topic-en.html#applied">Applied training</a></div>
+  <div class="secs"><a href="sector-en.html#oil">Oil &amp; Gas</a><a href="sector-en.html#power">Electricity</a><a href="sector-en.html#energy">Energy &amp; Renewable Energy</a><a href="sector-en.html#bank">Banking &amp; Finance</a><a href="sector-en.html#it">Digital Transformation &amp; IT</a><a href="sector-en.html#hse">Occupational Health &amp; Safety</a><a href="sector-en.html#quality">Quality, Standards &amp; Accreditation</a><a href="sector-en.html#security">Security &amp; Security Agencies</a><a href="sector-en.html#mgmt">Management &amp; Leadership</a><a href="sector-en.html#hr">Human Resources</a><a href="sector-en.html#env">Environment</a><a href="sector-en.html#maint">Maintenance, Engineering &amp; Operations</a><a href="sector-en.html#law">Law &amp; Contracts</a><a href="sector-en.html#marketing">Marketing, Sales &amp; Customer Service</a><a href="sector-en.html#edu">Education &amp; Training</a><a href="sector-en.html#health">Health &amp; Medicine</a><a href="sector-en.html#transport">Transport &amp; Aviation</a><a href="sector-en.html#lang">Languages</a><a href="sector-en.html#community">Community Development</a></div>
+  <div class="base"><span>© <span data-year>2026</span> GH Group · All rights reserved.</span><span class="ltr">www.ghgroup.tr</span></div>
+ </div>
+</footer>
+<div class="fab"><a class="m" href="mailto:info@ghgroup.tr" aria-label="Email us" title="Email us"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a href="tel:+218944527000" aria-label="Call us" title="Call us"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg></a></div>
+<script src="assets/gh2.js" defer></script>
+</body>
 </html>

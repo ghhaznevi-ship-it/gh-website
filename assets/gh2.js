@@ -36,6 +36,8 @@ if(top){
  D.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('open')){top.classList.remove('open');D.body.classList.remove('lock')}});
  $$('.sheet a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('open');D.body.classList.remove('lock')})});
 }
+/* الصفحات الداخلية المنقولة: تكفيها الترويسة والتذييل، ولسكربتاتها القديمة عملها الخاص */
+if(D.body.hasAttribute('data-legacy')){$$('.foot [data-year]').forEach(function(y){y.textContent=new Date().getFullYear()});return}
 
 /* الواجهة السينمائية: خلفيات متغيرة */
 var cine=$('.cine');

@@ -11,26 +11,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@700;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE: formal and direct — an invitation from one institution to another
-   IDEA: a route chart — three cities joined by flight arcs, like a logistics map
-   PICTURE: Istanbul, Erbil and Tripoli on a dark chart with gold arcs converging on Libya
-   COLOUR and TYPE: site navy #282446, gold #e4bd51, white; same family as the main site
-   LAYOUT: dark hero with chart, white sections, numbered model cards, dark footer */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--gold:#e4bd51;--navy:#282446}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Noto Kufi Arabic","Noto Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0}
-h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
-.lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;font-size:16px}
-.btn.p{background:var(--gold);color:var(--navy)}.btn.p:hover{background:#d4a93a}.btn.g{border-color:currentColor;color:inherit}
-.ltr{direction:ltr;unicode-bidi:isolate}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/gh2.css">
+<style>.legacy{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--gold:#e4bd51;--navy:#282446}:root[data-theme=light] .legacy{color-scheme:light}:root[data-theme=dark] .legacy{color-scheme:dark}.legacy *{box-sizing:border-box;min-width:0}.legacy{scroll-behavior:smooth;scroll-padding-top:72px}.legacy{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}.legacy h1,.legacy h2,.legacy h3{font-family:"Noto Kufi Arabic","Noto Sans Arabic",sans-serif;line-height:1.25;text-wrap:balance;margin:0}.legacy h2{font-size:clamp(26px,3.4vw,38px)}.legacy h3{font-size:19px}.legacy .band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.legacy .wrap{max-width:1240px;margin:0 auto}.legacy .lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}.legacy .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;font-size:16px}.legacy .btn.p{background:var(--gold);color:var(--navy)}.legacy .btn.p:hover{background:#d4a93a}.legacy .btn.g{border-color:currentColor;color:inherit}.legacy .ltr{direction:ltr;unicode-bidi:isolate}.legacy :focus-visible{outline:3px solid var(--gold);outline-offset:2px}@media (prefers-reduced-motion:reduce){.legacy *,.legacy *::before,.legacy *::after{animation:none!important;transition:none!important}.legacy{scroll-behavior:auto}}
 </style>
 
 <!--seo-->
@@ -48,21 +31,41 @@ h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
 <meta property="og:image" content="https://www.ghgroup.tr/logo96.png">
 <meta name="twitter:card" content="summary_large_image">
 <!--/seo-->
-</head>
-<body>
-
-<style>
-header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
-.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}.logo img{width:44px;height:44px}
-.logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
-.links{display:flex;gap:2px;margin-inline-start:26px;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:14.5px;padding:8px 9px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}
-.lang{display:flex;gap:4px;font-size:13px;direction:ltr}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
-.lang-m{display:none!important}.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
-@media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}.links .lang-m{display:block!important;color:#e4bd51}}
+<style id="gh-compat">
+.legacy{color-scheme:light!important;padding-top:62px;position:relative;isolation:isolate}
+.legacy :where(p,ul,ol,dl,figure,blockquote,h4,h5){margin:revert}
+.legacy :where(ul,ol){padding-inline-start:revert}
+.legacy .sec{top:62px!important}
+.legacy .kick::before{content:none}
+body[data-legacy] .foot{margin-top:0}
+.legacy > header[hidden],.legacy > footer[hidden]{display:none!important}
 </style>
-<header>
+</head>
+<body data-solid data-legacy>
+<a class="skip" href="#main">بڕۆ بۆ ناوەڕۆک</a>
+<header class="top">
+ <div class="bar">
+  <a class="brand" href="ku.html" aria-label="GH Group"><img src="logo96.png" alt="" width="42" height="42"><span><b>GH Group</b><small>GH GROUP · SINCE 2014</small></span></a>
+  <nav class="nav" aria-label="لیست">
+   <div class="mm"><button type="button" aria-expanded="false" aria-controls="mega">دەروازەکان<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="mega" id="mega"><a href="gate-academic.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="56" height="56"><span><b>التعليم العالي والدراسات العليا</b><span>ماجستير أكاديمي ومهني ودكتوراه وHND مع جامعات وكليات شريكة</span></span></a><a href="gate-professional.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="56" height="56"><span><b>التأهيل والدبلومات المهنية</b><span>سلّم من عشرة مناهج، من الدورة القصيرة إلى الدبلوم المتدرج</span></span></a><a href="gate-training.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="56" height="56"><span><b>التدريب التنفيذي والتخصصي</b><span>دليل دورات ومجالات تدريب وبرامج نوعية للأمن والسلامة</span></span></a><a href="gate-consulting.html"><img src="img-team.webp" alt="" loading="lazy" width="56" height="56"><span><b>الاستشارات والتطوير المؤسسي</b><span>من تشخيص الوظائف إلى متابعة الأثر، داخل ليبيا وخارجها</span></span></a><a href="gate-ai.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="56" height="56"><span><b>التقنية والذكاء الاصطناعي</b><span>Oracle والتحول الرقمي والأمن السيبراني والسلامة الذكية</span></span></a><a href="gate-sectors.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="56" height="56"><span><b>القطاعات</b><span>تسعة عشر قطاعًا، لكل منها مجالاته ودوراته</span></span></a><div class="mfoot"><a href="platforms.html">المنصات والأدوات الذكية <span class="arrow" aria-hidden="true">←</span></a><a href="programs.html">دليل البرامج <span class="arrow" aria-hidden="true">←</span></a><a href="discover.html">كل المحتوى السابق <span class="arrow" aria-hidden="true">←</span></a></div></div></div>
+   <a href="platforms.html">پلاتفۆرمەکان</a>
+   <a href="gate-sectors.html">کەرتەکان</a>
+   <a href="magazine.html">گۆڤار</a>
+   <a href="about.html">ئێمە کێین</a>
+   <a href="request.html">پەیوەندی</a>
+   <span class="langs"><a href="discover.html" lang="ar">ع</a><a href="discover-en.html" lang="en">EN</a><a href="discover-tr.html" lang="tr">TR</a><a href="discover-ku.html" lang="ku" aria-current="true">کوردی</a></span>
+   <a class="plat" href="https://training.ghgroup.tr/GH_Training_intro.html">پلاتفۆرمی نەوت</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="لیست"><svg class="o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ </div>
+ <div class="sheet" id="sheet"><div class="grp">دەروازەکان</div><a class="row" href="gate-academic.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="44" height="44"><span>التعليم العالي والدراسات العليا<small>ماجستير أكاديمي ومهني ودكتوراه وHND مع جامعات وكليات شريكة</small></span></a><a class="row" href="gate-professional.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="44" height="44"><span>التأهيل والدبلومات المهنية<small>سلّم من عشرة مناهج، من الدورة القصيرة إلى الدبلوم المتدرج</small></span></a><a class="row" href="gate-training.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="44" height="44"><span>التدريب التنفيذي والتخصصي<small>دليل دورات ومجالات تدريب وبرامج نوعية للأمن والسلامة</small></span></a><a class="row" href="gate-consulting.html"><img src="img-team.webp" alt="" loading="lazy" width="44" height="44"><span>الاستشارات والتطوير المؤسسي<small>من تشخيص الوظائف إلى متابعة الأثر، داخل ليبيا وخارجها</small></span></a><a class="row" href="gate-ai.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="44" height="44"><span>التقنية والذكاء الاصطناعي<small>Oracle والتحول الرقمي والأمن السيبراني والسلامة الذكية</small></span></a><a class="row" href="gate-sectors.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="44" height="44"><span>القطاعات<small>تسعة عشر قطاعًا، لكل منها مجالاته ودوراته</small></span></a><div class="grp">GH</div><a class="row" href="platforms.html">پلاتفۆرمەکان</a><a class="row" href="magazine.html">گۆڤار</a><a class="row" href="about.html">ئێمە کێین</a><a class="row" href="request.html">پەیوەندی</a><div class="langs2"><a href="discover.html" lang="ar">ع</a><a href="discover-en.html" lang="en">EN</a><a href="discover-tr.html" lang="tr">TR</a><a href="discover-ku.html" lang="ku" aria-current="true">کوردی</a></div><a class="btn gold" href="https://training.ghgroup.tr/GH_Training_intro.html">پلاتفۆرمی نەوت</a></div>
+</header>
+<div class="legacy" id="main">
+
+
+<style>.legacy header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}.legacy .nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}.legacy .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}.legacy .logo img{width:44px;height:44px}.legacy .logo b{display:block;font-size:16px;line-height:1.2}.legacy .logo small{display:block;font-size:12px;color:#aeb8c2}.legacy .links{display:flex;gap:2px;margin-inline-start:26px;flex-wrap:wrap}.legacy .links a{text-decoration:none;font-size:14.5px;padding:8px 9px;white-space:nowrap;border-radius:4px;color:#d6dde4}.legacy .links a:hover{color:#fff;background:#ffffff14}.legacy .lang{display:flex;gap:4px;font-size:13px;direction:ltr}.legacy .lang a{color:#aeb8c2;text-decoration:none;padding:6px}.legacy .lang a[aria-current]{color:#fff;font-weight:600}.legacy .lang-m{display:none!important}.legacy .menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}@media(max-width:980px){.legacy .menu{display:block}.legacy .links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.legacy .links.open{display:flex}.legacy .links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.legacy .lang{display:none}.legacy .links .lang-m{display:block!important;color:#e4bd51}}
+</style>
+<header hidden>
   <nav class="nav" aria-label="لیستی سەرەکی">
     <a class="logo" href="#top"><img src="logo96.png" alt="لۆگۆی جی ئێچ گرووپ" width="44" height="44"><span><b>GH Group</b><small>GH Group</small></span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">لیست</button>
@@ -71,21 +74,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </nav>
 </header>
 
-<style>
-.hero{background:radial-gradient(90% 120% at 80% 10%,#3a3570,var(--navy) 65%);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.kick{color:var(--gold);font-weight:600;font-size:15px}
-.hero h1{font-size:clamp(32px,4.6vw,52px);margin-top:8px}
-.hero .lede{color:#cfd3e6}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;border-top:1px solid #ffffff22;padding-top:20px}
-.facts b{display:block;font:800 24px "Noto Kufi Arabic","Noto Sans Arabic",sans-serif;color:var(--gold)}.facts span{font-size:13.5px;color:#c3bfd8;line-height:1.4;display:block}
-.chart{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center}
-.chart svg{width:100%;height:100%;display:block}
-.chart p{text-align:center;color:#c3bfd8;font-size:14px;margin:6px 0 0}
-.arc{fill:none;stroke:var(--gold);stroke-width:2.4;stroke-dasharray:7 7;animation:fly 2.4s linear infinite}
-@keyframes fly{to{stroke-dashoffset:-28}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.chart{max-width:380px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+<style>.legacy .hero{background:radial-gradient(90% 120% at 80% 10%,#3a3570,var(--navy) 65%);color:#fff}.legacy .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}.legacy .kick{color:var(--gold);font-weight:600;font-size:15px}.legacy .hero h1{font-size:clamp(32px,4.6vw,52px);margin-top:8px}.legacy .hero .lede{color:#cfd3e6}.legacy .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.legacy .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;border-top:1px solid #ffffff22;padding-top:20px}.legacy .facts b{display:block;font:800 24px "Noto Kufi Arabic","Noto Sans Arabic",sans-serif;color:var(--gold)}.legacy .facts span{font-size:13.5px;color:#c3bfd8;line-height:1.4;display:block}.legacy .chart{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center}.legacy .chart svg{width:100%;height:100%;display:block}.legacy .chart p{text-align:center;color:#c3bfd8;font-size:14px;margin:6px 0 0}.legacy .arc{fill:none;stroke:var(--gold);stroke-width:2.4;stroke-dasharray:7 7;animation:fly 2.4s linear infinite}@keyframes fly{to{stroke-dashoffset:-28}}@media(max-width:860px){.legacy .hero .wrap{grid-template-columns:1fr}.legacy .chart{max-width:380px}.legacy .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="band hero" id="top">
   <div class="wrap">
@@ -117,13 +106,7 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
-.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
-.list li{border-inline-start:3px solid var(--gold);padding-inline-start:14px}.list b{display:block}.list span{color:var(--mute)}
-.tags{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
-.tags li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
-@media(max-width:760px){.two{grid-template-columns:1fr}}
+<style>.legacy .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}.legacy .list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}.legacy .list li{border-inline-start:3px solid var(--gold);padding-inline-start:14px}.legacy .list b{display:block}.legacy .list span{color:var(--mute)}.legacy .tags{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}.legacy .tags li{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}@media(max-width:760px){.legacy .two{grid-template-columns:1fr}}
 </style>
 <section class="band">
   <div class="wrap two">
@@ -132,27 +115,13 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.models{background:var(--panel);border-block:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:28px}
-.mc{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
-.mc i{font-style:normal;font:700 14px "Noto Kufi Arabic","Noto Sans Arabic",sans-serif;color:#b08a22;direction:ltr;display:block}
-.mc h3{margin:6px 0 8px}.mc p{margin:0;color:var(--mute)}
+<style>.legacy .models{background:var(--panel);border-block:1px solid var(--line)}.legacy .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:28px}.legacy .mc{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.legacy .mc i{font-style:normal;font:700 14px "Noto Kufi Arabic","Noto Sans Arabic",sans-serif;color:#b08a22;direction:ltr;display:block}.legacy .mc h3{margin:6px 0 8px}.legacy .mc p{margin:0;color:var(--mute)}
 </style>
 <section class="band models" id="models">
   <div class="wrap"><h2>مۆدێلەکانی هاوبەشی</h2><p class="lede">دەتوانین لەسەر یەک یان چەند مۆدێلێک کار بکەین کە لەگەڵ دامەزراوەکەتاندا بگونجێت.</p><div class="grid"><article class="mc"><i>01</i><h3>پێشوازیکردن لە شاندە لیبییەکان</h3><p>سەنتەرەکانی ڕاهێنان و زانکۆکان و دامەزراوەکان: پێشوازیکردن لە گرووپەکانی دامەزراوە لیبییەکان لە هەرێمی کوردستان بۆ ڕاهێنان و سەردانی مەیدانی و کاری کرداری.</p></article><article class="mc"><i>02</i><h3>بەرنامە و بڕوانامەی هاوبەش</h3><p>زانکۆ و دامەزراوە ئەکادیمییەکان: دیپلۆمی پیشەیی، بەرنامەکانی بڕوانامە، و ڕێڕەوی ماستەر و دکتۆرا.</p></article><article class="mc"><i>03</i><h3>پسپۆڕ و ڕاهێنەر بۆ لیبیا</h3><p>پسپۆڕان و کۆمپانیاکانی ڕاهێنان: ناردنی ڕاهێنەر و پسپۆڕ بۆ پێشکەشکردنی بەرنامەکان لە شوێنی خۆیان لە لیبیا.</p></article><article class="mc"><i>04</i><h3>ئەزموونی کەرتی نەوت و وزە</h3><p>کۆمپانیاکانی نەوت و وزە: هاوبەشکردنی ئەزموونی کارپێکردن و چاککردنەوە و سەلامەتی لەگەڵ کادیرانی لیبی لە ڕێگەی ڕاهێنان و سەردانی مەیدانی.</p></article><article class="mc"><i>05</i><h3>تەکنەلۆجیا و چارەسەر بۆ بازاڕی لیبیا</h3><p>کۆمپانیاکانی تەکنەلۆجیا و خزمەتگوزاری: پێشکەشکردنی چارەسەرە ئەمنی و سەلامەتی و دیجیتاڵی و پیشەسازییەکان بە دامەزراوە لیبییەکان، لەگەڵ ڕاهێنان و پاڵپشتیی جێبەجێکردن.</p></article></div></div>
 </section>
 
-<style>
-.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
-.steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:14px}
-:root[data-theme=dark] .steps li{border-color:var(--gold)}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:700;margin-bottom:10px}
-.steps b{display:block;font-size:18px}.steps span{color:var(--mute)}
-.nows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.nw{border:1px solid var(--line);border-radius:10px;padding:18px}.nw p{margin:6px 0 0;color:var(--mute)}
-@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.nows{grid-template-columns:1fr}}
-@media(max-width:480px){.steps{grid-template-columns:1fr}}
+<style>.legacy .steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}.legacy .steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:14px}:root[data-theme=dark] .legacy .steps li{border-color:var(--gold)}.legacy .steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:700;margin-bottom:10px}.legacy .steps b{display:block;font-size:18px}.legacy .steps span{color:var(--mute)}.legacy .nows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.legacy .nw{border:1px solid var(--line);border-radius:10px;padding:18px}.legacy .nw p{margin:6px 0 0;color:var(--mute)}@media(max-width:860px){.legacy .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.legacy .nows{grid-template-columns:1fr}}@media(max-width:480px){.legacy .steps{grid-template-columns:1fr}}
 </style>
 <section class="band" id="steps">
   <div class="wrap">
@@ -161,28 +130,40 @@ header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blu
   </div>
 </section>
 
-<style>
-.contact{background:var(--navy);color:#fff}.contact .lede{color:#cfd3e6}
-.offs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:26px}
-.offs div{background:#ffffff0d;border:1px solid #ffffff22;border-radius:10px;padding:18px;display:grid;gap:4px}
-.offs b{color:var(--gold)}.offs span{color:#dfe2ef}
-.more{margin-top:22px;color:#c3bfd8}.more a{color:var(--gold)}
-footer{background:#1c1934;color:#aeb8c2;padding:22px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
-footer a{color:#fff}
+<style>.legacy .contact{background:var(--navy);color:#fff}.legacy .contact .lede{color:#cfd3e6}.legacy .offs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:26px}.legacy .offs div{background:#ffffff0d;border:1px solid #ffffff22;border-radius:10px;padding:18px;display:grid;gap:4px}.legacy .offs b{color:var(--gold)}.legacy .offs span{color:#dfe2ef}.legacy .more{margin-top:22px;color:#c3bfd8}.legacy .more a{color:var(--gold)}.legacy footer{background:#1c1934;color:#aeb8c2;padding:22px max(5vw,16px);font-size:14px}.legacy footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}.legacy footer a{color:#fff}
 </style>
 <section class="band contact" id="contact">
   <div class="wrap">
     <h2>پەیوەندی</h2><p class="lede">بۆ هاوبەشی بۆمان بنووسن یان پەیوەندیمان پێوە بکەن. بە زووترین کات وەڵامتان دەدەینەوە.</p>
-    <div class="offs"><div><b>ئەستەنبوڵ، تورکیا (بارەگای سەرەکی)</b><span class="ltr">19 Mayıs Mah., 19 Mayıs Cad. No:37, UBM Plaza, Kat:2, Ofis:6, Şişli / İstanbul</span><span class="ltr">+90 505 417 77 19</span></div><div><b>تەرابلس، لیبیا</b><span>گەڕەکی ئەندەلوس، شەقامی بورج، شەقامی تەریف بن مالیک</span><span class="ltr">+218 94 452 7000</span></div><div><b>ئیمەیڵ</b><span class="ltr">info@ghgroup.tr</span><span class="ltr">facebook.com/ghgrup</span></div></div><style>.qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.qrb img{width:132px;height:132px;flex:none}.qrb b{display:block;margin-bottom:4px}.qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="QR"><span><b>بە مۆبایلەکەت سکانی بکە</b>پەڕەی پەیوەندی دەکاتەوە: ژمارە، ناونیشان و نەخشە</span></div>
+    <div class="offs"><div><b>ئەستەنبوڵ، تورکیا (بارەگای سەرەکی)</b><span class="ltr">19 Mayıs Mah., 19 Mayıs Cad. No:37, UBM Plaza, Kat:2, Ofis:6, Şişli / İstanbul</span><span class="ltr">+90 505 417 77 19</span></div><div><b>تەرابلس، لیبیا</b><span>گەڕەکی ئەندەلوس، شەقامی بورج، شەقامی تەریف بن مالیک</span><span class="ltr">+218 94 452 7000</span></div><div><b>ئیمەیڵ</b><span class="ltr">info@ghgroup.tr</span><span class="ltr">facebook.com/ghgrup</span></div></div><style>.legacy .qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.legacy .qrb img{width:132px;height:132px;flex:none}.legacy .qrb b{display:block;margin-bottom:4px}.legacy .qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="QR"><span><b>بە مۆبایلەکەت سکانی بکە</b>پەڕەی پەیوەندی دەکاتەوە: ژمارە، ناونیشان و نەخشە</span></div>
     <div class="acts"><a class="btn p" href="mailto:info@ghgroup.tr?subject=%D8%AF%D8%A7%D9%88%D8%A7%DA%A9%D8%A7%D8%B1%DB%8C%DB%8C%20%D9%87%D8%A7%D9%88%D8%A8%DB%95%D8%B4%DB%8C%20%E2%80%94%20GH%20Group">ئیمەیڵ بنێرن</a></div>
     <p class="more">ڕێبەری خولەکان و هەموو بەرنامەکانمان لە ماڵپەڕە عەرەبی و ئینگلیزییەکەدا هەن. <a href="index.html" lang="ar">العربية</a> · <a href="en.html" lang="en">English</a></p>
   </div>
 </section>
-<footer><div class="wrap"><span>GH Group · ڕاهێنان، گەشەپێدان، پلاندانان و ڕاوێژکاری</span><span>© <span id="yr">2026</span> GH Group · هەموو مافەکان پارێزراون</span><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener">Facebook</a></div></footer>
+<footer hidden><div class="wrap"><span>GH Group · ڕاهێنان، گەشەپێدان، پلاندانان و ڕاوێژکاری</span><span>© <span id="yr">2026</span> GH Group · هەموو مافەکان پارێزراون</span><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener">Facebook</a></div></footer>
 
 <script>
 {const b=document.getElementById('menuBtn'),l=document.getElementById('links');b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});l.addEventListener('click',ev=>{if(ev.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});document.getElementById('yr').textContent=new Date().getFullYear();}
 </script>
-<!--fab--><style>.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.fab .w{background:#1C4266;border:1px solid #e4bd51}.fab .c{background:#282446;border:1px solid #e4bd51}.fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.fab a span{display:none}.fab a{padding:13px}}@media print{.fab{display:none}}</style><div class="fab"><a class="w" href="mailto:info@ghgroup.tr?subject=GH%20Group" aria-label="ئیمەیڵ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>ئیمەیڵ</span></a><a class="c" href="tel:+218944527000" aria-label="Call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Call</span></a></div><!--/fab--></body>
+<!--fab--><style>.legacy .fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.legacy .fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.legacy .fab .w{background:#1C4266;border:1px solid #e4bd51}.legacy .fab .c{background:#282446;border:1px solid #e4bd51}.legacy .fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.legacy .fab a span{display:none}.legacy .fab a{padding:13px}}@media print{.legacy .fab{display:none}}</style><div class="fab"><a class="w" href="mailto:info@ghgroup.tr?subject=GH%20Group" aria-label="ئیمەیڵ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>ئیمەیڵ</span></a><a class="c" href="tel:+218944527000" aria-label="Call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Call</span></a></div><!--/fab-->
+</div>
+<footer class="foot">
+ <div class="wrap">
+  <div class="cols">
+   <div><a class="brand" href="ku.html" style="color:#fff"><img src="logo96.png" alt="" width="42" height="42" loading="lazy"><span><b>GH Group</b><small>GH GROUP · SINCE 2014</small></span></a>
+    <p class="slogan" style="margin-top:22px">خبرة عالمية.<span>قدرات وطنية.</span></p>
+    <p style="margin-top:14px">GH Group</p></div>
+   <div><h4>دەروازەکان (ئینگلیزی)</h4><ul><li><a href="gate-academic.html">التعليم العالي والدراسات العليا</a></li><li><a href="gate-professional.html">التأهيل والدبلومات المهنية</a></li><li><a href="gate-training.html">التدريب التنفيذي والتخصصي</a></li><li><a href="gate-consulting.html">الاستشارات والتطوير المؤسسي</a></li><li><a href="gate-ai.html">التقنية والذكاء الاصطناعي</a></li><li><a href="gate-sectors.html">القطاعات</a></li></ul></div>
+   <div><h4>پلاتفۆرمەکان</h4><ul><li><a href="platforms.html">المنصات والأدوات</a></li><li><a href="https://training.ghgroup.tr/GH_Training_intro.html">منصة التدريب النفطية</a></li><li><a href="gate-training.html#finder">ابحث عن دورة</a></li><li><a href="programs.html">دليل البرامج</a></li><li><a href="magazine.html">مجلة آفاق ليبيا</a></li><li><a href="mag-news.html">أخبار ليبيا الاقتصادية</a></li></ul></div>
+   <div><h4>گرووپ</h4><ul><li><a href="about.html">من نحن</a></li><li><a href="track-academic.html">GH Academic</a></li><li><a href="track-professional.html">GH Professional</a></li><li><a href="track-executive.html">GH Executive</a></li><li><a href="track-local.html">GH Local</a></li><li><a href="discover.html">المحتوى الكامل السابق</a></li></ul></div>
+   <div><h4>پەیوەندی</h4><ul><li><a href="mailto:info@ghgroup.tr" class="ltr">info@ghgroup.tr</a></li><li><a href="tel:+218944527000" class="ltr">+218 94 452 7000</a></li><li><a href="tel:+905054177719" class="ltr">+90 505 417 77 19</a></li><li><a href="request.html">پەیوەندی</a></li><li><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <div class="secs"><a href="topic.html#tccc">الإسعاف التكتيكي TCCC</a><a href="topic.html#eod">الأجسام المشبوهة EOD</a><a href="programs.html#crime">مسرح الجريمة</a><a href="topic.html#fire">مكافحة الحريق</a><a href="topic.html#security">الأمن الصناعي</a><a href="topic.html#hse">الصحة والسلامة والبيئة</a><a href="topic.html#smart">السلامة الذكية</a><a href="topic.html#quality">الجودة</a><a href="topic.html#digital">Oracle والتحول الرقمي</a><a href="topic.html#applied">التدريب التطبيقي</a></div>
+  <div class="secs"><a href="sector.html#oil">النفط والغاز</a><a href="sector.html#power">الكهرباء</a><a href="sector.html#energy">الطاقة والطاقة المتجددة</a><a href="sector.html#bank">المصارف والمالية</a><a href="sector.html#it">التحول الرقمي وتقنية المعلومات</a><a href="sector.html#hse">الصحة والسلامة المهنية</a><a href="sector.html#quality">الجودة والمعايير والاعتماد</a><a href="sector.html#security">الأمن والجهات الأمنية</a><a href="sector.html#mgmt">الإدارة والقيادة</a><a href="sector.html#hr">الموارد البشرية</a><a href="sector.html#env">البيئة</a><a href="sector.html#maint">الصيانة والهندسة والتشغيل</a><a href="sector.html#law">القانون والعقود</a><a href="sector.html#marketing">التسويق والمبيعات وخدمة العملاء</a><a href="sector.html#edu">التعليم والتدريب</a><a href="sector.html#health">الصحة والطب</a><a href="sector.html#transport">النقل والطيران</a><a href="sector.html#lang">اللغات</a><a href="sector.html#community">التنمية المجتمعية</a></div>
+  <div class="base"><span>© <span data-year>2026</span> GH Group · هەموو مافەکان پارێزراون.</span><span class="ltr">www.ghgroup.tr</span></div>
+ </div>
+</footer>
+<div class="fab"><a class="m" href="mailto:info@ghgroup.tr" aria-label="ئیمەیڵمان بۆ بنێرن" title="ئیمەیڵمان بۆ بنێرن"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a href="tel:+218944527000" aria-label="پەیوەندیمان پێوە بکەن" title="پەیوەندیمان پێوە بکەن"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg></a></div>
+<script src="assets/gh2.js" defer></script>
+</body>
 </html>
