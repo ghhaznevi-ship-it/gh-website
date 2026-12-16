@@ -29,7 +29,7 @@ document.documentElement.classList.add('js');})();
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.8 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:var(--kufi);margin:0;line-height:1.35;text-wrap:balance}
 p{margin:0}
@@ -92,7 +92,7 @@ a:hover .arrow,a:focus-visible .arrow{transform:translateX(-6px)}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(44px,6vw,80px);border-top:1px solid #ffffff2e}
 .facts div{padding:20px 0 0;padding-inline-end:16px}
-.facts b{display:block;font:700 clamp(26px,3vw,40px)/1.1 var(--kufi);color:#fff}
+.facts b{display:block;direction:ltr;text-align:right;font:700 clamp(26px,3vw,40px)/1.1 var(--kufi);color:#fff}
 .facts span{font-size:14px;color:#bdb8d6}
 @media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(n+3){border-top:1px solid #ffffff1f;margin-top:16px}}
 
@@ -161,7 +161,7 @@ a:hover .arrow,a:focus-visible .arrow{transform:translateX(-6px)}
 .story figure{margin:0;position:relative}
 .story figure img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
 .story figure figcaption{position:absolute;inset:auto auto 18px 18px;background:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 16px 40px #14122a33;max-width:250px;font-size:14px;color:var(--mute)}
-.story figcaption b{display:block;font:800 30px/1.1 var(--kufi);color:var(--navy)}
+.story figcaption b{display:block;direction:ltr;text-align:right;font:800 30px/1.1 var(--kufi);color:var(--navy)}
 .quote{font:500 clamp(22px,2.4vw,32px)/1.6 var(--kufi);color:var(--navy);margin-top:20px;max-width:24ch}
 .quote::before{content:"«";color:var(--gold)}.quote::after{content:"»";color:var(--gold)}
 .steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
