@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل محتوى GH Group | التدريب والتطوير والاستشارات في ليبيا وتركيا</title>
+<meta name="claude:search" content="موقع شركة جي إتش جروب للتدريب والتطوير والتخطيط والاستشارات، بالعربية. سلايدات للقطاعات، وبطاقات قطاعات بصور وشرح، وبرامج مميزة مثل Oracle والأمن السيبراني، وبحث عن الدورات، ونموذج طلب عرض. ألوان كحلي وذهبي مع رسومات صناعية.">
+<meta name="description" content="GH Group — التحديث التكنولوجي والتطوير المؤسسي وبناء القدرات لقطاع النفط والطاقة والمؤسسات في ليبيا والمنطقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@700;800&family=Noto+Naskh+Arabic:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, confident, industrial — a serious partner for state oil & energy bodies
+   IDEA: an engineering plant drawing — blueprint lines, numbered tags, pipe runs
+   PICTURE: a layered refinery skyline at dusk with a live flare, drawn in SVG
+   COLOUR and TYPE: crude charcoal, steel blue, flare orange; Noto Kufi Arabic titles + IBM Plex Sans Arabic
+   LAYOUT: dark hero band, white working sections ruled like a drawing sheet, dark footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14122a);--ink:light-dark(#282446,#e9edf1);--mute:light-dark(#56606b,#9aa6b2);--line:light-dark(#e3e1ec,#2c2948);--panel:light-dark(#f5f4f9,#1b1934);--steel:light-dark(#3a3570,#c9c3f0);--flare:#e4bd51;--crude:#282446}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.3;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:68ch;font-size:17px;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font:600 16px "IBM Plex Sans Arabic",sans-serif}
+.btn.p{background:var(--flare);color:#282446}.btn.p:hover{background:#d4a93a}
+.btn.g{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--flare);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.b3{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:10px;font:700 18px "Noto Naskh Arabic","Times New Roman",serif;line-height:1;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s;border:0}
+.b3 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.b3.gold{background:linear-gradient(180deg,#f3d77e,#e4bd51 55%,#c99c2c);color:#282446;box-shadow:0 5px 0 #9c7718,0 10px 18px #0006,inset 0 1px 0 #fff8}
+.b3.glass{background:linear-gradient(180deg,#ffffff2e,#ffffff12);color:#fff;box-shadow:0 5px 0 #0000004d,0 10px 18px #0005,inset 0 1px 0 #ffffff55;border:1px solid #ffffff40;backdrop-filter:blur(6px)}
+.b3.navy{font-size:18px;background:linear-gradient(180deg,#3d3870,#282446 60%,#1c1934);color:#f3d77e;box-shadow:0 4px 0 #0f0d22,0 8px 14px #28244640,inset 0 1px 0 #ffffff30;min-height:42px;padding:0 16px}
+.b3:hover{transform:translateY(-2px)}.b3.gold:hover{box-shadow:0 7px 0 #9c7718,0 14px 22px #0006,inset 0 1px 0 #fff8}
+.b3:active{transform:translateY(4px)}.b3.gold:active{box-shadow:0 1px 0 #9c7718,0 4px 8px #0005}.b3.glass:active,.b3.navy:active{box-shadow:0 1px 0 #0000004d}
+.tc .b3{align-self:flex-start;margin-top:auto;flex:none;height:44px;min-height:0;width:128px;padding:0}.tc span:not(.b3){flex:none;margin-bottom:12px}
+</style>
+<style id="dd-css">.dd{position:relative;display:inline-flex}.dd>a::after{content:" ▾";font-size:11px;opacity:.7}.dd .sub{display:none;position:absolute;top:100%;inset-inline-start:0;background:#282446;border:1px solid #ffffff1f;border-radius:8px;padding:6px;min-width:190px;z-index:50;flex-direction:column;box-shadow:0 10px 24px #0006}.dd:hover .sub,.dd:focus-within .sub{display:flex}.dd .sub a{padding:9px 10px}
+@media(max-width:980px){.dd{display:flex;flex-direction:column}.dd>a::after{content:""}.dd .sub{display:flex;position:static;border:0;box-shadow:none;background:none;padding:0 0 0 0;min-width:0}.dd .sub a{padding-inline-start:26px!important;font-size:14px;opacity:.9}}</style>
+
+<!--seo-->
+<link rel="canonical" href="https://www.ghgroup.tr/discover.html">
+<link rel="alternate" hreflang="ar" href="https://www.ghgroup.tr/">
+<link rel="alternate" hreflang="en" href="https://www.ghgroup.tr/en.html">
+<link rel="alternate" hreflang="tr" href="https://www.ghgroup.tr/tr.html">
+<link rel="alternate" hreflang="ckb" href="https://www.ghgroup.tr/ku.html">
+<link rel="alternate" hreflang="x-default" href="https://www.ghgroup.tr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GH Group">
+<meta property="og:title" content="جي إتش جروب GH Group | التدريب والتطوير والاستشارات في ليبيا وتركيا">
+<meta property="og:description" content="GH Group — التحديث التكنولوجي والتطوير المؤسسي وبناء القدرات لقطاع النفط والطاقة والمؤسسات في ليبيا والمنطقة.">
+<meta property="og:url" content="https://www.ghgroup.tr/">
+<meta property="og:image" content="https://www.ghgroup.tr/logo96.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "GH Group", "alternateName": ["جي إتش جروب", "GH Group for Training, Development, Planning & Consulting"], "url": "https://www.ghgroup.tr/", "logo": "https://www.ghgroup.tr/logo480.png", "foundingDate": "2014", "foundingLocation": "Ankara, Türkiye", "telephone": "+218944527000", "sameAs": ["https://www.facebook.com/ghgrup"], "address": [{"@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR"}, {"@type": "PostalAddress", "addressLocality": "Tripoli", "addressCountry": "LY"}], "areaServed": ["Libya", "Türkiye", "Iraq"], "knowsAbout": ["Oil and gas training", "Industrial security", "HSE", "Quality and accreditation", "Oracle EBS", "Postgraduate studies in Türkiye", "Capacity building"]}</script>
+<!--/seo-->
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#282446f2;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.mark{width:44px;height:44px;display:block}
+.logo b{display:block;font-size:16px;line-height:1.2}.logo small{display:block;font-size:12px;color:#aeb8c2}
+.links{display:flex;gap:2px;margin-inline-start:26px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:14.5px;padding:8px 7px;white-space:nowrap;border-radius:4px;color:#d6dde4}.links a:hover{color:#fff;background:#ffffff14}.links a[aria-current=page]{color:#e4bd51;font-weight:600}
+.lang{display:flex;gap:6px;font-size:13px;direction:ltr;margin-inline-start:auto}.lang a{color:#aeb8c2;text-decoration:none;padding:6px}.lang a[aria-current]{color:#fff;font-weight:600}
+.lang-m{display:none!important}.plat-m{display:none}.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;border-radius:6px;min-height:44px;padding:0 14px;font:inherit}
+@media(max-width:980px){.menu{display:block}.plat-m{display:inline-flex;align-items:center;gap:5px;margin-inline-start:auto;background:var(--flare);color:#2a2550;font-weight:700;font-size:12.5px;line-height:1;padding:0 12px;min-height:40px;border-radius:7px;text-decoration:none;white-space:nowrap}.links{display:none;position:absolute;inset-inline:0;top:100%;background:#282446;flex-direction:column;padding:8px max(5vw,16px) 16px;margin:0}.links.open{display:flex}.links a{padding:12px 8px;border-bottom:1px solid #ffffff12}.lang{display:none}.links .lang-m{display:block!important;color:#e4bd51}}
+</style>
+<header>
+  <nav class="nav" aria-label="القائمة الرئيسية">
+    <a class="logo" href="#top"><img class="mark" src="logo96.png" alt="شعار GH Group" width="44" height="44"><span><b>جي إتش جروب</b><small>GH Group</small></span></a>
+    <a class="plat-m" target="_blank" rel="noopener" href="https://training.ghgroup.tr/GH_Training_intro.html"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/></svg>المنصة النفطية</a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">القائمة</button>
+    <div class="links" id="links">
+      <a href="index.html" aria-current="page">الرئيسية</a><a href="about.html">من نحن</a><a href="magazine.html">المجلة</a><span class="dd"><a href="#why">ما يميزنا</a><span class="sub"><a href="#why">لماذا GH</a><a href="#special">برامج نوعية</a></span></span><span class="dd"><a href="#method">مناهجنا التدريبية</a><span class="sub"><a href="#tracks">مساراتنا الأربعة</a><a href="#sectors">القطاعات</a><a href="#method">منهجنا</a><a href="programs.html">برامج الشهادات</a><a href="#search">ابحث عن دورة</a><a href="#academic">الدراسات العليا</a></span></span><a href="#contact">تواصل معنا</a><a class="lang-m" lang="en" href="en.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">English</a><a class="lang-m" href="tr.html" lang="tr">Türkçe</a><a class="lang-m" href="ku.html" lang="ckb">کوردی</a>
+    </div>
+    <div class="lang"><a href="index.html" aria-current="true" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">ع</a><a href="en.html" onclick="this.href=this.getAttribute('href').split('#')[0]+location.hash">EN</a><a href="tr.html" lang="tr">TR</a><a href="ku.html" lang="ckb">کوردی</a></div>
+  </nav>
+</header>
+
+<style>
+.hero{background:var(--crude);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(32px,5vw,64px) max(5vw,16px) 72px;max-width:100%}
+.slide .tx{max-width:560px;justify-self:end;width:100%}
+.slide small{display:inline-block;color:var(--flare);font-weight:600;font-size:15px;margin-bottom:10px}
+.slide h1,.slide h2{font-size:clamp(28px,4vw,46px);line-height:1.3}
+.slide p{color:#cfcbe3;font-size:17.5px;margin:16px 0 24px}
+.slide .pic{border-radius:8px;overflow:hidden;box-shadow:0 20px 50px #0006;max-width:640px;width:100%}
+.slide .pic svg{display:block;width:100%;height:auto}.slide .pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.g{color:#fff}
+.ctl{position:absolute;bottom:18px;inset-inline:0;display:flex;justify-content:center;align-items:center;gap:14px}
+.ctl button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font-size:20px;cursor:pointer}
+.dots{display:flex;gap:6px}.dots button{width:28px;height:6px;border-radius:3px;border:0;padding:0;background:#ffffff40;min-height:0}
+.dots button[aria-current=true]{background:var(--flare)}
+.slog{max-width:1240px;margin:0 auto;padding:22px max(5vw,16px) 18px;text-align:center}.slog b{display:block;font:800 clamp(20px,2.6vw,30px)/1.4 "Noto Kufi Arabic",sans-serif;color:#e4bd51}.slog span{display:block;margin-top:4px;color:#c3bfd8;font-size:15px;letter-spacing:.04em}
+.facts{border-top:1px solid #ffffff1f;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1240px;margin:0 auto}
+.facts div{padding:20px 16px;border-inline-start:1px solid #ffffff1f}.facts div:first-child{border:0}
+.facts b{display:block;font:800 26px "Noto Kufi Arabic",sans-serif;color:var(--flare)}.facts span{font-size:14px;color:#c3bfd8}
+.flame{transform-origin:50% 100%;animation:fl 2.6s ease-in-out infinite}@keyframes fl{50%{transform:scaleY(1.12) scaleX(.94)}}
+@media(max-width:860px){.slide{grid-template-columns:minmax(0,1fr);padding-bottom:80px}.slide .tx{justify-self:start}.slide .pic{order:-1}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border:0}.facts div{border-top:1px solid #ffffff1f}}
+@media(max-width:600px){.ctl .arr{display:none}.slide p{font-size:16px}}
+</style>
+<section class="hero" id="top" aria-roledescription="carousel" aria-label="قطاعات GH">
+  <div class="slides" id="slides" tabindex="0"></div>
+  <div class="ctl"><button class="arr" id="prev" aria-label="السابق">›</button><div class="dots" id="dots"></div><button class="arr" id="next" aria-label="التالي">‹</button></div>
+</section>
+<div id="gh-live" data-lang="ar"></div>
+<script src="live.js" defer></script>
+<div style="background:var(--crude);color:#fff"><div class="slog"><b>خبرة عالمية. قدرات وطنية.</b><span lang="en" dir="ltr">International Expertise. Local Capability.</span></div><div class="facts">
+  <div><b>2014</b><span>انطلقت المجموعة من أنقرة</span></div>
+  <div><b>10</b><span>مناهج متدرجة من الدورة القصيرة إلى الدكتوراه</span></div>
+  <div><b>+500</b><span>دورة في أكثر من 20 مجالًا</span></div>
+  <div><b>7</b><span>دول نُفّذت فيها برامجنا</span></div>
+
+  <div><b>+10,000</b><span>طالب رافقناهم في الجامعات التركية</span></div>
+  <div><b>+4,000</b><span>منهم طلاب ليبيون</span></div>
+</div></div>
+
+
+<style>
+.why .tg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.tc{position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.tc:hover{transform:translateY(-3px);box-shadow:0 12px 30px #28244622}
+.tc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
+.tc div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tc b{font-size:17px;line-height:1.45}.tc span{color:var(--mute);font-size:14px;flex:1}
+.tc em{font-style:normal;color:var(--steel);font-weight:600;font-size:14px}
+.tc.big{grid-column:span 2}.tc.big img{aspect-ratio:16/8.1}
+@media(max-width:1000px){.why .tg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.why .tg{grid-template-columns:minmax(0,1fr)}.tc.big{grid-column:auto}}
+</style>
+<style>
+.magcard{background:#1d1a3a;color:#fff}
+.magcard .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+.magcard img{width:100%;border-radius:10px;aspect-ratio:4/3;object-fit:cover;display:block}
+.magcard .k{color:#e4bd51;font-weight:700;letter-spacing:.12em;font-size:14px}
+.magcard h2{font:700 clamp(26px,3.4vw,40px)/1.35 "Amiri","Noto Naskh Arabic",serif;margin:8px 0 12px;color:#fff}
+.magcard p{color:#dcd8ef;line-height:1.9;margin:0 0 10px}
+.magcard ul{margin:6px 0 18px;padding-inline-start:20px;color:#dcd8ef;line-height:1.9}
+.magcard .btns{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.magcard .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band magcard" id="magazine">
+  <div class="wrap">
+    <a href="mag-ihya.html"><img src="mag/mag-coastal-city.webp" alt="مجلة آفاق ليبيا، العدد الأول" loading="lazy"></a>
+    <div>
+      <span class="k">جديد · مجلة «آفاق ليبيا» · العدد الأول</span>
+      <h2>توطين الخبرة: أن تبقى المعرفة في الدار</h2>
+      <p>مجلة ليبية اقتصادية اجتماعية تنموية تصدر عن مجموعة GH. افتتاحية العدد بقلم د. غياث الدين خزنوي، ومعها ملفات عن ليبيا التي نريد:</p>
+      <ul><li>محاور نهضة ليبيا: من أين نبدأ؟</li><li>الأمن الغذائي، والتعليم التقني، والوقود، وسوق العمل</li><li>تحت المجهر: بعد درنة، الجاهزية تبدأ قبل الكارثة</li></ul>
+      <div class="btns"><a class="btn p" href="magazine.html">اقرأ العدد الأول</a><a class="btn g" style="color:#fff" href="mag-ihya.html">الافتتاحية</a></div>
+    </div>
+  </div>
+</section>
+<style>
+.tracks4{background:#14364D;color:#EAF1F6}
+.tracks4 h2{color:#fff}.tracks4 .lede{color:#A6B8C6}
+.tracks4 .tk4g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.tracks4 .tk{position:relative;border-radius:16px;padding:26px 24px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid #ffffff14;color:#fff;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.tracks4 .tk:hover{transform:translateY(-4px);box-shadow:0 20px 44px #0006}
+.tracks4 .tk.ac{background:linear-gradient(145deg,#1f4b72,#1C4266)}
+.tracks4 .tk.pr{background:linear-gradient(145deg,#1b8377,#176D65)}
+.tracks4 .tk.ex{background:linear-gradient(145deg,#b08b45,#96733C)}
+.tracks4 .tk.lo{background:linear-gradient(145deg,#577e97,#45677D)}
+.tracks4 .ic{width:46px;height:46px;border-radius:12px;background:#ffffff22;display:grid;place-items:center}
+.tracks4 .ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.7}
+.tracks4 h3{font-size:22px;font-weight:800;margin-top:14px;color:#fff}
+.tracks4 .en{font-size:13px;letter-spacing:1px;color:#ffffffcc;direction:ltr;font-weight:700;text-align:start}
+.tracks4 .tk p{font-size:14.5px;color:#eef5f8;margin:4px 0 0}
+@media(max-width:820px){.tracks4 .tk4g{grid-template-columns:1fr}}
+</style>
+<section class="band tracks4" id="tracks">
+  <div class="wrap">
+    <h2>مساراتنا الأربعة</h2>
+    <p class="lede">لكل مسار هويته ولونه — اختر طريقك نحو المعرفة والمؤهل والفرصة.</p>
+    <div class="tk4g">
+      <a class="tk ac" href="track-academic.html">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1 2.7 3 6 3s6-2 6-3v-5"/></svg></div>
+        <div><div class="en">GH ACADEMIC</div><h3>التعليم العالي والماجستير</h3><p>الماجستير، برامج 52 أسبوعًا، البرامج البريطانية والدبلومات الأكاديمية المتدرجة.</p></div>
+      </a>
+      <a class="tk pr" href="track-professional.html">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+        <div><div class="en">GH PROFESSIONAL</div><h3>التأهيل والدبلومات المهنية</h3><p>تأهيل مهني 6 أشهر و6 أسابيع، البرامج الممتدة والدبلومات المهنية المتدرجة.</p></div>
+      </a>
+      <a class="tk ex" href="track-executive.html">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
+        <div><div class="en">GH EXECUTIVE</div><h3>الدورات التنفيذية والتخصصية</h3><p>دورات تنفيذية وتخصصية (أسبوعان)، ودورات الشهر عند توفرها.</p></div>
+      </a>
+      <a class="tk lo" href="track-local.html">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-5h6v5"/></svg></div>
+        <div><div class="en">GH LOCAL</div><h3>التدريب والتطوير داخل ليبيا</h3><p>تدريب داخل ليبيا، استشارات، تطوير مؤسسي وتقييم كفاءات.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="band why" id="why">
+  <div class="wrap">
+    <h2>ما يميّز GH</h2>
+    <p class="lede">مجالات نعمل فيها من الاستشارة إلى التأهيل والتطبيق. اضغط على أي مجال لتقرأ كيف نعمل فيه.</p>
+    <div class="tg" id="tg"></div>
+  </div>
+</section>
+
+
+<style>
+.spec{background:#1c1934;color:#fff;position:relative;overflow:hidden}
+.spec::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,#e4bd5110 0 2px,transparent 2px 26px);pointer-events:none}
+.spec .wrap{position:relative}.spec h2{color:#fff}.spec .lede{color:#cfcbe3}
+.spec .kick{display:inline-block;color:var(--flare);font-weight:700;letter-spacing:1px;font-size:13px;border:1px solid #e4bd5166;border-radius:20px;padding:4px 12px;margin-bottom:12px;direction:ltr}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.sc{position:relative;display:flex;flex-direction:column;min-height:330px;border-radius:12px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid #ffffff1f;transition:transform .2s}
+.sc:hover{transform:translateY(-4px)}.sc .go2{margin-top:14px;height:44px;min-height:0;width:128px;padding:0}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.85)}
+.sc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#14122af7 30%,#14122a99 65%,#14122a33)}
+.sc .bd{margin-top:auto;padding:18px}
+.sc .tg2{font-size:12.5px;color:var(--flare);font-weight:700;direction:ltr;display:block;text-align:right}
+.sc h3{font-size:19px;margin:6px 0 8px;line-height:1.45}.sc p{margin:0;color:#d9d5ea;font-size:14.5px;line-height:1.7}
+.sc .go{display:inline-block;margin-top:14px;border:1px solid var(--flare);color:var(--flare);border-radius:6px;padding:6px 12px;font-weight:600;font-size:14px}
+.sc.ni{background:radial-gradient(circle at 80% 15%,#3a3570 0,#1c1934 60%)}.sc.ni::after{display:none}.sc .ic{position:absolute;top:40px;left:50%;transform:translateX(-50%);width:96px;height:96px;color:#e4bd51;opacity:.85}.sc .ic svg{width:100%;height:100%}
+.sc .nm{position:absolute;top:14px;inset-inline-start:16px;font:800 34px "Noto Kufi Arabic",sans-serif;color:#e4bd5155}
+@media(max-width:1000px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.sg{grid-template-columns:minmax(0,1fr)}.sc{min-height:280px}}
+</style>
+<section class="band spec" id="special">
+  <div class="wrap">
+    <span class="kick">SPECIALIZED PROGRAMS</span>
+    <h2>برامج نوعية للأمن والسلامة</h2>
+    <p class="lede">برامج ميدانية متخصصة نقدّمها مع مراكز تدريب متخصصة في تركيا، للجهات الأمنية وفرق الطوارئ والأمن الصناعي.</p>
+    <div class="sg">
+      <a class="sc" href="topic.html#tccc"><img src="img-tccc.webp" alt="" loading="lazy"><span class="nm">01</span><div class="bd"><span class="tg2">TCCC</span><h3>الإسعاف التكتيكي في الميدان</h3><p>إنقاذ الأرواح في الدقائق الأولى، حين يكون الخطر ما زال قائمًا: إيقاف النزيف، ومجرى الهواء، والإخلاء.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+      <a class="sc" href="topic.html#eod"><img src="img-eod.webp" alt="" loading="lazy"><span class="nm">02</span><div class="bd"><span class="tg2">EOD</span><h3>التعامل مع الأجسام المشبوهة والمتفجرات</h3><p>توعية للعاملين في المنشآت الحيوية، وتأهيل متقدم لفنيي الجهات المختصة.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+      <a class="sc" href="programs.html#crime"><img src="img-crime-2.webp" alt="" loading="lazy"><span class="nm">03</span><div class="bd"><span class="tg2">CRIME SCENE</span><h3>التحقيق في مسرح الجريمة</h3><p>إدارة مسرح الجريمة وفق المعايير الدولية، وجمع الأدلة وتوثيقها بتقنيات جنائية متقدمة.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+      <a class="sc" href="topic.html#fire"><img src="img-hsse.webp" alt="" loading="lazy"><span class="nm">04</span><div class="bd"><span class="tg2">FIRE &amp; EMERGENCY</span><h3>مكافحة الحريق والتمرين العملي</h3><p>من استخدام الطفايات وتمارين الإخلاء إلى حرائق المنشآت النفطية وإعداد مدربي السلامة من الحرائق.</p><span class="b3 gold go2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.tile{position:relative;display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;color:#fff;text-decoration:none;background:var(--crude);isolation:isolate}
+.tile .ph,.tile .ph svg,.tile .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile .ph{z-index:-1;transition:transform .5s}.tile:hover .ph{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#1c1934f2 0%,#1c193499 38%,#1c193400 70%)}
+.tile .tx{position:absolute;inset-inline:0;bottom:0;padding:18px 20px}
+.tile h3{font-size:21px}.tile p{margin:6px 0 0;font-size:14.5px;color:#dcd8ee;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .n{position:absolute;top:14px;inset-inline-start:14px;background:var(--flare);color:#282446;font-weight:700;font-size:13px;border-radius:4px;padding:2px 10px}
+.allsec{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.allsec a{border:1px solid var(--line);border-radius:20px;padding:8px 14px;text-decoration:none;font-size:14.5px;min-height:40px}
+.allsec a:hover{border-color:var(--steel)}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}.rg figure{margin:0;border-radius:10px;overflow:hidden;background:#fff}.rg img{width:100%;height:240px;object-fit:cover;display:block}.rg figcaption{padding:10px 12px;font-size:14.5px;line-height:1.6;color:#14122a;font-weight:500}@media(max-width:820px){.rg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.rg{grid-template-columns:1fr}}</style>
+<section class="band" id="classroom">
+  <div class="wrap">
+    <h2>من قاعات التدريب</h2>
+    <p class="lede">صور حقيقية من دوراتنا في طرابلس، مع متدرّبين من المؤسسات الليبية.</p>
+    <div class="rg"><figure><img src="mag/c-oil-1.webp" alt="تسليم شهادة دورة «احتساب أرصدة المنتجات وإدارة المبيعات النفطية»" loading="lazy"><figcaption>تسليم شهادة دورة «احتساب أرصدة المنتجات وإدارة المبيعات النفطية»</figcaption></figure><figure><img src="mag/c-oil-group.webp" alt="خرّيجو دورة المبيعات النفطية، طرابلس" loading="lazy"><figcaption>خرّيجو دورة المبيعات النفطية، طرابلس</figcaption></figure><figure><img src="mag/c-mgmt-cert.webp" alt="تسليم شهادة «مهارات الإدارة الوسطى»" loading="lazy"><figcaption>تسليم شهادة «مهارات الإدارة الوسطى»</figcaption></figure><figure><img src="mag/c-plaque-group.webp" alt="خرّيجو دورة تدريبية مع الشهادات والدروع" loading="lazy"><figcaption>خرّيجو دورة تدريبية مع الشهادات والدروع</figcaption></figure><figure><img src="mag/c-mgmt-group.webp" alt="مجموعة الإدارة الوسطى بعد إتمام البرنامج" loading="lazy"><figcaption>مجموعة الإدارة الوسطى بعد إتمام البرنامج</figcaption></figure><figure><img src="mag/c-ops-group.webp" alt="دورة «إدارة وتشغيل أنظمة التشغيل»" loading="lazy"><figcaption>دورة «إدارة وتشغيل أنظمة التشغيل»</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="band" id="sectors">
+  <div class="wrap">
+    <h2>القطاعات</h2>
+    <p class="lede">اختر قطاعك لتشاهد مجالاته التدريبية والدورات المتاحة فيه.</p>
+    <div class="tiles" id="tiles"></div>
+    <div class="allsec" id="allsec"></div>
+  </div>
+</section>
+
+<style>
+.areas{background:var(--panel)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-top:26px;scrollbar-width:thin}
+.tabs button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--crude);color:#fff;border-color:var(--crude)}
+.tabs button span{color:var(--flare);font-weight:700;margin-inline-start:6px}
+.ahead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin:18px 0 16px}
+.ahead h3{font-size:24px}.ahead p{margin:0;color:var(--mute)}
+.ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ac2{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.ac2 h4{margin:0;font-size:16.5px;line-height:1.5;display:flex;justify-content:space-between;gap:10px}
+.ac2 h4 span{flex:none;background:var(--crude);color:var(--flare);border-radius:4px;padding:0 8px;font-size:13px;line-height:24px;height:24px}
+.ac2 ul{margin:10px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--mute)}
+.ac2 li{padding:5px 0;border-top:1px dashed var(--line)}
+@media(max-width:900px){.ag{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ag{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band areas" id="areas">
+  <div class="wrap">
+    <h2>مجالات التدريب</h2>
+    <p class="lede">اختر القطاع لتشاهد مجالاته التخصصية وعدد الدورات في كل مجال وأمثلة منها.</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="القطاعات"></div>
+    <div id="apanel" role="tabpanel"></div>
+  </div>
+</section>
+
+<style>
+.feat{background:var(--panel)}
+.fp{display:grid;gap:28px;margin-top:36px}
+.fi{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,32px)}
+.fi:nth-child(even) .pic{order:2}
+.fi .pic{border-radius:6px;overflow:hidden}.fi .pic svg,.fi .pic img{display:block;width:100%;height:auto}.fi .pic img{aspect-ratio:5/3;object-fit:cover}
+.fi small{color:var(--steel);font-weight:600}
+.fi p{color:var(--mute);margin:10px 0 12px}
+.fi ul{margin:0 0 16px;padding-inline-start:20px;columns:2;column-gap:24px;font-size:15px}.fi li{break-inside:avoid;margin-bottom:4px}
+@media(max-width:820px){.fi{grid-template-columns:minmax(0,1fr)}.fi:nth-child(even) .pic{order:0}.fi ul{columns:1}}
+</style>
+<section class="band feat" id="featured">
+  <div class="wrap">
+    <h2>برامج مميزة</h2>
+    <p class="lede">برامج كبيرة نقدّمها كمشروعات متكاملة: تحليل احتياج، ثم تدريب حسب الأدوار، ثم دعم التطبيق في العمل.</p>
+    <div class="fp" id="fp"></div>
+    <p style="margin-top:26px"><a class="btn p" href="programs.html">برامج الشهادات المتخصصة (25 برنامجًا) ←</a></p>
+  </div>
+</section>
+
+<style>
+.finder{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) minmax(0,.8fr);gap:12px;margin-top:28px}
+.finder label{font-size:13.5px}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.cr{border:1px solid var(--line);border-inline-start:4px solid var(--flare);border-radius:6px;padding:14px 16px;background:var(--bg)}
+.cr b{display:block;font-size:16px;line-height:1.5}
+.cr .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.cr .m span{font-size:13px;background:var(--panel);border-radius:3px;padding:2px 8px;color:var(--mute)}
+.cnt{margin-top:18px;color:var(--mute);font-size:14.5px}
+.empty{grid-column:1/-1;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mute)}
+.more{margin-top:18px}
+@media(max-width:900px){.finder{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.finder label:first-child{grid-column:1/-1}.res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="search">
+  <div class="wrap">
+    <h2>ابحث عن دورة</h2>
+    <p class="lede">ابحث في دليل دوراتنا بالاسم أو اختر المجال. لم تجد ما تحتاجه؟ نصمّم برنامجًا خاصًا لجهتك.</p>
+    <div class="finder">
+      <label>اسم الدورة أو كلمة<input id="q" type="search" placeholder="مثال: سلامة، Oracle، صيانة"></label>
+      <label>المجال<select id="fs"></select></label>
+      <label>النوع<select id="ff"></select></label>
+    </div>
+    <p class="cnt" id="cnt"></p>
+    <div class="res" id="res"></div>
+    <button class="btn g more" id="more" type="button" hidden>عرض المزيد</button>
+    
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.pillars{display:grid;gap:0;border-top:2px solid var(--ink)}
+.pillars div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}
+.pillars i{font-style:normal;font:700 13px "IBM Plex Sans Arabic";color:var(--flare);direction:ltr;padding-top:3px}
+.pillars p{margin:4px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <img src="logo480.png" alt="شعار مجموعة GH للتدريب والتطوير والتخطيط والاستشارات" width="150" height="150" style="display:block;margin-bottom:20px">
+      <h2>من نحن</h2>
+      <p class="lede">مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات (GH Group) مجموعة دولية مقرها إسطنبول، تأسست عام 2014، بدأت بفتح أبواب الدراسات العليا لمئات الطلبة في الجامعات التركية، ثم تحولت إلى شريك مؤسسي يصمم ويدير برامج بناء القدرات للجهات الحكومية والشركات، وفي مقدمتها شركات القطاع النفطي. تعمل في ليبيا عبر فرع معتمد ومسجل لدى وزارة الاقتصاد في طرابلس، وفي المملكة المتحدة عبر فرع للتنسيق الأكاديمي.</p>
+      <p class="lede">نُفّذت برامج المجموعة في ليبيا وتركيا وبريطانيا وتونس ومصر. ونرى أن الاستثمار في الإنسان هو أعظم استثمار للمستقبل، ورسالتنا الأولى <b>توطين الخبرة</b>: أن نحمل المدرب والمنهج والمختبر إلى المؤسسات في بلادها، ونؤهّل معهم مدربين من أبنائها، فتبقى المعرفة وتبقى العملة الصعبة في الوطن.</p>
+      <p style="margin-top:20px"><a class="btn p" href="about.html">اقرأ المزيد عن GH ومناهجها العشرة ←</a></p>
+      <p class="lede">نبدأ دائمًا من احتياج الجهة والنتيجة التي تريدها، ثم نختار الحل التقني والتنظيمي المناسب، ونحدد دورنا ودور الشركاء، ونضع خطة للتنفيذ والتبنّي وقياس الأثر. والتدريب عندنا جزء من مشروع متكامل، لا غاية بحد ذاته.</p>
+    </div>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<style>
+.services{background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
+.card{background:var(--bg);padding:26px 24px 28px;display:flex;flex-direction:column;gap:10px}
+.card svg{width:40px;height:40px;color:var(--steel)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card ul{margin:4px 0 0;padding-inline-start:18px;font-size:14.5px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band services" id="services">
+  <div class="wrap">
+    <h2>مجالات العمل</h2>
+    <p class="lede">ستة خطوط عمل متكاملة، يمكن للجهة أن تبدأ بأيٍّ منها أو تجمع بينها في مشروع واحد.</p>
+    <div class="grid" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.method{background:var(--crude);color:#fff}.method .lede{color:#c4ccd4}
+.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{position:relative;padding:44px 14px 0 10px;border-top:2px solid #ffffff33;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:-17px;inset-inline-start:10px;width:32px;height:32px;border-radius:50%;background:var(--flare);color:#282446;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;font-size:16px}.steps span{display:block;color:#aeb8c2;font-size:14px;margin-top:6px}
+.tracks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:52px}
+.tracks>div{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:6px;padding:22px}
+.tracks p{color:#c4ccd4;margin:8px 0 0;font-size:15px}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.lv div{background:#ffffff12;border-radius:4px;padding:10px}.lv b{color:var(--flare);font-size:14px;direction:ltr;display:block}.lv span{font-size:13.5px;color:#d6dde4}
+@media(max-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}.tracks{grid-template-columns:minmax(0,1fr)}.lv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.tracks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band method" id="method">
+  <div class="wrap">
+    <h2>منهجنا: من الوظيفة إلى الأثر</h2>
+    <p class="lede">نربط ما تحتاجه المؤسسة، وما تتطلبه الوظيفة، وما يستطيع الموظف إثباته، في خطة تطوير قابلة للتفسير والمتابعة.</p>
+    <ol class="steps" id="steps"></ol>
+    <div class="tracks">
+      <div><h3>المسار الرأسي VT</h3><p>تعمّق فني أو مهني داخل التخصص، مثل تحليل أعطال الصيانة وجودة المنتج والتخطيط المالي.</p></div>
+      <div><h3>المسار الأفقي HT</h3><p>الإشراف والقيادة والتنسيق والقدرات المشتركة بين الأدوار، مثل قيادة فرق الصيانة ومشروعات التحسين.</p></div>
+    </div>
+    <div class="lv">
+      <div><b>L1 / H1</b><span>التأسيس: المفاهيم والمهارات الأساسية للدور</span></div>
+      <div><b>L2 / H2</b><span>التطبيق: استخدام التعلم في مواقف العمل وحل المشكلات</span></div>
+      <div><b>L3 / H3</b><span>التقدّم: حالات مركّبة وقيادة التحسين والتطوير</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.prog{width:100%;border-collapse:collapse;margin-top:28px;font-size:15.5px}
+.prog th{text-align:start;font-size:14px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink);padding:10px 12px}
+.prog td{border-bottom:1px solid var(--line);padding:14px 12px;vertical-align:top}
+.prog td:first-child{font-weight:600;width:28%}.prog td:nth-child(2){white-space:nowrap;color:var(--steel);font-weight:600}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-weight:400}.stack td:nth-child(2){white-space:normal}}
+</style>
+<section class="band" id="programs">
+  <div class="wrap">
+    <h2>المناهج التدريبية العشرة</h2>
+    <p class="lede">عشرة مناهج في سلّم واحد؛ وما يُنجز في درجة يُحتسب في الدرجة التي بعدها. يُحدَّد المنهج الأنسب بعد تحليل الاحتياج.</p>
+    <table class="prog stack"><thead><tr><th>الصيغة</th><th>المدة</th><th>لمن تناسب</th></tr></thead><tbody id="prog"></tbody></table>
+    <p class="note">نحسب مدد البرامج بالأسبوع على أساس 30 ساعة تدريبية أسبوعيًا، وتُنفَّذ حضوريًا في مواقع الجهة أو في مراكز التدريب داخل ليبيا وخارجها، أو عن بُعد أو بصيغة مدمجة.</p>
+  </div>
+</section>
+
+<style>
+.academic{background:var(--panel)}
+.ac{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.seal{border:2px solid var(--steel);border-radius:6px;padding:26px;background:var(--bg)}
+.seal b{font:800 22px "Noto Kufi Arabic",sans-serif;display:block}.seal p{margin:8px 0 0;color:var(--mute)}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.opts div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px}.opts p{margin:6px 0 0;font-size:14.5px;color:var(--mute)}
+@media(max-width:860px){.ac{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band academic" id="academic">
+  <div class="wrap">
+<style>
+.pgst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.pgst div{background:#282446;color:#fff;border-radius:8px;padding:18px;text-align:center}
+.pgst b{display:block;font:800 clamp(26px,3vw,36px) "Noto Kufi Arabic",sans-serif;color:#e4bd51}.pgst span{font-size:14px;color:#dcd8ef}
+.mgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.mg{background:var(--bg);border:1px solid var(--line);border-top:3px solid #e4bd51;border-radius:8px;padding:18px}
+.mg b{font-size:17px}.mg div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mg span{border:1px solid var(--line);border-radius:30px;padding:4px 12px;font-size:14px;background:var(--panel)}
+.acimg{width:100%;border-radius:10px;object-fit:cover;max-height:360px;display:block}
+@media(max-width:860px){.pgst,.mgs{grid-template-columns:1fr 1fr}}@media(max-width:520px){.pgst,.mgs{grid-template-columns:1fr}}
+</style>
+    <div class="ac">
+      <div>
+        <h2>الدراسات العليا: ماجستير أكاديمي ومهني ودكتوراه</h2>
+        <p class="lede">منذ 2014 والدراسات العليا في قلب عملنا: نرافق الطلبة والموظفين الليبيين والعرب إلى برامج الماجستير والدكتوراه في جامعات تركية معتمدة، من اختيار التخصص والقبول حتى يوم التخرج، بالحضور في تركيا أو عن بُعد. وخلال هذا العام وحده تخرّج عبرنا قرابة 250 طالب ماجستير ليبي.</p>
+        <p class="lede">وللمؤسسات نصمّم مسارات ابتعاث للقيادات والكوادر الفنية، توجَّه فيها رسائل الماجستير لمعالجة قضايا حقيقية داخل جهة العمل: رفع كفاءة الصيانة، وتقليل التوقفات التشغيلية، وتطوير منظومة السلامة، وإدارة المخاطر، واستخدام البيانات في دعم القرار.</p>
+      </div>
+      <img class="acimg" src="mag/grad-1.webp" alt="خريجو الدراسات العليا" loading="lazy">
+    </div>
+    <div class="pgst"><div><b>+10,000</b><span>طالب رافقناهم في الجامعات التركية منذ 2014</span></div><div><b>~250</b><span>خريج ماجستير ليبي هذا العام</span></div><div><b>+800</b><span>طالب دراسات عليا نتابعهم اليوم</span></div><div><b>+24</b><span>برنامج ماجستير معتمد</span></div></div>
+    <h3 style="margin-top:40px">برامج الماجستير المتاحة مع الجامعات التركية</h3>
+    <div class="mgs">
+<div class="mg"><b>الهندسة</b><div><span>الإدارة الهندسية</span><span>الهندسة الصناعية</span><span>الهندسة الكهربائية والإلكترونية</span><span>الهندسة الميكانيكية</span><span>الهندسة المدنية</span><span>إدارة التكنولوجيا والهندسة</span></div></div><div class="mg"><b>الإدارة والقيادة</b><div><span>إدارة الأعمال MBA</span><span>إدارة الأعمال الدولية</span><span>القيادة والإدارة</span><span>السلوك التنظيمي والقيادة</span><span>إدارة الموارد البشرية</span><span>إدارة المشاريع</span><span>ريادة الأعمال</span><span>التسويق الاستراتيجي والعلامات التجارية</span></div></div><div class="mg"><b>التقنية والبيانات</b><div><span>هندسة نظم المعلومات</span><span>هندسة الحاسوب والبرمجيات</span><span>علوم البيانات واتخاذ القرار</span><span>التحول الرقمي</span><span>الأمن السيبراني</span></div></div><div class="mg"><b>المال والاقتصاد والحوكمة</b><div><span>المحاسبة والتمويل</span><span>الاقتصاد المالي</span><span>السياسات الصناعية وإدارة التكنولوجيا</span><span>العلاقات الدولية والحوكمة</span><span>الصحة والسلامة المهنية لقطاع النفط والغاز</span></div></div>
+    </div>
+    <h3 style="margin-top:36px">الماجستير المهني</h3>
+    <div class="mgs" style="grid-template-columns:1fr"><div class="mg"><b>درجة تخدم العمل مباشرة، داخل ليبيا ودون انقطاع عن الوظيفة</b><p style="margin:8px 0 0;color:var(--mute)">مقررات تطبيقية ودراسات حالة، ومشروع تخرج يكون حلًّا لمشكلة حقيقية في جهة العمل. يناسب القيادات الوسطى والعليا وأصحاب الخبرة الراغبين في درجة علمية تطبيقية، ونتولى الترشيح والمتابعة مع الجهة.</p><div><span>التكنولوجيا المالية</span><span>الصيرفة الإسلامية</span><span>الذكاء الاصطناعي</span><span>الأمن السيبراني</span><span>تخصصات أخرى حسب احتياج الجهة</span></div></div></div>
+    <h3 style="margin-top:36px">مجالات الدكتوراه</h3>
+    <div class="mgs" style="grid-template-columns:1fr"><div class="mg"><b>لإعداد قيادات بحثية واستراتيجية تنتج معرفة تطبيقية</b><div><span>الإدارة الاستراتيجية</span><span>الإدارة الهندسية</span><span>القيادة والتحول المؤسسي</span><span>اقتصاديات النفط والطاقة</span><span>إدارة المخاطر</span><span>التحول الرقمي في المؤسسات</span><span>حوكمة الشركات العامة</span><span>إدارة الجودة والتميز المؤسسي</span><span>الاستدامة والمسؤولية البيئية</span></div></div></div>
+    <p class="note" style="margin-top:14px">ⓘ تُعتمد المدة والرسوم وشروط القبول وفق الجامعة والبرنامج، ونرافق الطالب في اختيار التخصص وإعداد خطة الدراسة.</p>
+    <h3 style="margin-top:56px">كيف نبدأ معكم</h3>
+    <div class="opts" id="opts"></div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+form{display:grid;gap:14px;margin-top:24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px "IBM Plex Sans Arabic",sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+.out{display:none;border:1px solid var(--steel);border-radius:6px;padding:16px;background:var(--panel)}.out.show{display:block}
+.out pre{white-space:pre-wrap;font:14px/1.7 "IBM Plex Sans Arabic";margin:8px 0 12px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.offs{display:grid;gap:0;margin-top:24px;border-top:2px solid var(--ink)}
+.offs div{padding:14px 0;border-bottom:1px solid var(--line)}.offs b{display:block}.offs span{display:block;color:var(--mute);font-size:14.5px}
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>اطلب برنامجًا أو عرضًا</h2>
+      <p class="lede">أخبرنا بما تحتاجه جهتك، ونعود إليك بتصوّر أولي ونطاق عمل مقترح.</p>
+      <form id="f" novalidate>
+        <div class="row"><label>الاسم الكامل *<input id="n" required autocomplete="name"></label><label>الجهة *<input id="o" required autocomplete="organization"></label></div>
+        <div class="row"><label>البريد الإلكتروني *<input id="e" type="email" required autocomplete="email" dir="ltr"></label><label>الهاتف<input id="ph" type="tel" autocomplete="tel" dir="ltr"></label></div>
+        <div class="row"><label>المجال *<select id="t" required></select></label><label>عدد المشاركين التقريبي<input id="c" inputmode="numeric"></label></div>
+        <label>التفاصيل والأهداف<textarea id="d"></textarea></label>
+        <button class="btn p" type="submit">جهّز الطلب</button>
+      </form>
+      <div class="out" id="out" aria-live="polite"><b>طلبك جاهز. أرسله بإحدى الطريقتين:</b><pre id="msg"></pre>
+        <div class="acts"><a class="btn p" id="ml" href="#">إرسال بالبريد</a><button class="btn g" id="cp" type="button">نسخ النص</button></div></div>
+    </div>
+    <div>
+      <h2>مكاتبنا</h2>
+      <div class="offs">
+        <div><b>طرابلس، ليبيا</b><span>حي الأندلس، شارع البرج، شارع طريف بن مالك</span><span class="ltr">+218 94 452 7000</span></div>
+        <div><b>إسطنبول، تركيا (المقر الرئيسي)</b><span class="ltr">19 Mayıs Mah., 19 Mayıs Cad. No:37, UBM Plaza, Kat:2, Ofis:6, Şişli / İstanbul</span><span class="ltr">+90 505 417 77 19</span></div>
+        <div><b>أنقرة، تركيا</b><span class="ltr">Korkutreis Mah. Necatibey Cad. No:20/21, Ankara</span><span class="ltr">+90 312 809 26 56</span></div>
+        <div><b>المملكة المتحدة</b><span class="ltr">Smeaton Manor Stables, Gt. Smeaton, Northallerton, N. Yorks, DL6 2NF</span><span class="ltr">+44 7971 868129</span></div>
+        <div><b>تونس (شريك التنفيذ)</b><span>معهد التكنولوجيات الحديثة (INT)</span><span class="ltr">08, rue Ibn Al Jazzar – Lafayette – 1002 Tunis</span><span class="ltr">+216 71 781 515</span></div>
+        <div><b>البريد الإلكتروني</b><span class="ltr">info@ghgroup.tr</span></div>
+        <div><b>فيسبوك</b><a class="ltr" href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="color:inherit">facebook.com/ghgrup</a></div>
+      </div><style>.qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.qrb img{width:132px;height:132px;flex:none}.qrb b{display:block;margin-bottom:4px}.qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="رمز QR لصفحة التواصل"><span><b>امسح الرمز بهاتفك</b>تفتح صفحة التواصل: الأرقام والعناوين والبريد والخريطة</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--crude);color:#aeb8c2;padding:32px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer b{color:#fff}
+</style>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo96.png" alt="" width="36" height="36"><b>GH Group</b> · مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</span><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;background:#1877f2;padding:7px 14px;border-radius:8px;font-weight:600"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill:currentColor;flex:none"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>تابعنا على فيسبوك</a><span>© <span id="yr"></span> جميع الحقوق محفوظة.</span></div></footer>
+
+<script src="scenes.js"></script>
+<script src="topics.js"></script>
+<script src="courses.js"></script>
+<script src="areas.js"></script>
+<script>
+(async()=>{
+const J=async p=>{try{const r=await fetch(p,{cache:'no-cache'});return r.ok?await r.json():null}catch(_){return null}};
+const [SJ,DJ]=await Promise.all([J('sectors.json'),J('details.json')]);
+window.GH_SECTORS=((SJ&&SJ.sectors)||[]).map(s=>({id:s.id,name:s.name,home:!!s.home,d:s.description||'',area:s.area||s.name,cats:s.cats||[],q:s.search||'',scene:s.scene||'gov',img:s.image||''}));
+window.GH_DETAILS=Object.fromEntries(((DJ&&DJ.courses)||[]).map(c=>[c.name,c]));
+const $=id=>document.getElementById(id);
+const ic={
+ cap:'<path d="M4 18l16-8 16 8-16 8-16-8z"/><path d="M10 21v8c3 3 7 4 10 4s7-1 10-4v-8"/>',
+ shield:'<path d="M20 4l13 5v9c0 9-6 15-13 18C13 33 7 27 7 18V9z"/><path d="M14 20l4 4 8-8"/>',
+ check:'<circle cx="20" cy="20" r="14"/><path d="M13 20l5 5 9-10"/>',
+ chip:'<rect x="10" y="10" width="20" height="20" rx="2"/><path d="M15 4v6M25 4v6M15 30v6M25 30v6M4 15h6M4 25h6M30 15h6M30 25h6"/>',
+ org:'<rect x="15" y="4" width="10" height="8"/><rect x="4" y="28" width="10" height="8"/><rect x="26" y="28" width="10" height="8"/><path d="M20 12v8M9 28v-8h22v8"/>',
+ gear:'<circle cx="20" cy="20" r="6"/><path d="M20 4v6M20 30v6M4 20h6M30 20h6M9 9l4 4M27 27l4 4M31 9l-4 4M13 27l-4 4"/>'};
+const svc=[
+ ['cap','التدريب وبناء القدرات','برامج ومسارات متدرجة مبنية على تحليل الوظائف والكفاءات، من التأسيس إلى التقدّم.',['دورات قصيرة وبرامج تأهيلية','مسارات فنية وإشرافية','دبلومات مهنية وHND']],
+ ['shield','السلامة والأمن الصناعي','الصحة والسلامة والبيئة (HSSE) وحماية المنشآت وسلامة العمليات في بيئات النفط والغاز.',['سلامة العمليات والاستجابة للطوارئ','حماية المنشآت ومراقبة خطوط الأنابيب','التحقيق في الحوادث']],
+ ['check','الجودة والبنية التحتية للجودة','نظم الجودة والاعتماد والتفتيش والمواصفات، وتأهيل المدققين وفرق الجودة.',['نظم إدارة الجودة والتدقيق','التفتيش ونزاهة الأصول والقياس','المعايرة وجودة المختبرات']],
+ ['chip','التحول الرقمي وOracle','تبنّي أنظمة إدارة الموارد المؤسسية وتدريب المستخدمين حسب أدوارهم.',['تدريب Oracle EBS حسب الأدوار','خطط التبنّي الرقمي','البيانات والأنظمة وأمن المعلومات']],
+ ['org','التطوير المؤسسي','الاستراتيجية والحوكمة ونماذج التشغيل والهياكل والإجراءات وإدارة الأداء والمخاطر والتغيير.',['التخطيط الاستراتيجي والمؤشرات','تطوير الهياكل والإجراءات','إدارة التغيير']],
+ ['gear','إدخال التكنولوجيا الحديثة','دراسة الحاجة واختيار الشركاء المؤهلين وتنسيق التكامل والتشغيل والدعم، وفق ما يُتّفق عليه تعاقديًا.',['أنظمة المراقبة والتحكم والاستشعار','تحليل البيانات والذكاء الاصطناعي الصناعي','نقل المعرفة وتشغيل الحلول']]];
+$('svc').innerHTML=svc.map(([k,t,p,l])=>`<div class="card"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">${ic[k]}</svg><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const pil=[['01','إدخال التكنولوجيا','دراسة الملاءمة والمتطلبات وتنسيق التطبيق مع شركاء مؤهلين.'],['02','التطوير المؤسسي','الحوكمة والعمليات والجودة والأداء والمخاطر.'],['03','بناء القدرات','تجهيز الفرق لتشغيل الحلول وإدارتها وصيانتها.'],['04','إدارة المشروعات والشراكات','دراسات الجدوى ونطاق العمل والتنفيذ والقبول وقياس الأثر.']];
+$('pillars').innerHTML=pil.map(([n,t,p])=>`<div><i>${n}</i><span><b>${t}</b><p>${p}</p></span></div>`).join('');
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scene=window.ghScene;
+const slides=[
+ ['oil','النفط والغاز','شريككم في التحديث والتطوير وبناء القدرات لقطاع النفط والغاز','برامج ومشروعات للمؤسسات النفطية والشركات التابعة لها: الإنتاج والتكرير والتسويق والنقل والصيانة والسلامة.','oil','applied','التدريب التطبيقي'],
+ ['it','جديد · منصة رقمية','منصة التدريب النفطية','خطّط احتياجاتك التدريبية رقميًا — مسارات متدرّجة حسب الدور والمستوى لكل شركة نفطية. اطلب حسابك وابدأ خطّتك.','','','PLATFORM'],
+ ['security','الأمن الصناعي','نحمي المنشآت والأفراد والأصول','تقييم التهديدات، والخطط الأمنية، وغرف المراقبة، وأمن الموانئ وخطوط الأنابيب، وأمن أنظمة التحكم الصناعي، مع تأهيل الكوادر على مسارات متدرجة.','security','security','اقرأ الشرح'],
+ ['hse','الصحة والسلامة والبيئة','من الالتزام على الورق إلى ثقافة سلامة يومية','أنظمة ISO 45001 وISO 14001، وتحليل المخاطر، والطوارئ والإخلاء، والوقاية من الحريق، وحماية البيئة، وتأهيل الأفراد والقادة.','hse','hse','اقرأ الشرح'],
+ ['hsse','مكافحة الحريق والطوارئ','تدريب عملي على الأرض لفرق الإطفاء والطوارئ','مكافحة الحريق في المنشآت النفطية، وتخطيط الاستجابة، وتمارين الإخلاء والإطفاء، والإسعافات الأولية، والتوعية بغاز H₂S.','hse','fire','اقرأ الشرح'],
+ ['maint','التدريب التطبيقي','نحوّل المعرفة إلى ممارسة، والممارسة إلى أداء','برنامج من سبع وحدات على 36 أسبوعًا في مختبرات جامعات شريكة: تحاليل الوقود، والمحفزات، وتصميم المنشآت، والذكاء الاصطناعي.','oil','applied','اقرأ الشرح'],
+ ['oracle','Oracle والتحول الرقمي','نظام يُستخدم بشكل صحيح، لا نظام مركّب فقط','تأهيل مستخدمي Oracle EBS وFusion حسب الدور، والتبنّي الرقمي داخل لحظة العمل، والبيانات والذكاء الاصطناعي والأمن السيبراني.','it','digital','اقرأ الشرح'],
+ ['quality','الجودة والبنية التحتية للجودة','منظومة تبني الثقة في المنتج الوطني','الاعتماد نحو الاعتراف الدولي، وإعداد المقيّمين والمفتشين والمدققين، والمختبرات والمعايرة، والمواصفات وعلامة الجودة.','quality','quality','اقرأ الشرح'],
+ ['power','الكهرباء والطاقة','كوادر جاهزة لتشغيل الشبكات والمحطات وصيانتها','تدريب فني وإشرافي في التوليد والنقل والتوزيع، والسلامة الكهربائية والاعتمادية، ودبلومات مهنية في الكهرباء.','power','',''],
+ ['bank','المصارف والمال','تطوير الكفاءات المصرفية والامتثال والتحول الرقمي','برامج في إدارة المخاطر ومكافحة غسل الأموال والصيرفة الإسلامية وخدمة العملاء والخدمات الرقمية للمصارف.','bank','','']];
+$('slides').innerHTML=slides.map(([k,sm,t,p,f,tp,tl],n)=>`<div class="slide" role="group" aria-roledescription="slide" aria-label="${n+1} من ${slides.length}"><div class="tx"><small>${sm}</small>${n?`<h2>${t}</h2>`:`<h1>${t}</h1>`}<p>${p}</p><div class="cta">${tl==='PLATFORM'?`<a class="b3 gold" target="_blank" rel="noopener" href="https://training.ghgroup.tr/GH_Training_intro.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>ادخل المنصة</a><a class="b3 glass" target="_blank" rel="noopener" href="https://training.ghgroup.tr/GH_Training_intro.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2"/></svg>اطلب حساب</a></div>`:`${tp?`<a class="b3 gold" href="topic.html#${tp}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</a>`:''}<a class="b3 ${tp?'glass':'gold'}" href="sector.html#${f}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>الدورات</a><a class="b3 glass" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7 2.5 2.5 7z"/><path d="M10 13l11-10"/></svg>اطلب عرضًا</a></div>`}</div><div class="pic"><img src="img-${k}.webp" alt="${sm}" width="1600" height="1200"${n?' loading="lazy"':''}></div></div>`).join('');
+const sl=$('slides'),items=[...sl.children];let cur=0,timer;
+$('dots').innerHTML=items.map((_,n)=>`<button aria-label="الشريحة ${n+1}"></button>`).join('');
+const dots=[...$('dots').children];
+const go=n=>{cur=(n+items.length)%items.length;const rtl=getComputedStyle(sl).direction==='rtl';sl.scrollTo({left:(rtl?-1:1)*cur*sl.clientWidth,behavior:reduce?'auto':'smooth'})};
+const mark=()=>dots.forEach((d,n)=>d.setAttribute('aria-current',n===cur));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){cur=items.indexOf(e.target);mark()}}),{root:sl,threshold:[.6]});
+items.forEach(x=>io.observe(x));mark();
+dots.forEach((d,n)=>d.addEventListener('click',()=>{go(n);stop()}));
+$('next').addEventListener('click',()=>{go(cur+1);stop()});$('prev').addEventListener('click',()=>{go(cur-1);stop()});
+sl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(cur+1);stop()}if(e.key==='ArrowRight'){go(cur-1);stop()}});
+let rs;const start=()=>{clearInterval(timer);timer=setInterval(()=>{if(document.hidden)return;const r=sl.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)go(cur+1)},6000)};
+const stop=()=>{clearInterval(timer);clearTimeout(rs);rs=setTimeout(start,9000)};
+sl.addEventListener('touchstart',stop,{passive:true});start();
+
+
+const TP=window.GH_TOPICS||{};
+$('tg').innerHTML=['security','hse','applied','fire','digital','quality'].filter(k=>TP[k]).map((k,i)=>`<a class="tc${i<2?' big':''}" href="topic.html#${k}"><img src="${TP[k].img}" alt="" loading="lazy" width="1600" height="1000"><div><b>${TP[k].name}</b><span>${TP[k].lead}</span><span class="b3 navy"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>المزيد</span></div></a>`).join('');
+const SEC=window.GH_SECTORS||[];const AN={};(window.GH_AREAS||[]).forEach(x=>AN[x.s]=x.n);
+const tile=x=>`<a class="tile" href="sector.html#${x.id}"><div class="ph">${scene(x.scene)}<img src="${x.img||`images/sectors/${x.id}.jpg`}" alt="" loading="lazy" onerror="this.remove()"></div>${AN[x.area]?`<span class="n">${AN[x.area]} دورة</span>`:''}<div class="tx"><h3>${x.name}</h3><p>${x.d}</p></div></a>`;
+$('tiles').innerHTML=SEC.filter(x=>x.home).map(tile).join('');
+$('allsec').innerHTML='<b style="align-self:center;margin-inline-end:6px">قطاعات أخرى:</b>'+SEC.filter(x=>!x.home).map(x=>`<a href="sector.html#${x.id}">${x.name}</a>`).join('');
+
+const fp=[['digital','التحول الرقمي','تدريب Oracle EBS وتبنّي الأنظمة','نساعد الجهة على الاستفادة الكاملة من نظام Oracle E-Business Suite: نحلل أدوار المستخدمين، ونصمم تدريبًا لكل دور على العمليات التي ينفذها فعلًا، ثم ندعم التطبيق حتى يصبح النظام جزءًا من العمل اليومي.',['تحليل الأدوار والعمليات','المالية والحسابات العامة','المشتريات والمخازن','الموارد البشرية والرواتب','تقارير ولوحات متابعة','دعم ما بعد التدريب'],'Oracle'],
+ ['cyber','الأمن السيبراني','حماية الأنظمة والبيانات والمنشآت','برامج توعية للموظفين وتأهيل متخصص لفرق تقنية المعلومات، تشمل حماية أنظمة المؤسسة والأنظمة الصناعية والتشغيلية (OT) في منشآت النفط والطاقة، وإدارة الحوادث واستمرارية الأعمال.',['التوعية الأمنية للموظفين','أمن الشبكات والأنظمة','أمن الأنظمة الصناعية OT','الاستجابة للحوادث','إدارة أمن المعلومات','استمرارية الأعمال'],'السيبراني'],
+ ['safety','السلامة والأمن الصناعي','HSSE وحماية المنشآت','مسارات متدرجة في الصحة والسلامة المهنية والبيئة والتفتيش ونزاهة الأصول، والأمن الصناعي وحماية المنشآت ومراقبة خطوط الأنابيب، مبنية على أدوار العاملين ومخاطر مواقعهم.',['السلامة والصحة المهنية','سلامة العمليات','التفتيش ونزاهة الأصول','الإدارة البيئية','حماية المنشآت','الاستجابة للطوارئ'],'السلامة'],
+ ['gov','الجودة','الجودة والاعتماد والبنية التحتية للجودة','تأهيل فرق الجودة والمدققين والمفتشين، وبناء نظم إدارة الجودة والتوثيق والتدقيق والتحسين، بما يدعم الاعتماد والمطابقة للمواصفات.',['نظم إدارة الجودة','التدقيق الداخلي','تأهيل المدققين والمفتشين','المعايرة والمختبرات','توثيق العمليات','قياس الأداء والتميز'],'الجودة']];
+$('fp').innerHTML=fp.map(([k,sm,t,p,l,q])=>`<article class="fi"><div class="pic"><img src="img-${{digital:'oracle',cyber:'cyber',safety:'hsse',gov:'audit'}[k]}.webp" alt="${t}" width="1500" height="900" loading="lazy"></div><div><small>${sm}</small><h3 style="font-size:24px">${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn p" href="#search" data-q="${q}">دورات ${sm}</a></div></article>`).join('');
+
+const CATS=window.GH_CATS||[],KINDS=window.GH_KINDS||[],C=window.GH_COURSES||[];
+const GRP={oil:[0,1,2],power:[3,4],bank:[8],gov:[9,10,6]};
+const GN={oil:'قطاع النفط والغاز',power:'قطاع الكهرباء والطاقة',bank:'قطاع المصارف والمال',gov:'الجهات الحكومية والإدارة'};
+const cnt=CATS.map((_,i)=>C.filter(c=>c[1]===i).length);
+$('fs').innerHTML='<option value="">كل المجالات</option><optgroup label="القطاعات">'+Object.keys(GRP).map(k=>`<option value="g:${k}">${GN[k]}</option>`).join('')+'</optgroup><optgroup label="المجالات">'+CATS.map((x,i)=>`<option value="${i}">${x} (${cnt[i]})</option>`).join('')+'</optgroup>';
+$('ff').innerHTML='<option value="">كل الأنواع</option>'+KINDS.map((x,i)=>`<option value="${i}">${x}</option>`).join('');
+let lim=12;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=t=>String(t).toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064B-\u0652]/g,'').replace(/اوراكل/g,'oracle');
+const N=C.map(c=>norm(c[0]));
+const render=()=>{const words=norm($('q').value.trim()).split(/\s+/).filter(Boolean),s=$('fs').value,f=$('ff').value;
+ const set=s.startsWith('g:')?GRP[s.slice(2)]:(s===''?null:[+s]);
+ const r=[];C.forEach((c,i)=>{if(set&&!set.includes(c[1]))return;if(f!==''&&c[2]!==+f)return;if(words.length&&!words.every(w=>N[i].includes(w)))return;r.push(c)});
+ $('cnt').textContent=r.length?`${r.length.toLocaleString('en')} نتيجة`:'';
+ $('res').innerHTML=r.length?r.slice(0,lim).map(c=>`<div class="cr"><b>${esc(c[0])}</b><div class="m"><span>${esc(CATS[c[1]])}</span><span>${esc(KINDS[c[2]])}${c[3]?` · ${c[3]} ساعة`:''}</span></div></div>`).join(''):'<div class="empty">لا توجد دورة مطابقة. <a href="#contact">اطلب برنامجًا مخصصًا</a> ونصمّمه لجهتك.</div>';
+ $('more').hidden=r.length<=lim};
+let tq;$('q').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(()=>{lim=12;render()},150)});
+['fs','ff'].forEach(id=>$(id).addEventListener('input',()=>{lim=12;render()}));
+$('more').addEventListener('click',()=>{lim+=12;render()});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-sec],[data-q],[data-cat]');if(!t)return;
+ if(t.dataset.cat!==undefined){$('fs').value=t.dataset.cat;$('q').value='';$('ff').value='';lim=12;render();return}
+ if(t.dataset.sec!==undefined){$('fs').value=GRP[t.dataset.sec]?'g:'+t.dataset.sec:'';$('q').value=''}
+ if(t.dataset.q!==undefined){$('q').value=t.dataset.q;$('fs').value=''}
+ $('ff').value='';lim=12;render();
+
+ if(t.tagName==='BUTTON')$('search').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+render();
+const AR=window.GH_AREAS||[];let at=0;
+const paint=()=>{const S=AR[at];if(!S)return;
+ [...$('tabs').children].forEach((b,n)=>b.setAttribute('aria-selected',n===at));
+ const MAP={'الصحة والسلامة المهنية':'السلامة والصحة المهنية والأمن الصناعي','الموارد البشرية':'الإدارة والقيادة والموارد البشرية','الإدارة والقيادة':'الإدارة والقيادة والموارد البشرية','الأمن والجهات الأمنية':'الأمن والدفاع والجهات الأمنية','التعليم والتدريب الأكاديمي':'التعليم والتدريب','النقل والطيران':'النقل والطيران واللوجستيات','اللغات':'اللغات والمهارات العامة','التسويق والمبيعات وخدمة العملاء':'','التنمية المجتمعية والاجتماعية':''};
+ const ci=CATS.indexOf(S.s in MAP?MAP[S.s]:S.s);const fq={'التسويق والمبيعات وخدمة العملاء':'تسويق','التنمية المجتمعية والاجتماعية':'تنمية'}[S.s]||S.s;
+ $('apanel').innerHTML=`<div class="ahead"><h3>${esc(S.s)}</h3><p>${S.n} دورة في ${S.a.length} ${S.a.length>10?'مجالًا':'مجالات'}</p></div><div class="ag">${S.a.map(([n,k,ex])=>`<div class="ac2"><h4>${esc(n)}<span>${k}</span></h4><ul>${ex.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><p style="margin-top:20px"><a class="btn p" href="#search" data-q="${ci>=0?'':esc(fq)}" ${ci>=0?`data-cat="${ci}"`:''}>ابحث في دورات ${esc(S.s)}</a></p>`};
+$('tabs').innerHTML=AR.map((S,n)=>`<button role="tab" type="button">${esc(S.s)}<span>${S.n}</span></button>`).join('');
+[...$('tabs').children].forEach((b,n)=>b.addEventListener('click',()=>{at=n;paint()}));
+paint();
+
+
+const st=[['فهم الطلب','نطاق واضح وخطة عمل ومسؤوليات'],['تحليل الوظائف','خريطة وظائف ومتطلبات كفاءة'],['التشخيص','أدلة على نقاط القوة والفجوات'],['خطة التطوير','مسارات ومستويات دخول وجدول'],['التنفيذ والتقييم','سجلات تنفيذ ونتائج تقييم'],['متابعة الأثر','تقرير نتائج وتوصيات، بعد 30 و60 و90 يومًا']];
+$('steps').innerHTML=st.map(([t,p])=>`<li><b>${t}</b><span>${p}</span></li>`).join('');
+
+const pr=[['الدورات القصيرة','أسبوع أو أسبوعان','تدخل سريع لمهارة محددة، بشهادة إتمام'],['الدورات التأهيلية','حزم 2 · 6 · 13 · 26 أسبوعًا','من 60 إلى 780 ساعة، بورش ومحاكاة وقياس قبلي وبعدي'],['المسارات ثنائية المستوى','أسبوع لكل مستوى','تأسيس داخلي ثم تطبيق، والمستوى الثاني غالبًا خارجي'],['المسارات المتدرجة VT / HT','ثلاثة مستويات','مسارات عمودية للتخصص وأفقية للإشراف، ببوابات انتقال'],['الدبلومات المتدرجة','3 مراحل · كل مرحلة 360 ساعة في 12 أسبوعًا','المجموع 1,080 ساعة في 36 أسبوعًا: تأسيس ومتوسط ومتقدم مع مشروع'],['التدريب المهني (الدبلومات المهنية)','شهر إلى 3 أشهر','120 – 360 ساعة للشباب والمرأة والموظفين، مع معهد التخطيط'],['التدريب التطبيقي','7 وحدات · 36 أسبوعًا','مختبرات جامعات تركية في النفط والبتروكيماويات'],['الدبلوم الوطني العالي HND','52 أسبوعًا','مناهج بريطانية تُنفَّذ في جامعات شريكة في تركيا'],['الماجستير المهني','وفق لوائح المعهد','داخل ليبيا مع معهد التخطيط – طرابلس'],['الدراسات العليا: ماجستير ودكتوراه','حسب الجامعة','جامعات تركية وأوروبية، حضورًا في تركيا أو عن بُعد']];
+$('prog').innerHTML=pr.map((r,i)=>`<tr>${r.map((c,j)=>`<td>${j?c:`<a href="about.html#c${i+1}" style="font-weight:600">${c}</a>`}</td>`).join('')}</tr>`).join('');
+
+const op=[['برنامج محدد','احتياج واضح وفئة معروفة'],['تشخيص وتطوير إدارة','فهم الكفاءات والفجوات وبناء خطة'],['مشروع تجريبي','تجربة المنهج في إدارة واحدة قبل التوسع'],['تطبيق على عدة إدارات','تنفيذ مرحلي حسب الأولويات']];
+$('opts').innerHTML=op.map(([t,p])=>`<div><b>${t}</b><p>${p}</p></div>`).join('');
+
+const topics=['التدريب وبناء القدرات','السلامة والأمن الصناعي','الجودة والاعتماد','التحول الرقمي وOracle','التطوير المؤسسي','إدخال التكنولوجيا الحديثة','الماجستير المهني والدراسات العليا','أخرى'];
+$('t').innerHTML='<option value="">اختر المجال</option>'+topics.map(x=>`<option>${x}</option>`).join('');
+
+const mb=$('menuBtn'),lk=$('links');
+mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+lk.addEventListener('click',e=>{if(e.target.tagName==='A'){lk.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+let txt='';
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>$(id).value.trim();const req=['n','o','e','t'];let ok=true;
+ req.forEach(id=>{const bad=!v(id)||(id==='e'&&!/^\S+@\S+\.\S+$/.test(v(id)));$(id).setAttribute('aria-invalid',bad);$(id).style.borderColor=bad?'#d9534f':'';if(bad&&ok){$(id).focus();ok=false}});
+ if(!ok)return;
+ txt=`طلب برنامج تدريبي — GH Group\nالاسم: ${v('n')}\nالجهة: ${v('o')}\nالبريد: ${v('e')}\nالهاتف: ${v('ph')||'—'}\nالمجال: ${v('t')}\nعدد المشاركين: ${v('c')||'—'}\nالتفاصيل: ${v('d')||'—'}`;
+ $('msg').textContent=txt;
+ $('ml').href='mailto:info@ghgroup.tr?subject='+encodeURIComponent('طلب برنامج — '+v('o'))+'&body='+encodeURIComponent(txt);
+ $('out').classList.add('show');$('out').scrollIntoView({block:'nearest'});
+});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='تم النسخ'}catch(_){$('cp').textContent='انسخ النص يدويًا'}});
+$('yr').textContent=new Date().getFullYear();
+try{const rq=sessionStorage.getItem('gh_req');if(rq&&location.hash==='#contact'){$('d').value='أرغب في دورة: '+rq;sessionStorage.removeItem('gh_req')}}catch(_){}
+})();
+</script>
+<!--fab--><style>.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.fab .w{background:#1C4266;border:1px solid #e4bd51}.fab .c{background:#282446;border:1px solid #e4bd51}.fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.fab a span{display:none}.fab a{padding:13px}}@media print{.fab{display:none}}</style><div class="fab"><a class="w" href="mailto:info@ghgroup.tr?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20GH%20Group" aria-label="البريد"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>البريد</span></a><a class="c" href="tel:+218944527000" aria-label="اتصال"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>اتصال</span></a></div><!--/fab--></body>
+</html>
