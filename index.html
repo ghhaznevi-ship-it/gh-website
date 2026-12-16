@@ -3,589 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>
-/* روابط قديمة مثل index.html#method تنتقل إلى صفحة المحتوى الكامل، فلا يضيع أي رابط */
-(function(){var h=decodeURIComponent(location.hash.slice(1));var here={top:1,gates:1,tracks:1,sectors:1,platforms:1,story:1,contact:1,main:1};
-if(h&&!here[h]&&/^[A-Za-z][\w-]*$/.test(h)){location.replace('discover.html#'+h);}
-document.documentElement.classList.add('js');})();
-</script>
-<title>جي إتش جروب GH Group | التدريب والتطوير والاستشارات في ليبيا وتركيا</title>
-<meta name="description" content="GH Group — التحديث التكنولوجي والتطوير المؤسسي وبناء القدرات لقطاع النفط والطاقة والمؤسسات في ليبيا والمنطقة.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>(function(){var h=decodeURIComponent(location.hash.slice(1));var here={"top": 1, "main": 1, "gates": 1, "platforms": 1, "sectors": 1, "story": 1, "presence": 1, "knowledge": 1, "contact": 1};if(h&&!here[h]&&/^[A-Za-z][\w-]*$/.test(h)){location.replace("discover.html"+"#"+h);}})();</script>
+<title>جي إتش جروب GH Group | التعليم والتأهيل والتطوير والاستشارات</title>
+<meta name="description" content="GH Group: التعليم العالي والتأهيل المهني والتدريب التخصصي والاستشارات والتقنية للمؤسسات في ليبيا والمنطقة، بخبرة دولية منذ 2014.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.ghgroup.tr/index.html">
+<link rel="alternate" hreflang="ar" href="https://www.ghgroup.tr/index.html"><link rel="alternate" hreflang="en" href="https://www.ghgroup.tr/en.html"><link rel="alternate" hreflang="tr" href="https://www.ghgroup.tr/tr.html"><link rel="alternate" hreflang="ku" href="https://www.ghgroup.tr/ku.html">
+<meta name="theme-color" content="#14122a">
+<meta property="og:title" content="جي إتش جروب GH Group | التعليم والتأهيل والتطوير والاستشارات"><meta property="og:description" content="GH Group: التعليم العالي والتأهيل المهني والتدريب التخصصي والاستشارات والتقنية للمؤسسات في ليبيا والمنطقة، بخبرة دولية منذ 2014."><meta property="og:image" content="https://www.ghgroup.tr/logo480.png"><meta property="og:type" content="website">
+<link rel="icon" href="logo96.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img-smart.webp">
-<style>
-/* GH Group — تصور الهوية 2027
-   الفكرة: هدوء الشركات الكبرى. مساحة بيضاء واسعة، كحلي عميق، ذهب قليل يُستعمل للإشارة فقط.
-   المحتوى يُقدَّم على طبقات: عنوان، ثم بوابات، ثم التفاصيل عند الطلب. */
-:root{
- --navy:#282446;--deep:#14122a;--night:#1b1934;--gold:#e4bd51;--gold2:#c99c2c;
- --bg:#ffffff;--paper:#f7f6fb;--ink:#1f1c38;--mute:#5d6170;--line:#e6e4ee;
- --r:14px;--pad:max(5vw,18px);--max:1280px;
- --kufi:"Noto Kufi Arabic","IBM Plex Sans Arabic",Tahoma,sans-serif;
- --sans:"IBM Plex Sans Arabic",Tahoma,sans-serif;
-}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.8 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-h1,h2,h3{font-family:var(--kufi);margin:0;line-height:1.35;text-wrap:balance}
-p{margin:0}
-.wrap{max-width:var(--max);margin:0 auto}
-.band{padding:clamp(64px,9vw,128px) var(--pad)}
-.kick{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 var(--sans);letter-spacing:.18em;color:var(--gold2);text-transform:uppercase;direction:ltr}
-.kick::before{content:"";width:28px;height:1.5px;background:currentColor}
-.h2{font-size:clamp(28px,3.6vw,46px);font-weight:700;margin-top:14px;max-width:22ch}
-.lede{color:var(--mute);font-size:clamp(16.5px,1.4vw,19px);max-width:60ch;margin-top:16px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
-.btn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.btn.gold{background:var(--gold);color:var(--navy)}.btn.gold:hover{background:#f0cd68}
-.btn.line{border-color:#ffffff66;color:#fff}.btn.line:hover{border-color:#fff;background:#ffffff14}
-.btn.dark{border-color:var(--navy);color:var(--navy)}.btn.dark:hover{background:var(--navy);color:#fff}
-.arrow{display:inline-block;transition:transform .25s}
-a:hover .arrow,a:focus-visible .arrow{transform:translateX(-6px)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--gold);color:var(--navy);padding:10px 16px;border-radius:8px;z-index:100;font-weight:700}
-.skip:focus{top:12px}
-
-/* ===== الترويسة ===== */
-.top{position:fixed;inset:0 0 auto;z-index:60;color:#fff;transition:background .3s,box-shadow .3s,color .3s}
-.top .wrap{display:flex;align-items:center;gap:20px;padding:14px var(--pad);max-width:calc(var(--max) + 2*var(--pad))}
-.top.solid{background:#14122aee;backdrop-filter:blur(10px);box-shadow:0 1px 0 #ffffff14}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
-.brand img{width:42px;height:42px;border-radius:50%;background:#fff}
-.brand b{font:800 19px/1 var(--kufi);display:block}
-.brand small{display:block;font-size:11.5px;opacity:.75;letter-spacing:.08em;direction:ltr;text-align:right;margin-top:4px}
-.menu{display:flex;align-items:center;gap:4px;margin-inline-start:auto}
-.menu a{text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:500;font-size:15.5px;opacity:.92}
-.menu a:hover{opacity:1;background:#ffffff14}
-.langs{display:flex;gap:2px;font-size:13.5px;border-inline-start:1px solid #ffffff33;padding-inline-start:10px;margin-inline-start:6px}
-.langs a{padding:6px 8px}.langs a[aria-current]{color:var(--gold);font-weight:700}
-.plat{border:1.5px solid var(--gold);color:var(--gold)!important;border-radius:999px!important;padding:7px 16px!important;opacity:1!important;margin-inline-start:6px}
-.plat:hover{background:var(--gold)!important;color:var(--navy)!important}
-.burger{display:none;margin-inline-start:auto;width:46px;height:46px;border-radius:50%;border:1px solid #ffffff44;background:#ffffff10;color:#fff;cursor:pointer}
-.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
-@media(max-width:1180px){
- .burger{display:inline-grid;place-items:center}
- .menu{position:fixed;inset:72px 12px auto;flex-direction:column;align-items:stretch;gap:2px;background:#14122af7;border:1px solid #ffffff1f;border-radius:16px;padding:12px;box-shadow:0 30px 60px #0008;display:none}
- .top.open .menu{display:flex}
- .menu a{padding:12px 14px;font-size:16.5px}
- .langs{border:0;border-top:1px solid #ffffff22;padding:10px 0 0;margin:6px 0 0;justify-content:center}
- .plat{text-align:center;margin:8px 0 0}
-}
-
-/* ===== البطل ===== */
-.hero{position:relative;min-height:max(640px,92svh);display:grid;align-items:end;color:#fff;background:var(--deep);isolation:isolate;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2;transform:scale(1.04);animation:drift 22s ease-out forwards}
-@keyframes drift{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
- linear-gradient(to top,#14122a 4%,#14122acc 34%,#14122a55 66%,#14122a99),
- linear-gradient(to left,#14122ad9,#14122a00 70%)}
-.hero .wrap{width:100%;padding:150px var(--pad) clamp(40px,6vw,72px)}
-.hero .kick{color:var(--gold)}
-.hero h1{font-size:clamp(40px,7.2vw,96px);font-weight:800;line-height:1.15;margin-top:22px;max-width:12ch;letter-spacing:-.01em}
-.hero h1 span{color:var(--gold)}
-.hero .en{font:300 clamp(15px,1.5vw,20px)/1.5 var(--sans);letter-spacing:.12em;direction:ltr;text-align:right;opacity:.8;margin-top:14px}
-.hero p.sub{font-size:clamp(17px,1.6vw,21px);color:#d9d6ea;max-width:54ch;margin-top:22px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(44px,6vw,80px);border-top:1px solid #ffffff2e}
-.facts div{padding:20px 0 0;padding-inline-end:16px}
-.facts b{display:block;direction:ltr;text-align:right;font:700 clamp(26px,3vw,40px)/1.1 var(--kufi);color:#fff}
-.facts span{font-size:14px;color:#bdb8d6}
-@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(n+3){border-top:1px solid #ffffff1f;margin-top:16px}}
-
-/* الشريط المباشر الحالي (live.js) يبقى كما هو أسفل البطل */
-#gh-live{font-size:14px}
-
-/* ===== البوابات الخمس ===== */
-.gates{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(300px,auto);gap:clamp(12px,1.6vw,20px);margin-top:clamp(36px,5vw,60px)}
-.gate{position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;isolation:isolate;grid-column:span 2;min-height:320px;background:var(--navy)}
-.gate.xl{grid-column:span 4;grid-row:span 2;min-height:560px}
-.gate.wide{grid-column:span 3}
-.gate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.gate::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#14122af2 8%,#14122a99 45%,#14122a1a)}
-.gate:hover img,.gate:focus-visible img{transform:scale(1.05)}
-.gate .bd{padding:clamp(20px,2.4vw,34px)}
-.gate .tag{font:600 12px/1 var(--sans);letter-spacing:.2em;color:var(--gold);direction:ltr;display:block;text-align:right}
-.gate h3{font-size:clamp(21px,2vw,28px);margin-top:12px}
-.gate.xl h3{font-size:clamp(26px,3vw,42px)}
-.gate p{color:#d9d6ea;font-size:15.5px;margin-top:8px;max-width:46ch}
-.gate .more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:600;font-size:15px;color:#fff;border-bottom:1.5px solid var(--gold);padding-bottom:3px}
-.gate .num{position:absolute;top:18px;inset-inline-end:20px;font:700 14px var(--kufi);color:#ffffffaa;direction:ltr}
-@media(max-width:1000px){.gates{grid-template-columns:repeat(2,minmax(0,1fr))}.gate,.gate.wide{grid-column:span 1}.gate.xl{grid-column:span 2;grid-row:auto;min-height:440px}}
-@media(max-width:600px){.gates{grid-template-columns:minmax(0,1fr)}.gate,.gate.wide,.gate.xl{grid-column:auto;min-height:340px}}
-.sub-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px;background:#fff;transition:border-color .2s,background .2s}
-.chip:hover{border-color:var(--navy);background:var(--paper)}
-
-/* ===== القطاعات ===== */
-.paper{background:var(--paper)}
-.head-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min(78vw,290px),1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:clamp(30px,4vw,48px);scrollbar-width:thin}
-.sec{scroll-snap-align:start;display:flex;flex-direction:column;background:#fff;border-radius:var(--r);overflow:hidden;text-decoration:none;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
-.sec:hover{transform:translateY(-4px);box-shadow:0 18px 40px #28244620}
-.sec img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--navy)}
-.sec div{padding:16px 18px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.sec b{font:700 17px/1.5 var(--kufi)}
-.sec .arrow{color:var(--gold2);font-size:20px}
-.all-sec{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px;margin-top:20px}
-.all-sec a{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;text-decoration:none;font-weight:500}
-.all-sec a:hover{border-color:var(--navy)}
-.toggle{background:none;border:0;padding:0;font:600 15.5px var(--sans);color:var(--navy);cursor:pointer;display:inline-flex;gap:8px;align-items:center;border-bottom:1.5px solid var(--gold);padding-bottom:3px}
-
-/* ===== المنصات المتخصصة ===== */
-.night{background:var(--deep);color:#fff;position:relative;overflow:hidden}
-.night::before{content:"";position:absolute;inset:-30% -10% auto auto;width:60vw;height:60vw;max-width:780px;max-height:780px;border-radius:50%;background:radial-gradient(closest-side,#e4bd5121,transparent);pointer-events:none}
-.night .wrap{position:relative}
-.night .lede{color:#bdb8d6}
-.plats{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:clamp(36px,5vw,56px)}
-.pf{grid-column:span 4;display:flex;flex-direction:column;gap:12px;border:1px solid #ffffff1f;border-radius:var(--r);padding:clamp(22px,2.4vw,30px);text-decoration:none;background:#ffffff08;transition:background .25s,border-color .25s,transform .25s}
-.pf:hover{background:#ffffff12;border-color:#e4bd5180;transform:translateY(-3px)}
-.pf.feature{grid-column:span 8;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;padding:0;overflow:hidden}
-.pf.feature img{width:100%;height:100%;min-height:280px;object-fit:cover}
-.pf.feature .bd{padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:12px}
-.pf .ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:#e4bd511f;color:var(--gold)}
-.pf .ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.pf .tag{font:600 12px/1 var(--sans);letter-spacing:.18em;color:var(--gold);direction:ltr;text-align:right}
-.pf h3{font-size:clamp(20px,1.8vw,25px)}
-.pf p{color:#c9c5df;font-size:15.5px}
-.pf .more{margin-top:auto;color:var(--gold);font-weight:600;font-size:15px}
-.pf.new .tag::after{content:" · NEW";color:#fff}
-@media(max-width:1000px){.pf{grid-column:span 6}.pf.feature{grid-column:span 12}}
-@media(max-width:640px){.pf,.pf.feature{grid-column:span 12}.pf.feature{grid-template-columns:minmax(0,1fr)}.pf.feature img{min-height:200px;aspect-ratio:16/9}}
-
-/* ===== القصة ===== */
-.story .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
-.story figure{margin:0;position:relative}
-.story figure img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
-.story figure figcaption{position:absolute;inset:auto auto 18px 18px;background:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 16px 40px #14122a33;max-width:250px;font-size:14px;color:var(--mute)}
-.story figcaption b{display:block;direction:ltr;text-align:right;font:800 30px/1.1 var(--kufi);color:var(--navy)}
-.quote{font:500 clamp(22px,2.4vw,32px)/1.6 var(--kufi);color:var(--navy);margin-top:20px;max-width:24ch}
-.quote::before{content:"«";color:var(--gold)}.quote::after{content:"»";color:var(--gold)}
-.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
-.steps li b{font:700 14px/1.9 var(--kufi);color:var(--gold2);direction:ltr}
-details.more-box{margin-top:18px}
-details.more-box summary{cursor:pointer;font-weight:600;color:var(--navy);list-style:none;display:inline-flex;gap:8px;border-bottom:1.5px solid var(--gold);padding-bottom:3px}
-details.more-box summary::-webkit-details-marker{display:none}
-details.more-box[open] summary{margin-bottom:12px}
-details.more-box p{color:var(--mute);margin-top:10px}
-@media(max-width:860px){.story .wrap{grid-template-columns:minmax(0,1fr)}.story figure img{aspect-ratio:16/11}}
-
-/* ===== التواصل ===== */
-.contact{background:linear-gradient(135deg,var(--navy),var(--deep));color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
-.contact .lede{color:#cfcbe3}
-.contact .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.offices{display:grid;gap:0;border-top:1px solid #ffffff26}
-.offices details{border-bottom:1px solid #ffffff26}
-.offices summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;font:700 17px var(--kufi)}
-.offices summary::-webkit-details-marker{display:none}
-.offices summary::after{content:"+";font:400 24px/1 var(--sans);color:var(--gold);transition:transform .2s}
-.offices details[open] summary::after{transform:rotate(45deg)}
-.offices summary small{font:400 13.5px var(--sans);color:#bdb8d6;margin-inline-start:auto}
-.offices .addr{padding:0 0 18px;color:#d9d6ea;font-size:15px}
-.offices .addr span{display:block;direction:ltr;text-align:right}
-.offices .addr a{color:var(--gold);text-decoration:none;direction:ltr;display:inline-block;margin-top:6px}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-
-/* ===== التذييل: خريطة الموقع الكاملة ===== */
-footer{background:#0f0e20;color:#aeaac6;padding:clamp(56px,7vw,88px) var(--pad) 28px;font-size:14.5px}
-.fmap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,44px)}
-.fmap h4{font:700 14px var(--kufi);color:#fff;margin:0 0 14px;letter-spacing:.02em}
-.fmap ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.fmap a{text-decoration:none;color:#aeaac6}.fmap a:hover{color:var(--gold)}
-.fbrand p{margin-top:14px;max-width:34ch}
-.fbrand .brand{color:#fff}
-.fsectors{columns:2;column-gap:20px}
-.fsectors li{break-inside:avoid;margin-bottom:8px}
-.fbottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;border-top:1px solid #ffffff1a;margin-top:clamp(36px,5vw,56px);padding-top:22px}
-.fbottom a{color:#aeaac6;text-decoration:none}.fbottom a:hover{color:var(--gold)}
-@media(max-width:1000px){.fmap{grid-template-columns:repeat(2,minmax(0,1fr))}.fbrand{grid-column:1/-1}}
-@media(max-width:520px){.fmap{grid-template-columns:minmax(0,1fr)}.fsectors{columns:2}}
-
-/* ===== الظهور التدريجي ===== */
-.js .rise{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
-.js .rise.in{opacity:1;transform:none}
-.js .rise.d1{transition-delay:.08s}.js .rise.d2{transition-delay:.16s}.js .rise.d3{transition-delay:.24s}.js .rise.d4{transition-delay:.32s}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rise{opacity:1;transform:none}}
-.proto{position:fixed;inset:auto 12px 12px auto;z-index:70;background:var(--gold);color:var(--navy);font:600 12.5px var(--sans);padding:7px 12px;border-radius:999px;box-shadow:0 8px 20px #0005;text-decoration:none}
-</style>
-<!--seo-->
-<link rel="canonical" href="https://www.ghgroup.tr/">
-<link rel="alternate" hreflang="ar" href="https://www.ghgroup.tr/">
-<link rel="alternate" hreflang="en" href="https://www.ghgroup.tr/en.html">
-<link rel="alternate" hreflang="tr" href="https://www.ghgroup.tr/tr.html">
-<link rel="alternate" hreflang="ckb" href="https://www.ghgroup.tr/ku.html">
-<link rel="alternate" hreflang="x-default" href="https://www.ghgroup.tr/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="GH Group">
-<meta property="og:title" content="جي إتش جروب GH Group | التدريب والتطوير والاستشارات في ليبيا وتركيا">
-<meta property="og:description" content="GH Group — التحديث التكنولوجي والتطوير المؤسسي وبناء القدرات لقطاع النفط والطاقة والمؤسسات في ليبيا والمنطقة.">
-<meta property="og:url" content="https://www.ghgroup.tr/">
-<meta property="og:image" content="https://www.ghgroup.tr/logo96.png">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "GH Group", "alternateName": ["جي إتش جروب", "GH Group for Training, Development, Planning & Consulting"], "url": "https://www.ghgroup.tr/", "logo": "https://www.ghgroup.tr/logo480.png", "foundingDate": "2014", "foundingLocation": "Ankara, Türkiye", "telephone": "+218944527000", "sameAs": ["https://www.facebook.com/ghgrup"], "address": [{"@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR"}, {"@type": "PostalAddress", "addressLocality": "Tripoli", "addressCountry": "LY"}], "areaServed": ["Libya", "Türkiye", "Iraq"], "knowsAbout": ["Oil and gas training", "Industrial security", "HSE", "Quality and accreditation", "Oracle EBS", "Postgraduate studies in Türkiye", "Capacity building"]}</script>
-<!--/seo-->
+<link rel="preload" as="image" href="mag/grad-2.webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/gh2.css">
 </head>
 <body>
-<a class="skip" href="#main">انتقل إلى المحتوى</a>
-
-<header class="top" id="hdr">
- <div class="wrap">
-  <a class="brand" href="index.html" aria-label="GH Group، الصفحة الرئيسية">
-   <img src="logo96.png" alt="" width="42" height="42">
-   <span><b>GH Group</b><small>SINCE 2014</small></span>
-  </a>
-  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <nav class="menu" id="menu" aria-label="القائمة الرئيسية">
-   <a href="#gates">بواباتنا</a>
-   <a href="#sectors">القطاعات</a>
-   <a href="#platforms">المنصات</a>
-   <a href="about.html">من نحن</a>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="top">
+ <div class="bar">
+  <a class="brand" href="index.html" aria-label="GH Group"><img src="logo96.png" alt="" width="42" height="42"><span><b>جي إتش جروب</b><small>GH GROUP · SINCE 2014</small></span></a>
+  <nav class="nav" aria-label="القائمة">
+   <div class="mm"><button type="button" aria-expanded="false" aria-controls="mega">بواباتنا<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="mega" id="mega"><a href="gate-academic.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="56" height="56"><span><b>التعليم العالي والدراسات العليا</b><span>ماجستير أكاديمي ومهني ودكتوراه وHND مع جامعات وكليات شريكة</span></span></a><a href="gate-professional.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="56" height="56"><span><b>التأهيل والدبلومات المهنية</b><span>سلّم من عشرة مناهج، من الدورة القصيرة إلى الدبلوم المتدرج</span></span></a><a href="gate-training.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="56" height="56"><span><b>التدريب التنفيذي والتخصصي</b><span>دليل دورات ومجالات تدريب وبرامج نوعية للأمن والسلامة</span></span></a><a href="gate-consulting.html"><img src="img-team.webp" alt="" loading="lazy" width="56" height="56"><span><b>الاستشارات والتطوير المؤسسي</b><span>من تشخيص الوظائف إلى متابعة الأثر، داخل ليبيا وخارجها</span></span></a><a href="gate-ai.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="56" height="56"><span><b>التقنية والذكاء الاصطناعي</b><span>Oracle والتحول الرقمي والأمن السيبراني والسلامة الذكية</span></span></a><a href="gate-sectors.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="56" height="56"><span><b>القطاعات</b><span>تسعة عشر قطاعًا، لكل منها مجالاته ودوراته</span></span></a><div class="mfoot"><a href="platforms.html">المنصات والأدوات الذكية <span class="arrow" aria-hidden="true">←</span></a><a href="programs.html">دليل البرامج <span class="arrow" aria-hidden="true">←</span></a><a href="discover.html">كل المحتوى السابق <span class="arrow" aria-hidden="true">←</span></a></div></div></div>
+   <a href="platforms.html">المنصات</a>
+   <a href="gate-sectors.html">القطاعات</a>
    <a href="magazine.html">المجلة</a>
-   <a href="#contact">تواصل</a>
-   <span class="langs" aria-label="اللغة">
-    <a href="index.html" aria-current="page" lang="ar">ع</a>
-    <a href="en.html" lang="en">EN</a>
-    <a href="tr.html" lang="tr">TR</a>
-    <a href="ku.html" lang="ckb">کوردی</a>
-   </span>
+   <a href="about.html">من نحن</a>
+   <a href="request.html">تواصل</a>
+   <span class="langs"><a href="index.html" lang="ar" aria-current="true">ع</a><a href="en.html" lang="en">EN</a><a href="tr.html" lang="tr">TR</a><a href="ku.html" lang="ku">کوردی</a></span>
    <a class="plat" href="https://training.ghgroup.tr/GH_Training_intro.html">المنصة النفطية</a>
   </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="القائمة"><svg class="o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
  </div>
+ <div class="sheet" id="sheet"><div class="grp">بواباتنا</div><a class="row" href="gate-academic.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="44" height="44"><span>التعليم العالي والدراسات العليا<small>ماجستير أكاديمي ومهني ودكتوراه وHND مع جامعات وكليات شريكة</small></span></a><a class="row" href="gate-professional.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="44" height="44"><span>التأهيل والدبلومات المهنية<small>سلّم من عشرة مناهج، من الدورة القصيرة إلى الدبلوم المتدرج</small></span></a><a class="row" href="gate-training.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="44" height="44"><span>التدريب التنفيذي والتخصصي<small>دليل دورات ومجالات تدريب وبرامج نوعية للأمن والسلامة</small></span></a><a class="row" href="gate-consulting.html"><img src="img-team.webp" alt="" loading="lazy" width="44" height="44"><span>الاستشارات والتطوير المؤسسي<small>من تشخيص الوظائف إلى متابعة الأثر، داخل ليبيا وخارجها</small></span></a><a class="row" href="gate-ai.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="44" height="44"><span>التقنية والذكاء الاصطناعي<small>Oracle والتحول الرقمي والأمن السيبراني والسلامة الذكية</small></span></a><a class="row" href="gate-sectors.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="44" height="44"><span>القطاعات<small>تسعة عشر قطاعًا، لكل منها مجالاته ودوراته</small></span></a><div class="grp">GH</div><a class="row" href="platforms.html">المنصات</a><a class="row" href="magazine.html">المجلة</a><a class="row" href="about.html">من نحن</a><a class="row" href="request.html">تواصل</a><div class="langs2"><a href="index.html" lang="ar" aria-current="true">ع</a><a href="en.html" lang="en">EN</a><a href="tr.html" lang="tr">TR</a><a href="ku.html" lang="ku">کوردی</a></div><a class="btn gold" href="https://training.ghgroup.tr/GH_Training_intro.html">المنصة النفطية</a></div>
 </header>
-
-<section class="hero" id="top">
- <img src="img-smart.webp" alt="" width="1600" height="1200" fetchpriority="high">
- <div class="wrap">
-  <span class="kick rise">GH GROUP · ISTANBUL · TRIPOLI · LONDON</span>
-  <h1 class="rise d1">خبرة عالمية.<br><span>قدرات وطنية.</span></h1>
-  <div class="en rise d1">International Expertise. Local Capability.</div>
-  <p class="sub rise d2">نصمّم ونقود التعليم العالي والتأهيل والتطوير المؤسسي والتحول الرقمي للمؤسسات في ليبيا والمنطقة، ونبني القدرة داخل الوطن.</p>
-  <div class="cta rise d3">
-   <a class="btn gold" href="#gates">اكتشف بواباتنا <span class="arrow">←</span></a>
-   <a class="btn line" href="#contact">اطلب عرضًا لجهتك</a>
-  </div>
-  <div class="facts rise d4" aria-label="أرقام">
-   <div><b>2014</b><span>انطلقت المجموعة من أنقرة</span></div>
-   <div><b>+500</b><span>دورة في أكثر من 20 مجالًا</span></div>
-   <div><b>7</b><span>دول نُفّذت فيها برامجنا</span></div>
-   <div><b>+10,000</b><span>طالب رافقناهم في الجامعات التركية</span></div>
-  </div>
- </div>
-</section>
-
-<div id="gh-live" data-lang="ar"></div>
-
 <main id="main">
-
-<section class="band" id="gates">
- <div class="wrap" id="tracks">
-  <span class="kick rise">OUR GATEWAYS</span>
-  <h2 class="h2 rise d1">خمس بوابات، كل واحدة عالم قائم بذاته</h2>
-  <p class="lede rise d2">اختر البوابة التي تخدم هدفك، وستجد خلفها المسارات والبرامج والتفاصيل كاملة.</p>
-
-  <div class="gates">
-   <a class="gate xl rise" href="track-academic.html">
-    <img src="img-academic.webp" alt="" loading="lazy" width="1600" height="1200">
-    <span class="num">01</span>
-    <div class="bd">
-     <span class="tag">GH ACADEMIC</span>
-     <h3>التعليم العالي</h3>
-     <p>الماجستير الأكاديمي والمهني والدكتوراه في جامعات معتمدة، ومسارات ابتعاث للقيادات والكوادر.</p>
-     <span class="more">ادخل البوابة <span class="arrow">←</span></span>
-    </div>
-   </a>
-   <a class="gate rise d1" href="track-professional.html">
-    <img src="img-cert.webp" alt="" loading="lazy" width="1600" height="1200">
-    <span class="num">02</span>
-    <div class="bd">
-     <span class="tag">GH PROFESSIONAL</span>
-     <h3>التأهيل والدبلومات</h3>
-     <p>تأهيل مهني ودبلومات متدرجة تنتهي بشهادة معتمدة.</p>
-     <span class="more">ادخل البوابة <span class="arrow">←</span></span>
-    </div>
-   </a>
-   <a class="gate rise d2" href="track-executive.html">
-    <img src="img-team.webp" alt="" loading="lazy" width="1600" height="1200">
-    <span class="num">03</span>
-    <div class="bd">
-     <span class="tag">GH EXECUTIVE</span>
-     <h3>التدريب والتطوير</h3>
-     <p>دورات تنفيذية وتخصصية لقادة المؤسسات وفرقها.</p>
-     <span class="more">ادخل البوابة <span class="arrow">←</span></span>
-    </div>
-   </a>
-   <a class="gate wide rise" href="track-local.html">
-    <img src="img-mgmt.webp" alt="" loading="lazy" width="1600" height="1200">
-    <span class="num">04</span>
-    <div class="bd">
-     <span class="tag">GH LOCAL · CONSULTING</span>
-     <h3>الاستشارات والتطوير المؤسسي</h3>
-     <p>تدريب داخل ليبيا، واستشارات، وتطوير مؤسسي، وتقييم كفاءات.</p>
-     <span class="more">ادخل البوابة <span class="arrow">←</span></span>
-    </div>
-   </a>
-   <a class="gate wide rise d1" href="topic.html#digital">
-    <img src="img-it.webp" alt="" loading="lazy" width="1600" height="1200">
-    <span class="num">05</span>
-    <div class="bd">
-     <span class="tag">GH AI · DIGITAL</span>
-     <h3>الذكاء الاصطناعي والتحول الرقمي</h3>
-     <p>Oracle والأنظمة المؤسسية، والبيانات، والذكاء الاصطناعي الصناعي، والأمن السيبراني.</p>
-     <span class="more">ادخل البوابة <span class="arrow">←</span></span>
-    </div>
-   </a>
-  </div>
-
-  <div class="sub-links rise" aria-label="روابط سريعة">
-   <a class="chip" href="programs.html">برامج الشهادات العشرة</a>
-   <a class="chip" href="discover.html#search">ابحث عن دورة</a>
-   <a class="chip" href="discover.html#academic">الدراسات العليا بالتفصيل</a>
-   <a class="chip" href="discover.html#services">خطوط العمل الستة</a>
-  </div>
- </div>
-</section>
-
-<section class="band paper" id="sectors">
+<section class="cine" id="top" aria-label="GH Group">
+ <div class="slides" aria-hidden="true"><div class="slide on" style="--o:50% 35%"><img src="mag/grad-2.webp" alt="" width="1536" height="1024" fetchpriority="high"></div><div class="slide" style="--o:50% 60%"><img data-src="mag/mag-desert-rig.webp" alt="" width="1536" height="1024"></div><div class="slide" style="--o:50% 50%"><img data-src="mag/mag-solar-field.webp" alt="" width="1536" height="1024"></div><div class="slide" style="--o:50% 45%"><img data-src="mag/ops-center.webp" alt="" width="1536" height="1024"></div><div class="slide" style="--o:50% 40%"><img data-src="img-team.webp" alt="" width="1536" height="1024"></div><div class="slide" style="--o:50% 45%"><img data-src="mag/ist-galata.webp" alt="" width="1536" height="1024"></div></div><div class="grain" aria-hidden="true"></div>
  <div class="wrap">
-  <div class="head-row">
-   <div>
-    <span class="kick rise">SECTORS</span>
-    <h2 class="h2 rise d1">نعمل حيث تُبنى الدولة</h2>
-    <p class="lede rise d2">برامج ومشروعات مصمّمة لكل قطاع، من حقل النفط إلى المصرف وغرفة المراقبة.</p>
-   </div>
-   <button class="toggle rise" id="secToggle" aria-expanded="false" aria-controls="allSec">كل القطاعات <span id="secCount"></span></button>
-  </div>
-  <div class="rail" id="rail" aria-label="القطاعات الرئيسية">
-   <a class="sec" href="sector.html#oil"><img src="img-oil.webp" alt="" loading="lazy" width="1600" height="1200"><div><b>النفط والغاز</b><span class="arrow">←</span></div></a>
-   <a class="sec" href="sector.html#power"><img src="img-power.webp" alt="" loading="lazy" width="1600" height="1200"><div><b>الكهرباء</b><span class="arrow">←</span></div></a>
-   <a class="sec" href="sector.html#security"><img src="img-security.webp" alt="" loading="lazy" width="1600" height="1200"><div><b>الأمن والجهات الأمنية</b><span class="arrow">←</span></div></a>
-   <a class="sec" href="sector.html#it"><img src="img-it.webp" alt="" loading="lazy" width="1600" height="1200"><div><b>التحول الرقمي وتقنية المعلومات</b><span class="arrow">←</span></div></a>
-  </div>
-  <div class="all-sec" id="allSec" hidden></div>
+  <span class="kick">GH GROUP · ISTANBUL · ANKARA · TRIPOLI · UK</span>
+  <h1>خبرة عالمية.<span>قدرات وطنية.</span></h1>
+  <p class="en">INTERNATIONAL EXPERTISE · LOCAL CAPABILITY</p>
+  <p class="sub">نصل المؤسسات بأفضل الجامعات والخبرات الدولية، ونبني معها كوادر قادرة على قيادة التعليم والطاقة والتقنية والإدارة.</p>
+  <div class="cta"><a class="btn gold" href="#gates">اكتشف بواباتنا <span class="arrow" aria-hidden="true">←</span></a><a class="btn line" href="request.html">اطلب عرضًا</a></div>
+  <div class="theme" aria-live="polite"><span class="t"><i>01 · HIGHER EDUCATION</i> <b>التعليم العالي</b> <span>ماجستير ودكتوراه مع جامعات شريكة في تركيا وأوروبا</span></span><button class="pause" type="button" aria-pressed="false" aria-label="إيقاف الحركة أو تشغيلها"><svg class="pa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg><svg class="pl" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></button></div>
+  <div class="dots"><button type="button" data-theme="&lt;i&gt;01 · HIGHER EDUCATION&lt;/i&gt; &lt;b&gt;التعليم العالي&lt;/b&gt; &lt;span&gt;ماجستير ودكتوراه مع جامعات شريكة في تركيا وأوروبا&lt;/span&gt;" aria-label="التعليم العالي" class="on"><span></span>التعليم العالي</button><button type="button" data-theme="&lt;i&gt;02 · OIL &amp; GAS&lt;/i&gt; &lt;b&gt;النفط والغاز&lt;/b&gt; &lt;span&gt;تأهيل كوادر الحقول والمصافي وخطوط الأنابيب&lt;/span&gt;" aria-label="النفط والغاز"><span></span>النفط والغاز</button><button type="button" data-theme="&lt;i&gt;03 · ENERGY&lt;/i&gt; &lt;b&gt;الطاقة&lt;/b&gt; &lt;span&gt;الكهرباء والطاقة المتجددة وكفاءة الطاقة&lt;/span&gt;" aria-label="الطاقة"><span></span>الطاقة</button><button type="button" data-theme="&lt;i&gt;04 · TECHNOLOGY &amp; AI&lt;/i&gt; &lt;b&gt;التكنولوجيا والذكاء الاصطناعي&lt;/b&gt; &lt;span&gt;Oracle والتحول الرقمي والأمن السيبراني والسلامة الذكية&lt;/span&gt;" aria-label="التكنولوجيا والذكاء الاصطناعي"><span></span>التكنولوجيا والذكاء الاصطناعي</button><button type="button" data-theme="&lt;i&gt;05 · INSTITUTIONAL DEVELOPMENT&lt;/i&gt; &lt;b&gt;التطوير المؤسسي&lt;/b&gt; &lt;span&gt;الهياكل والإجراءات والكفاءات وقياس الأثر&lt;/span&gt;" aria-label="التطوير المؤسسي"><span></span>التطوير المؤسسي</button><button type="button" data-theme="&lt;i&gt;06 · INTERNATIONAL COOPERATION&lt;/i&gt; &lt;b&gt;التعاون الدولي&lt;/b&gt; &lt;span&gt;شراكات في تركيا وبريطانيا وأوروبا في خدمة المؤسسات الليبية&lt;/span&gt;" aria-label="التعاون الدولي"><span></span>التعاون الدولي</button></div>
  </div>
+ <div class="dock"><div class="in"><a class="news" href="mag-news.html" data-items="[&quot;كوادر ليبية تُنجز تطوير منظومة إمداد الغاز لمحطة السرير في وقت قياسي&quot;, &quot;إطلاق خدمة «سداد ليبيا» للدفع الإلكتروني في معرض «تقنية 2026»&quot;, &quot;معرض «تكامل» في تاجوراء يجمع أكثر من 70 شركة ومؤسسة&quot;, &quot;تعاون مع بنك التنمية الأفريقي لإصلاح بيئة الأعمال&quot;, &quot;المصرف الإسلامي الليبي يبحث التعاون مع «أريس بنك» الإسباني&quot;, &quot;«O3» الليبية تستثمر قرابة مليار دولار لتحويل ليبيا إلى مركز رقمي&quot;, &quot;تنسيق بين المصرف المركزي ووزارة النفط لدعم زيادة الإنتاج&quot;, &quot;منتدى الجيل الخامس «تونس–ليبيا» يجمع قادة قطاع الاتصالات&quot;, &quot;تدشين نقطة إنزال كابل «ميدوسا» البحري في مصراتة&quot;]"><span class="lb">أخبار</span><span class="h"><span>كوادر ليبية تُنجز تطوير منظومة إمداد الغاز لمحطة السرير في وقت قياسي</span></span></a><div id="gh-live" data-lang="ar"></div></div></div>
 </section>
-
-<section class="band night" id="platforms">
- <div class="wrap">
-  <span class="kick rise" style="color:var(--gold)">SPECIALIZED PLATFORMS</span>
-  <h2 class="h2 rise d1">منصات متخصصة، لكل منها بابها</h2>
-  <p class="lede rise d2">أدوات رقمية ومنشورات وبرامج نوعية تعمل كل منها مستقلة، وتجمعها هوية واحدة.</p>
-  <div class="plats">
-   <a class="pf feature new rise" href="https://training.ghgroup.tr/GH_Training_intro.html">
-    <img src="img-oil.webp" alt="" loading="lazy" width="1600" height="1200">
-    <div class="bd">
-     <span class="tag">GH TRAINING PLATFORM</span>
-     <h3>المنصة النفطية للتدريب</h3>
-     <p>خطّط احتياجات شركتك التدريبية رقميًا: مسارات متدرجة حسب الدور والمستوى، ولوحة متابعة لكل جهة.</p>
-     <span class="more">ادخل المنصة <span class="arrow">←</span></span>
-    </div>
-   </a>
-   <a class="pf rise d1" href="magazine.html">
-    <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h12v14H6a2 2 0 0 1-2-2zM16 9h4v8a2 2 0 0 1-2 2M8 9h4M8 13h4"/></svg></span>
-    <span class="tag">AFAQ LIBYA</span>
-    <h3>مجلة «آفاق ليبيا»</h3>
-    <p>مجلة اقتصادية اجتماعية تنموية تصدر عن GH. العدد الأول: توطين الخبرة.</p>
-    <span class="more">اقرأ العدد <span class="arrow">←</span></span>
-   </a>
-   <a class="pf rise" href="programs.html">
-    <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 8 21l4-2 4 2-1-7.5"/></svg></span>
-    <span class="tag">CERTIFICATES</span>
-    <h3>برامج الشهادات</h3>
-    <p>عشرة مناهج متدرجة، من الدورة القصيرة إلى الدكتوراه.</p>
-    <span class="more">تصفّح البرامج <span class="arrow">←</span></span>
-   </a>
-   <a class="pf rise d1" href="discover.html#special">
-    <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-    <span class="tag">SPECIAL PROGRAMS</span>
-    <h3>برامج نوعية</h3>
-    <p>مكافحة الحريق، والتعامل مع المتفجرات، والإسعاف التكتيكي.</p>
-    <span class="more">اعرف أكثر <span class="arrow">←</span></span>
-   </a>
-   <a class="pf rise d2" href="discover.html#search">
-    <span class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span>
-    <span class="tag">COURSE FINDER</span>
-    <h3>ابحث عن دورة</h3>
-    <p>أكثر من 500 دورة في أكثر من 20 مجالًا، ابحث بالاسم أو المجال.</p>
-    <span class="more">ابدأ البحث <span class="arrow">←</span></span>
-   </a>
-  </div>
+<section class="band" id="gates"><div class="wrap">
+ <div class="head-row rise"><div><span class="kick">OUR GATEWAYS</span><h2 class="h2">ست بوابات، كل واحدة عالم قائم بذاته</h2><p class="lede">اختر البوابة التي تخدم هدفك، وخلفها المسارات والبرامج والأدوات والتفاصيل كاملة.</p></div></div>
+ <div class="gates"><a class="gate xl rise" href="gate-academic.html"><img src="mag/grad-2.webp" alt="" loading="lazy" width="1536" height="1024"><span class="num">01</span><div class="bd"><span class="tag">GH ACADEMIC</span><h3>التعليم العالي والدراسات العليا</h3><p>ماجستير أكاديمي ومهني ودكتوراه وHND مع جامعات وكليات شريكة</p><ul><li>ماجستير أكاديمي</li><li>ماجستير مهني</li><li>دكتوراه</li><li>HND</li></ul><span class="go">ادخل البوابة <span class="arrow" aria-hidden="true">←</span></span></div></a><a class="gate rise d1" href="gate-professional.html"><img src="mag/welder-assessment.webp" alt="" loading="lazy" width="1536" height="1024"><span class="num">02</span><div class="bd"><span class="tag">GH PROFESSIONAL</span><h3>التأهيل والدبلومات المهنية</h3><p>سلّم من عشرة مناهج، من الدورة القصيرة إلى الدبلوم المتدرج</p><ul><li>10 مناهج</li><li>دبلومات متدرجة</li><li>تدريب مهني</li></ul><span class="go">ادخل البوابة <span class="arrow" aria-hidden="true">←</span></span></div></a><a class="gate rise d2" href="gate-training.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="1536" height="1024"><span class="num">03</span><div class="bd"><span class="tag">GH EXECUTIVE</span><h3>التدريب التنفيذي والتخصصي</h3><p>دليل دورات ومجالات تدريب وبرامج نوعية للأمن والسلامة</p><ul><li>دليل الدورات</li><li>برامج نوعية</li><li>مجالات التدريب</li></ul><span class="go">ادخل البوابة <span class="arrow" aria-hidden="true">←</span></span></div></a><a class="gate rise" href="gate-consulting.html"><img src="img-team.webp" alt="" loading="lazy" width="1536" height="1024"><span class="num">04</span><div class="bd"><span class="tag">GH ADVISORY</span><h3>الاستشارات والتطوير المؤسسي</h3><p>من تشخيص الوظائف إلى متابعة الأثر، داخل ليبيا وخارجها</p><ul><li>تحليل الوظائف</li><li>التطوير المؤسسي</li><li>قياس الأثر</li></ul><span class="go">ادخل البوابة <span class="arrow" aria-hidden="true">←</span></span></div></a><a class="gate rise d1" href="gate-ai.html"><img src="mag/ops-center.webp" alt="" loading="lazy" width="1536" height="1024"><span class="num">05</span><div class="bd"><span class="tag">GH DIGITAL & AI</span><h3>التقنية والذكاء الاصطناعي</h3><p>Oracle والتحول الرقمي والأمن السيبراني والسلامة الذكية</p><ul><li>Oracle EBS</li><li>الأمن السيبراني</li><li>الذكاء الاصطناعي</li></ul><span class="go">ادخل البوابة <span class="arrow" aria-hidden="true">←</span></span></div></a><a class="gate rise d2" href="gate-sectors.html"><img src="mag/mag-refinery-eng.webp" alt="" loading="lazy" width="1536" height="1024"><span class="num">06</span><div class="bd"><span class="tag">19 SECTORS</span><h3>القطاعات</h3><p>تسعة عشر قطاعًا، لكل منها مجالاته ودوراته</p><ul><li>النفط والغاز</li><li>الكهرباء</li><li>المصارف</li><li>+16</li></ul><span class="go">ادخل البوابة <span class="arrow" aria-hidden="true">←</span></span></div></a></div>
+</div></section>
+<section class="band night" id="platforms"><div class="wrap">
+ <div class="rise"><span class="kick">SPECIALIZED PLATFORMS</span><h2 class="h2">منصات وأدوات تمنحك القيمة</h2><p class="lede">أدوات رقمية ومحتوى علمي يعمل كل منها مستقلًا، وتجمعها هوية واحدة.</p></div>
+ <div class="plats"><a class="pf feature rise" href="https://training.ghgroup.tr/GH_Training_intro.html"><img src="mag/train-room-1.webp" alt="" loading="lazy" width="1536" height="1024"><div class="bd"><span class="tag">GH TRAINING PLATFORM</span><h3>منصة التدريب النفطية</h3><p>خطّط احتياجات شركتك التدريبية رقميًا: مسارات متدرجة حسب الدور والمستوى، ولوحة متابعة لكل جهة.</p><span class="more">ادخل المنصة <span class="arrow" aria-hidden="true">←</span></span></div></a><a class="pf rise d1" href="gate-training.html#finder"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><span class="tag">COURSE FINDER</span><h3>ابحث عن دورة</h3><p>ابحث في دليل دوراتنا بالاسم أو المجال أو النوع، واطلب ما لا تجده.</p><span class="more">ابدأ البحث <span class="arrow" aria-hidden="true">←</span></span></a><a class="pf rise d2" href="gate-training.html#areas"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span><span class="tag">TRAINING MAP</span><h3>مستكشف مجالات التدريب</h3><p>المجالات التخصصية لكل قطاع وعدد الدورات فيها وأمثلة منها.</p><span class="more">استكشف <span class="arrow" aria-hidden="true">←</span></span></a><a class="pf rise d0" href="magazine.html"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 21a2 2 0 012-2h13"/><path d="M9 7h6"/></svg></span><span class="tag">AFAQ LIBYA</span><h3>مجلة «آفاق ليبيا»</h3><p>مجلة اقتصادية اجتماعية تنموية تصدر عن GH. العدد الأول: توطين الخبرة.</p><span class="more">اقرأ العدد <span class="arrow" aria-hidden="true">←</span></span></a><a class="pf rise d1" href="programs.html"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><span class="tag">CATALOGUE</span><h3>دليل البرامج والشهادات</h3><p>برامج الشهادات المتخصصة بالتفاصيل والمدد.</p><span class="more">تصفّح البرامج <span class="arrow" aria-hidden="true">←</span></span></a><a class="pf rise d2" href="platforms.html"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><span class="tag">ALL PLATFORMS</span><h3>كل المنصات والأدوات</h3><p>المنصات والأدوات الذكية في مكان واحد، مع طلب العروض.</p><span class="more">اعرض الكل <span class="arrow" aria-hidden="true">←</span></span></a></div>
+</div></section>
+<section class="band paper" id="sectors"><div class="wrap">
+ <div class="head-row rise"><div><span class="kick">SECTORS</span><h2 class="h2">تسعة عشر قطاعًا نخدمها</h2><p class="lede">لكل قطاع مجالاته التدريبية ودوراته ومساراته. اختر قطاعك.</p></div>
+  <div style="display:flex;gap:18px;flex-wrap:wrap"><button class="toggle" type="button" aria-expanded="false" aria-controls="allSec"><span>كل القطاعات</span> (<b>19</b>)</button><a class="link" href="gate-sectors.html">بوابة القطاعات <span class="arrow" aria-hidden="true">←</span></a></div></div>
+ <div class="rail"><a class="sec" href="sector.html#oil"><img src="img-oil.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>النفط والغاز</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#power"><img src="img-power.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>الكهرباء</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#energy"><img src="img-energy.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>الطاقة والطاقة المتجددة</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#bank"><img src="img-bank.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>المصارف والمالية</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#it"><img src="img-it.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>التحول الرقمي وتقنية المعلومات</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#hse"><img src="img-hse.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>الصحة والسلامة المهنية</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#quality"><img src="img-quality.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>الجودة والمعايير والاعتماد</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#security"><img src="img-security.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>الأمن والجهات الأمنية</b><span class="arrow" aria-hidden="true">←</span></span></a><a class="sec" href="sector.html#mgmt"><img src="img-mgmt.webp" alt="" loading="lazy" width="800" height="600"><span class="t"><b>الإدارة والقيادة</b><span class="arrow" aria-hidden="true">←</span></span></a></div>
+ <div class="all-sec" id="allSec" hidden><a href="sector.html#oil">النفط والغاز<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#power">الكهرباء<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#energy">الطاقة والطاقة المتجددة<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#bank">المصارف والمالية<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#it">التحول الرقمي وتقنية المعلومات<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#hse">الصحة والسلامة المهنية<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#quality">الجودة والمعايير والاعتماد<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#security">الأمن والجهات الأمنية<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#mgmt">الإدارة والقيادة<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#hr">الموارد البشرية<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#env">البيئة<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#maint">الصيانة والهندسة والتشغيل<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#law">القانون والعقود<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#marketing">التسويق والمبيعات وخدمة العملاء<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#edu">التعليم والتدريب<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#health">الصحة والطب<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#transport">النقل والطيران<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#lang">اللغات<span class="arrow" aria-hidden="true">←</span></a><a href="sector.html#community">التنمية المجتمعية<span class="arrow" aria-hidden="true">←</span></a></div>
+</div></section>
+<section class="band" id="story"><div class="wrap">
+ <div class="story">
+  <figure class="rise"><img src="mag/grad-1.webp" alt="" loading="lazy" width="1536" height="1024"><figcaption><b class="cnt">+4,000</b>طالب ليبي رافقناهم في الدراسات العليا</figcaption></figure>
+  <div class="rise d1"><span class="kick">WHO WE ARE</span><h2 class="h2">توطين الخبرة</h2><p class="quote">الاستثمار في الإنسان هو أعظم استثمار للمستقبل.</p><p class="lede">مجموعة دولية تأسست في أنقرة عام 2014 ومقرها إسطنبول. بدأت بفتح باب الدراسات العليا لطلبة ليبيا في الجامعات التركية، ثم صارت شريكًا مؤسسيًا يصمّم برامج بناء القدرات ويديرها للجهات الحكومية والشركات، وفي مقدمتها شركات قطاع النفط.</p>
+   <p style="margin-top:24px"><a class="link" href="about.html">المزيد عن GH <span class="arrow" aria-hidden="true">←</span></a></p></div>
  </div>
-</section>
-
-<section class="band story" id="story">
- <div class="wrap">
-  <figure class="rise">
-   <img src="img-edu.webp" alt="قاعة تدريب" loading="lazy" width="1600" height="1200">
-   <figcaption><b>+4,000</b>طالب ليبي رافقناهم في الدراسات العليا</figcaption>
-  </figure>
-  <div>
-   <span class="kick rise">OUR MISSION</span>
-   <h2 class="h2 rise d1">توطين الخبرة</h2>
-   <p class="quote rise d2">الاستثمار في الإنسان هو أعظم استثمار للمستقبل</p>
-   <p class="lede rise d2">نحمل المدرب والمنهج والمختبر إلى المؤسسات في بلادها، ونؤهّل معهم مدربين من أبنائها، فتبقى المعرفة في الوطن.</p>
-   <ol class="steps rise d3">
-    <li><b>01</b><span>نبدأ من احتياج الجهة والنتيجة التي تريدها</span></li>
-    <li><b>02</b><span>نختار الحل التقني والتنظيمي المناسب ونحدد دور الشركاء</span></li>
-    <li><b>03</b><span>ننفّذ ونقيس الأثر، والتدريب جزء من مشروع متكامل</span></li>
-   </ol>
-   <details class="more-box rise">
-    <summary>المزيد عن GH</summary>
-    <p>مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات مجموعة دولية مقرها إسطنبول، تأسست عام 2014. تعمل في ليبيا عبر فرع معتمد ومسجل لدى وزارة الاقتصاد في طرابلس، وفي المملكة المتحدة عبر فرع للتنسيق الأكاديمي، ونُفّذت برامجها في ليبيا وتركيا وبريطانيا وتونس ومصر.</p>
-    <div class="sub-links">
-     <a class="chip" href="about.html">من نحن</a>
-     <a class="chip" href="discover.html#method">منهجنا بالتفصيل</a>
-     <a class="chip" href="discover.html#why">ما يميزنا</a>
-    </div>
-   </details>
-  </div>
- </div>
-</section>
-
-<section class="band contact" id="contact">
- <div class="wrap">
-  <div>
-   <span class="kick rise" style="color:var(--gold)">CONTACT</span>
-   <h2 class="h2 rise d1">لنبدأ بما تحتاجه جهتك</h2>
-   <p class="lede rise d2">أخبرنا بما تحتاجه جهتك، ونعود إليك بتصوّر أولي ونطاق عمل مقترح.</p>
-   <div class="cta rise d3">
-    <a class="btn gold" href="mailto:info@ghgroup.tr?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20GH%20Group"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@ghgroup.tr</a>
-    <a class="btn line" href="discover.html#contact">نموذج الطلب المفصّل</a>
-    <a class="btn line" href="contact.html">كل وسائل التواصل</a>
-   </div>
-  </div>
-  <div class="offices rise d2" aria-label="مكاتبنا">
-   <details open><summary>طرابلس، ليبيا</summary><div class="addr">حي الأندلس، شارع البرج، شارع طريف بن مالك<br><a href="tel:+218944527000">+218 94 452 7000</a></div></details>
-   <details><summary>إسطنبول، تركيا <small>المقر الرئيسي</small></summary><div class="addr"><span>19 Mayıs Mah., 19 Mayıs Cad. No:37, UBM Plaza, Kat:2, Ofis:6, Şişli / İstanbul</span><a href="tel:+905054177719">+90 505 417 77 19</a></div></details>
-   <details><summary>أنقرة، تركيا</summary><div class="addr"><span>Korkutreis Mah. Necatibey Cad. No:20/21, Ankara</span><a href="tel:+903128092656">+90 312 809 26 56</a></div></details>
-   <details><summary>المملكة المتحدة</summary><div class="addr"><span>Smeaton Manor Stables, Gt. Smeaton, Northallerton, N. Yorks, DL6 2NF</span><a href="tel:+447971868129">+44 7971 868129</a></div></details>
-   <details><summary>تونس <small>شريك التنفيذ</small></summary><div class="addr">معهد التكنولوجيات الحديثة (INT)<span>08, rue Ibn Al Jazzar – Lafayette – 1002 Tunis</span><a href="tel:+21671781515">+216 71 781 515</a></div></details>
-  </div>
- </div>
-</section>
-
+ <div class="stats rise"><div><b>2014</b><span>تأسيس المجموعة في أنقرة</span></div><div><b class="cnt">+10,000</b><span>طالب رافقناهم في الجامعات التركية</span></div><div><b class="cnt">~250</b><span>خريج ماجستير ليبي هذا العام</span></div><div><b class="cnt">+24</b><span>برنامج ماجستير معتمد</span></div></div>
+</div></section>
+<section class="band night" id="presence"><div class="wrap">
+ <div class="rise"><span class="kick">INTERNATIONAL PRESENCE</span><h2 class="h2">حضور دولي في خدمة المؤسسات الليبية</h2><p class="lede">مكاتب في إسطنبول وأنقرة وطرابلس والمملكة المتحدة، وشبكة من الجامعات والكليات التي نتعاون معها في تركيا وأوروبا وبريطانيا.</p></div>
+ <div class="globe"><div class="rise"><div class="map"><svg viewBox="0 0 800 550" role="img" aria-label="GH network"><defs><linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="#e4bd51" stop-opacity=".9"/><stop offset="1" stop-color="#e4bd51" stop-opacity=".25"/></linearGradient></defs><circle class="grid" cx="0" cy="0" r="1.3"/><circle class="grid" cx="0" cy="22" r="1.3"/><circle class="grid" cx="0" cy="44" r="1.3"/><circle class="grid" cx="0" cy="66" r="1.3"/><circle class="grid" cx="0" cy="88" r="1.3"/><circle class="grid" cx="0" cy="110" r="1.3"/><circle class="grid" cx="0" cy="132" r="1.3"/><circle class="grid" cx="0" cy="154" r="1.3"/><circle class="grid" cx="0" cy="176" r="1.3"/><circle class="grid" cx="0" cy="198" r="1.3"/><circle class="grid" cx="0" cy="220" r="1.3"/><circle class="grid" cx="0" cy="242" r="1.3"/><circle class="grid" cx="0" cy="264" r="1.3"/><circle class="grid" cx="0" cy="286" r="1.3"/><circle class="grid" cx="0" cy="308" r="1.3"/><circle class="grid" cx="0" cy="330" r="1.3"/><circle class="grid" cx="0" cy="352" r="1.3"/><circle class="grid" cx="0" cy="374" r="1.3"/><circle class="grid" cx="0" cy="396" r="1.3"/><circle class="grid" cx="0" cy="418" r="1.3"/><circle class="grid" cx="0" cy="440" r="1.3"/><circle class="grid" cx="0" cy="462" r="1.3"/><circle class="grid" cx="0" cy="484" r="1.3"/><circle class="grid" cx="0" cy="506" r="1.3"/><circle class="grid" cx="0" cy="528" r="1.3"/><circle class="grid" cx="0" cy="550" r="1.3"/><circle class="grid" cx="22" cy="0" r="1.3"/><circle class="grid" cx="22" cy="22" r="1.3"/><circle class="grid" cx="22" cy="44" r="1.3"/><circle class="grid" cx="22" cy="66" r="1.3"/><circle class="grid" cx="22" cy="88" r="1.3"/><circle class="grid" cx="22" cy="110" r="1.3"/><circle class="grid" cx="22" cy="132" r="1.3"/><circle class="grid" cx="22" cy="154" r="1.3"/><circle class="grid" cx="22" cy="176" r="1.3"/><circle class="grid" cx="22" cy="198" r="1.3"/><circle class="grid" cx="22" cy="220" r="1.3"/><circle class="grid" cx="22" cy="242" r="1.3"/><circle class="grid" cx="22" cy="264" r="1.3"/><circle class="grid" cx="22" cy="286" r="1.3"/><circle class="grid" cx="22" cy="308" r="1.3"/><circle class="grid" cx="22" cy="330" r="1.3"/><circle class="grid" cx="22" cy="352" r="1.3"/><circle class="grid" cx="22" cy="374" r="1.3"/><circle class="grid" cx="22" cy="396" r="1.3"/><circle class="grid" cx="22" cy="418" r="1.3"/><circle class="grid" cx="22" cy="440" r="1.3"/><circle class="grid" cx="22" cy="462" r="1.3"/><circle class="grid" cx="22" cy="484" r="1.3"/><circle class="grid" cx="22" cy="506" r="1.3"/><circle class="grid" cx="22" cy="528" r="1.3"/><circle class="grid" cx="22" cy="550" r="1.3"/><circle class="grid" cx="44" cy="0" r="1.3"/><circle class="grid" cx="44" cy="22" r="1.3"/><circle class="grid" cx="44" cy="44" r="1.3"/><circle class="grid" cx="44" cy="66" r="1.3"/><circle class="grid" cx="44" cy="88" r="1.3"/><circle class="grid" cx="44" cy="110" r="1.3"/><circle class="grid" cx="44" cy="132" r="1.3"/><circle class="grid" cx="44" cy="154" r="1.3"/><circle class="grid" cx="44" cy="176" r="1.3"/><circle class="grid" cx="44" cy="198" r="1.3"/><circle class="grid" cx="44" cy="220" r="1.3"/><circle class="grid" cx="44" cy="242" r="1.3"/><circle class="grid" cx="44" cy="264" r="1.3"/><circle class="grid" cx="44" cy="286" r="1.3"/><circle class="grid" cx="44" cy="308" r="1.3"/><circle class="grid" cx="44" cy="330" r="1.3"/><circle class="grid" cx="44" cy="352" r="1.3"/><circle class="grid" cx="44" cy="374" r="1.3"/><circle class="grid" cx="44" cy="396" r="1.3"/><circle class="grid" cx="44" cy="418" r="1.3"/><circle class="grid" cx="44" cy="440" r="1.3"/><circle class="grid" cx="44" cy="462" r="1.3"/><circle class="grid" cx="44" cy="484" r="1.3"/><circle class="grid" cx="44" cy="506" r="1.3"/><circle class="grid" cx="44" cy="528" r="1.3"/><circle class="grid" cx="44" cy="550" r="1.3"/><circle class="grid" cx="66" cy="0" r="1.3"/><circle class="grid" cx="66" cy="22" r="1.3"/><circle class="grid" cx="66" cy="44" r="1.3"/><circle class="grid" cx="66" cy="66" r="1.3"/><circle class="grid" cx="66" cy="88" r="1.3"/><circle class="grid" cx="66" cy="110" r="1.3"/><circle class="grid" cx="66" cy="132" r="1.3"/><circle class="grid" cx="66" cy="154" r="1.3"/><circle class="grid" cx="66" cy="176" r="1.3"/><circle class="grid" cx="66" cy="198" r="1.3"/><circle class="grid" cx="66" cy="220" r="1.3"/><circle class="grid" cx="66" cy="242" r="1.3"/><circle class="grid" cx="66" cy="264" r="1.3"/><circle class="grid" cx="66" cy="286" r="1.3"/><circle class="grid" cx="66" cy="308" r="1.3"/><circle class="grid" cx="66" cy="330" r="1.3"/><circle class="grid" cx="66" cy="352" r="1.3"/><circle class="grid" cx="66" cy="374" r="1.3"/><circle class="grid" cx="66" cy="396" r="1.3"/><circle class="grid" cx="66" cy="418" r="1.3"/><circle class="grid" cx="66" cy="440" r="1.3"/><circle class="grid" cx="66" cy="462" r="1.3"/><circle class="grid" cx="66" cy="484" r="1.3"/><circle class="grid" cx="66" cy="506" r="1.3"/><circle class="grid" cx="66" cy="528" r="1.3"/><circle class="grid" cx="66" cy="550" r="1.3"/><circle class="grid" cx="88" cy="0" r="1.3"/><circle class="grid" cx="88" cy="22" r="1.3"/><circle class="grid" cx="88" cy="44" r="1.3"/><circle class="grid" cx="88" cy="66" r="1.3"/><circle class="grid" cx="88" cy="88" r="1.3"/><circle class="grid" cx="88" cy="110" r="1.3"/><circle class="grid" cx="88" cy="132" r="1.3"/><circle class="grid" cx="88" cy="154" r="1.3"/><circle class="grid" cx="88" cy="176" r="1.3"/><circle class="grid" cx="88" cy="198" r="1.3"/><circle class="grid" cx="88" cy="220" r="1.3"/><circle class="grid" cx="88" cy="242" r="1.3"/><circle class="grid" cx="88" cy="264" r="1.3"/><circle class="grid" cx="88" cy="286" r="1.3"/><circle class="grid" cx="88" cy="308" r="1.3"/><circle class="grid" cx="88" cy="330" r="1.3"/><circle class="grid" cx="88" cy="352" r="1.3"/><circle class="grid" cx="88" cy="374" r="1.3"/><circle class="grid" cx="88" cy="396" r="1.3"/><circle class="grid" cx="88" cy="418" r="1.3"/><circle class="grid" cx="88" cy="440" r="1.3"/><circle class="grid" cx="88" cy="462" r="1.3"/><circle class="grid" cx="88" cy="484" r="1.3"/><circle class="grid" cx="88" cy="506" r="1.3"/><circle class="grid" cx="88" cy="528" r="1.3"/><circle class="grid" cx="88" cy="550" r="1.3"/><circle class="grid" cx="110" cy="0" r="1.3"/><circle class="grid" cx="110" cy="22" r="1.3"/><circle class="grid" cx="110" cy="44" r="1.3"/><circle class="grid" cx="110" cy="66" r="1.3"/><circle class="grid" cx="110" cy="88" r="1.3"/><circle class="grid" cx="110" cy="110" r="1.3"/><circle class="grid" cx="110" cy="132" r="1.3"/><circle class="grid" cx="110" cy="154" r="1.3"/><circle class="grid" cx="110" cy="176" r="1.3"/><circle class="grid" cx="110" cy="198" r="1.3"/><circle class="grid" cx="110" cy="220" r="1.3"/><circle class="grid" cx="110" cy="242" r="1.3"/><circle class="grid" cx="110" cy="264" r="1.3"/><circle class="grid" cx="110" cy="286" r="1.3"/><circle class="grid" cx="110" cy="308" r="1.3"/><circle class="grid" cx="110" cy="330" r="1.3"/><circle class="grid" cx="110" cy="352" r="1.3"/><circle class="grid" cx="110" cy="374" r="1.3"/><circle class="grid" cx="110" cy="396" r="1.3"/><circle class="grid" cx="110" cy="418" r="1.3"/><circle class="grid" cx="110" cy="440" r="1.3"/><circle class="grid" cx="110" cy="462" r="1.3"/><circle class="grid" cx="110" cy="484" r="1.3"/><circle class="grid" cx="110" cy="506" r="1.3"/><circle class="grid" cx="110" cy="528" r="1.3"/><circle class="grid" cx="110" cy="550" r="1.3"/><circle class="grid" cx="132" cy="0" r="1.3"/><circle class="grid" cx="132" cy="22" r="1.3"/><circle class="grid" cx="132" cy="44" r="1.3"/><circle class="grid" cx="132" cy="66" r="1.3"/><circle class="grid" cx="132" cy="88" r="1.3"/><circle class="grid" cx="132" cy="110" r="1.3"/><circle class="grid" cx="132" cy="132" r="1.3"/><circle class="grid" cx="132" cy="154" r="1.3"/><circle class="grid" cx="132" cy="176" r="1.3"/><circle class="grid" cx="132" cy="198" r="1.3"/><circle class="grid" cx="132" cy="220" r="1.3"/><circle class="grid" cx="132" cy="242" r="1.3"/><circle class="grid" cx="132" cy="264" r="1.3"/><circle class="grid" cx="132" cy="286" r="1.3"/><circle class="grid" cx="132" cy="308" r="1.3"/><circle class="grid" cx="132" cy="330" r="1.3"/><circle class="grid" cx="132" cy="352" r="1.3"/><circle class="grid" cx="132" cy="374" r="1.3"/><circle class="grid" cx="132" cy="396" r="1.3"/><circle class="grid" cx="132" cy="418" r="1.3"/><circle class="grid" cx="132" cy="440" r="1.3"/><circle class="grid" cx="132" cy="462" r="1.3"/><circle class="grid" cx="132" cy="484" r="1.3"/><circle class="grid" cx="132" cy="506" r="1.3"/><circle class="grid" cx="132" cy="528" r="1.3"/><circle class="grid" cx="132" cy="550" r="1.3"/><circle class="grid" cx="154" cy="0" r="1.3"/><circle class="grid" cx="154" cy="22" r="1.3"/><circle class="grid" cx="154" cy="44" r="1.3"/><circle class="grid" cx="154" cy="66" r="1.3"/><circle class="grid" cx="154" cy="88" r="1.3"/><circle class="grid" cx="154" cy="110" r="1.3"/><circle class="grid" cx="154" cy="132" r="1.3"/><circle class="grid" cx="154" cy="154" r="1.3"/><circle class="grid" cx="154" cy="176" r="1.3"/><circle class="grid" cx="154" cy="198" r="1.3"/><circle class="grid" cx="154" cy="220" r="1.3"/><circle class="grid" cx="154" cy="242" r="1.3"/><circle class="grid" cx="154" cy="264" r="1.3"/><circle class="grid" cx="154" cy="286" r="1.3"/><circle class="grid" cx="154" cy="308" r="1.3"/><circle class="grid" cx="154" cy="330" r="1.3"/><circle class="grid" cx="154" cy="352" r="1.3"/><circle class="grid" cx="154" cy="374" r="1.3"/><circle class="grid" cx="154" cy="396" r="1.3"/><circle class="grid" cx="154" cy="418" r="1.3"/><circle class="grid" cx="154" cy="440" r="1.3"/><circle class="grid" cx="154" cy="462" r="1.3"/><circle class="grid" cx="154" cy="484" r="1.3"/><circle class="grid" cx="154" cy="506" r="1.3"/><circle class="grid" cx="154" cy="528" r="1.3"/><circle class="grid" cx="154" cy="550" r="1.3"/><circle class="grid" cx="176" cy="0" r="1.3"/><circle class="grid" cx="176" cy="22" r="1.3"/><circle class="grid" cx="176" cy="44" r="1.3"/><circle class="grid" cx="176" cy="66" r="1.3"/><circle class="grid" cx="176" cy="88" r="1.3"/><circle class="grid" cx="176" cy="110" r="1.3"/><circle class="grid" cx="176" cy="132" r="1.3"/><circle class="grid" cx="176" cy="154" r="1.3"/><circle class="grid" cx="176" cy="176" r="1.3"/><circle class="grid" cx="176" cy="198" r="1.3"/><circle class="grid" cx="176" cy="220" r="1.3"/><circle class="grid" cx="176" cy="242" r="1.3"/><circle class="grid" cx="176" cy="264" r="1.3"/><circle class="grid" cx="176" cy="286" r="1.3"/><circle class="grid" cx="176" cy="308" r="1.3"/><circle class="grid" cx="176" cy="330" r="1.3"/><circle class="grid" cx="176" cy="352" r="1.3"/><circle class="grid" cx="176" cy="374" r="1.3"/><circle class="grid" cx="176" cy="396" r="1.3"/><circle class="grid" cx="176" cy="418" r="1.3"/><circle class="grid" cx="176" cy="440" r="1.3"/><circle class="grid" cx="176" cy="462" r="1.3"/><circle class="grid" cx="176" cy="484" r="1.3"/><circle class="grid" cx="176" cy="506" r="1.3"/><circle class="grid" cx="176" cy="528" r="1.3"/><circle class="grid" cx="176" cy="550" r="1.3"/><circle class="grid" cx="198" cy="0" r="1.3"/><circle class="grid" cx="198" cy="22" r="1.3"/><circle class="grid" cx="198" cy="44" r="1.3"/><circle class="grid" cx="198" cy="66" r="1.3"/><circle class="grid" cx="198" cy="88" r="1.3"/><circle class="grid" cx="198" cy="110" r="1.3"/><circle class="grid" cx="198" cy="132" r="1.3"/><circle class="grid" cx="198" cy="154" r="1.3"/><circle class="grid" cx="198" cy="176" r="1.3"/><circle class="grid" cx="198" cy="198" r="1.3"/><circle class="grid" cx="198" cy="220" r="1.3"/><circle class="grid" cx="198" cy="242" r="1.3"/><circle class="grid" cx="198" cy="264" r="1.3"/><circle class="grid" cx="198" cy="286" r="1.3"/><circle class="grid" cx="198" cy="308" r="1.3"/><circle class="grid" cx="198" cy="330" r="1.3"/><circle class="grid" cx="198" cy="352" r="1.3"/><circle class="grid" cx="198" cy="374" r="1.3"/><circle class="grid" cx="198" cy="396" r="1.3"/><circle class="grid" cx="198" cy="418" r="1.3"/><circle class="grid" cx="198" cy="440" r="1.3"/><circle class="grid" cx="198" cy="462" r="1.3"/><circle class="grid" cx="198" cy="484" r="1.3"/><circle class="grid" cx="198" cy="506" r="1.3"/><circle class="grid" cx="198" cy="528" r="1.3"/><circle class="grid" cx="198" cy="550" r="1.3"/><circle class="grid" cx="220" cy="0" r="1.3"/><circle class="grid" cx="220" cy="22" r="1.3"/><circle class="grid" cx="220" cy="44" r="1.3"/><circle class="grid" cx="220" cy="66" r="1.3"/><circle class="grid" cx="220" cy="88" r="1.3"/><circle class="grid" cx="220" cy="110" r="1.3"/><circle class="grid" cx="220" cy="132" r="1.3"/><circle class="grid" cx="220" cy="154" r="1.3"/><circle class="grid" cx="220" cy="176" r="1.3"/><circle class="grid" cx="220" cy="198" r="1.3"/><circle class="grid" cx="220" cy="220" r="1.3"/><circle class="grid" cx="220" cy="242" r="1.3"/><circle class="grid" cx="220" cy="264" r="1.3"/><circle class="grid" cx="220" cy="286" r="1.3"/><circle class="grid" cx="220" cy="308" r="1.3"/><circle class="grid" cx="220" cy="330" r="1.3"/><circle class="grid" cx="220" cy="352" r="1.3"/><circle class="grid" cx="220" cy="374" r="1.3"/><circle class="grid" cx="220" cy="396" r="1.3"/><circle class="grid" cx="220" cy="418" r="1.3"/><circle class="grid" cx="220" cy="440" r="1.3"/><circle class="grid" cx="220" cy="462" r="1.3"/><circle class="grid" cx="220" cy="484" r="1.3"/><circle class="grid" cx="220" cy="506" r="1.3"/><circle class="grid" cx="220" cy="528" r="1.3"/><circle class="grid" cx="220" cy="550" r="1.3"/><circle class="grid" cx="242" cy="0" r="1.3"/><circle class="grid" cx="242" cy="22" r="1.3"/><circle class="grid" cx="242" cy="44" r="1.3"/><circle class="grid" cx="242" cy="66" r="1.3"/><circle class="grid" cx="242" cy="88" r="1.3"/><circle class="grid" cx="242" cy="110" r="1.3"/><circle class="grid" cx="242" cy="132" r="1.3"/><circle class="grid" cx="242" cy="154" r="1.3"/><circle class="grid" cx="242" cy="176" r="1.3"/><circle class="grid" cx="242" cy="198" r="1.3"/><circle class="grid" cx="242" cy="220" r="1.3"/><circle class="grid" cx="242" cy="242" r="1.3"/><circle class="grid" cx="242" cy="264" r="1.3"/><circle class="grid" cx="242" cy="286" r="1.3"/><circle class="grid" cx="242" cy="308" r="1.3"/><circle class="grid" cx="242" cy="330" r="1.3"/><circle class="grid" cx="242" cy="352" r="1.3"/><circle class="grid" cx="242" cy="374" r="1.3"/><circle class="grid" cx="242" cy="396" r="1.3"/><circle class="grid" cx="242" cy="418" r="1.3"/><circle class="grid" cx="242" cy="440" r="1.3"/><circle class="grid" cx="242" cy="462" r="1.3"/><circle class="grid" cx="242" cy="484" r="1.3"/><circle class="grid" cx="242" cy="506" r="1.3"/><circle class="grid" cx="242" cy="528" r="1.3"/><circle class="grid" cx="242" cy="550" r="1.3"/><circle class="grid" cx="264" cy="0" r="1.3"/><circle class="grid" cx="264" cy="22" r="1.3"/><circle class="grid" cx="264" cy="44" r="1.3"/><circle class="grid" cx="264" cy="66" r="1.3"/><circle class="grid" cx="264" cy="88" r="1.3"/><circle class="grid" cx="264" cy="110" r="1.3"/><circle class="grid" cx="264" cy="132" r="1.3"/><circle class="grid" cx="264" cy="154" r="1.3"/><circle class="grid" cx="264" cy="176" r="1.3"/><circle class="grid" cx="264" cy="198" r="1.3"/><circle class="grid" cx="264" cy="220" r="1.3"/><circle class="grid" cx="264" cy="242" r="1.3"/><circle class="grid" cx="264" cy="264" r="1.3"/><circle class="grid" cx="264" cy="286" r="1.3"/><circle class="grid" cx="264" cy="308" r="1.3"/><circle class="grid" cx="264" cy="330" r="1.3"/><circle class="grid" cx="264" cy="352" r="1.3"/><circle class="grid" cx="264" cy="374" r="1.3"/><circle class="grid" cx="264" cy="396" r="1.3"/><circle class="grid" cx="264" cy="418" r="1.3"/><circle class="grid" cx="264" cy="440" r="1.3"/><circle class="grid" cx="264" cy="462" r="1.3"/><circle class="grid" cx="264" cy="484" r="1.3"/><circle class="grid" cx="264" cy="506" r="1.3"/><circle class="grid" cx="264" cy="528" r="1.3"/><circle class="grid" cx="264" cy="550" r="1.3"/><circle class="grid" cx="286" cy="0" r="1.3"/><circle class="grid" cx="286" cy="22" r="1.3"/><circle class="grid" cx="286" cy="44" r="1.3"/><circle class="grid" cx="286" cy="66" r="1.3"/><circle class="grid" cx="286" cy="88" r="1.3"/><circle class="grid" cx="286" cy="110" r="1.3"/><circle class="grid" cx="286" cy="132" r="1.3"/><circle class="grid" cx="286" cy="154" r="1.3"/><circle class="grid" cx="286" cy="176" r="1.3"/><circle class="grid" cx="286" cy="198" r="1.3"/><circle class="grid" cx="286" cy="220" r="1.3"/><circle class="grid" cx="286" cy="242" r="1.3"/><circle class="grid" cx="286" cy="264" r="1.3"/><circle class="grid" cx="286" cy="286" r="1.3"/><circle class="grid" cx="286" cy="308" r="1.3"/><circle class="grid" cx="286" cy="330" r="1.3"/><circle class="grid" cx="286" cy="352" r="1.3"/><circle class="grid" cx="286" cy="374" r="1.3"/><circle class="grid" cx="286" cy="396" r="1.3"/><circle class="grid" cx="286" cy="418" r="1.3"/><circle class="grid" cx="286" cy="440" r="1.3"/><circle class="grid" cx="286" cy="462" r="1.3"/><circle class="grid" cx="286" cy="484" r="1.3"/><circle class="grid" cx="286" cy="506" r="1.3"/><circle class="grid" cx="286" cy="528" r="1.3"/><circle class="grid" cx="286" cy="550" r="1.3"/><circle class="grid" cx="308" cy="0" r="1.3"/><circle class="grid" cx="308" cy="22" r="1.3"/><circle class="grid" cx="308" cy="44" r="1.3"/><circle class="grid" cx="308" cy="66" r="1.3"/><circle class="grid" cx="308" cy="88" r="1.3"/><circle class="grid" cx="308" cy="110" r="1.3"/><circle class="grid" cx="308" cy="132" r="1.3"/><circle class="grid" cx="308" cy="154" r="1.3"/><circle class="grid" cx="308" cy="176" r="1.3"/><circle class="grid" cx="308" cy="198" r="1.3"/><circle class="grid" cx="308" cy="220" r="1.3"/><circle class="grid" cx="308" cy="242" r="1.3"/><circle class="grid" cx="308" cy="264" r="1.3"/><circle class="grid" cx="308" cy="286" r="1.3"/><circle class="grid" cx="308" cy="308" r="1.3"/><circle class="grid" cx="308" cy="330" r="1.3"/><circle class="grid" cx="308" cy="352" r="1.3"/><circle class="grid" cx="308" cy="374" r="1.3"/><circle class="grid" cx="308" cy="396" r="1.3"/><circle class="grid" cx="308" cy="418" r="1.3"/><circle class="grid" cx="308" cy="440" r="1.3"/><circle class="grid" cx="308" cy="462" r="1.3"/><circle class="grid" cx="308" cy="484" r="1.3"/><circle class="grid" cx="308" cy="506" r="1.3"/><circle class="grid" cx="308" cy="528" r="1.3"/><circle class="grid" cx="308" cy="550" r="1.3"/><circle class="grid" cx="330" cy="0" r="1.3"/><circle class="grid" cx="330" cy="22" r="1.3"/><circle class="grid" cx="330" cy="44" r="1.3"/><circle class="grid" cx="330" cy="66" r="1.3"/><circle class="grid" cx="330" cy="88" r="1.3"/><circle class="grid" cx="330" cy="110" r="1.3"/><circle class="grid" cx="330" cy="132" r="1.3"/><circle class="grid" cx="330" cy="154" r="1.3"/><circle class="grid" cx="330" cy="176" r="1.3"/><circle class="grid" cx="330" cy="198" r="1.3"/><circle class="grid" cx="330" cy="220" r="1.3"/><circle class="grid" cx="330" cy="242" r="1.3"/><circle class="grid" cx="330" cy="264" r="1.3"/><circle class="grid" cx="330" cy="286" r="1.3"/><circle class="grid" cx="330" cy="308" r="1.3"/><circle class="grid" cx="330" cy="330" r="1.3"/><circle class="grid" cx="330" cy="352" r="1.3"/><circle class="grid" cx="330" cy="374" r="1.3"/><circle class="grid" cx="330" cy="396" r="1.3"/><circle class="grid" cx="330" cy="418" r="1.3"/><circle class="grid" cx="330" cy="440" r="1.3"/><circle class="grid" cx="330" cy="462" r="1.3"/><circle class="grid" cx="330" cy="484" r="1.3"/><circle class="grid" cx="330" cy="506" r="1.3"/><circle class="grid" cx="330" cy="528" r="1.3"/><circle class="grid" cx="330" cy="550" r="1.3"/><circle class="grid" cx="352" cy="0" r="1.3"/><circle class="grid" cx="352" cy="22" r="1.3"/><circle class="grid" cx="352" cy="44" r="1.3"/><circle class="grid" cx="352" cy="66" r="1.3"/><circle class="grid" cx="352" cy="88" r="1.3"/><circle class="grid" cx="352" cy="110" r="1.3"/><circle class="grid" cx="352" cy="132" r="1.3"/><circle class="grid" cx="352" cy="154" r="1.3"/><circle class="grid" cx="352" cy="176" r="1.3"/><circle class="grid" cx="352" cy="198" r="1.3"/><circle class="grid" cx="352" cy="220" r="1.3"/><circle class="grid" cx="352" cy="242" r="1.3"/><circle class="grid" cx="352" cy="264" r="1.3"/><circle class="grid" cx="352" cy="286" r="1.3"/><circle class="grid" cx="352" cy="308" r="1.3"/><circle class="grid" cx="352" cy="330" r="1.3"/><circle class="grid" cx="352" cy="352" r="1.3"/><circle class="grid" cx="352" cy="374" r="1.3"/><circle class="grid" cx="352" cy="396" r="1.3"/><circle class="grid" cx="352" cy="418" r="1.3"/><circle class="grid" cx="352" cy="440" r="1.3"/><circle class="grid" cx="352" cy="462" r="1.3"/><circle class="grid" cx="352" cy="484" r="1.3"/><circle class="grid" cx="352" cy="506" r="1.3"/><circle class="grid" cx="352" cy="528" r="1.3"/><circle class="grid" cx="352" cy="550" r="1.3"/><circle class="grid" cx="374" cy="0" r="1.3"/><circle class="grid" cx="374" cy="22" r="1.3"/><circle class="grid" cx="374" cy="44" r="1.3"/><circle class="grid" cx="374" cy="66" r="1.3"/><circle class="grid" cx="374" cy="88" r="1.3"/><circle class="grid" cx="374" cy="110" r="1.3"/><circle class="grid" cx="374" cy="132" r="1.3"/><circle class="grid" cx="374" cy="154" r="1.3"/><circle class="grid" cx="374" cy="176" r="1.3"/><circle class="grid" cx="374" cy="198" r="1.3"/><circle class="grid" cx="374" cy="220" r="1.3"/><circle class="grid" cx="374" cy="242" r="1.3"/><circle class="grid" cx="374" cy="264" r="1.3"/><circle class="grid" cx="374" cy="286" r="1.3"/><circle class="grid" cx="374" cy="308" r="1.3"/><circle class="grid" cx="374" cy="330" r="1.3"/><circle class="grid" cx="374" cy="352" r="1.3"/><circle class="grid" cx="374" cy="374" r="1.3"/><circle class="grid" cx="374" cy="396" r="1.3"/><circle class="grid" cx="374" cy="418" r="1.3"/><circle class="grid" cx="374" cy="440" r="1.3"/><circle class="grid" cx="374" cy="462" r="1.3"/><circle class="grid" cx="374" cy="484" r="1.3"/><circle class="grid" cx="374" cy="506" r="1.3"/><circle class="grid" cx="374" cy="528" r="1.3"/><circle class="grid" cx="374" cy="550" r="1.3"/><circle class="grid" cx="396" cy="0" r="1.3"/><circle class="grid" cx="396" cy="22" r="1.3"/><circle class="grid" cx="396" cy="44" r="1.3"/><circle class="grid" cx="396" cy="66" r="1.3"/><circle class="grid" cx="396" cy="88" r="1.3"/><circle class="grid" cx="396" cy="110" r="1.3"/><circle class="grid" cx="396" cy="132" r="1.3"/><circle class="grid" cx="396" cy="154" r="1.3"/><circle class="grid" cx="396" cy="176" r="1.3"/><circle class="grid" cx="396" cy="198" r="1.3"/><circle class="grid" cx="396" cy="220" r="1.3"/><circle class="grid" cx="396" cy="242" r="1.3"/><circle class="grid" cx="396" cy="264" r="1.3"/><circle class="grid" cx="396" cy="286" r="1.3"/><circle class="grid" cx="396" cy="308" r="1.3"/><circle class="grid" cx="396" cy="330" r="1.3"/><circle class="grid" cx="396" cy="352" r="1.3"/><circle class="grid" cx="396" cy="374" r="1.3"/><circle class="grid" cx="396" cy="396" r="1.3"/><circle class="grid" cx="396" cy="418" r="1.3"/><circle class="grid" cx="396" cy="440" r="1.3"/><circle class="grid" cx="396" cy="462" r="1.3"/><circle class="grid" cx="396" cy="484" r="1.3"/><circle class="grid" cx="396" cy="506" r="1.3"/><circle class="grid" cx="396" cy="528" r="1.3"/><circle class="grid" cx="396" cy="550" r="1.3"/><circle class="grid" cx="418" cy="0" r="1.3"/><circle class="grid" cx="418" cy="22" r="1.3"/><circle class="grid" cx="418" cy="44" r="1.3"/><circle class="grid" cx="418" cy="66" r="1.3"/><circle class="grid" cx="418" cy="88" r="1.3"/><circle class="grid" cx="418" cy="110" r="1.3"/><circle class="grid" cx="418" cy="132" r="1.3"/><circle class="grid" cx="418" cy="154" r="1.3"/><circle class="grid" cx="418" cy="176" r="1.3"/><circle class="grid" cx="418" cy="198" r="1.3"/><circle class="grid" cx="418" cy="220" r="1.3"/><circle class="grid" cx="418" cy="242" r="1.3"/><circle class="grid" cx="418" cy="264" r="1.3"/><circle class="grid" cx="418" cy="286" r="1.3"/><circle class="grid" cx="418" cy="308" r="1.3"/><circle class="grid" cx="418" cy="330" r="1.3"/><circle class="grid" cx="418" cy="352" r="1.3"/><circle class="grid" cx="418" cy="374" r="1.3"/><circle class="grid" cx="418" cy="396" r="1.3"/><circle class="grid" cx="418" cy="418" r="1.3"/><circle class="grid" cx="418" cy="440" r="1.3"/><circle class="grid" cx="418" cy="462" r="1.3"/><circle class="grid" cx="418" cy="484" r="1.3"/><circle class="grid" cx="418" cy="506" r="1.3"/><circle class="grid" cx="418" cy="528" r="1.3"/><circle class="grid" cx="418" cy="550" r="1.3"/><circle class="grid" cx="440" cy="0" r="1.3"/><circle class="grid" cx="440" cy="22" r="1.3"/><circle class="grid" cx="440" cy="44" r="1.3"/><circle class="grid" cx="440" cy="66" r="1.3"/><circle class="grid" cx="440" cy="88" r="1.3"/><circle class="grid" cx="440" cy="110" r="1.3"/><circle class="grid" cx="440" cy="132" r="1.3"/><circle class="grid" cx="440" cy="154" r="1.3"/><circle class="grid" cx="440" cy="176" r="1.3"/><circle class="grid" cx="440" cy="198" r="1.3"/><circle class="grid" cx="440" cy="220" r="1.3"/><circle class="grid" cx="440" cy="242" r="1.3"/><circle class="grid" cx="440" cy="264" r="1.3"/><circle class="grid" cx="440" cy="286" r="1.3"/><circle class="grid" cx="440" cy="308" r="1.3"/><circle class="grid" cx="440" cy="330" r="1.3"/><circle class="grid" cx="440" cy="352" r="1.3"/><circle class="grid" cx="440" cy="374" r="1.3"/><circle class="grid" cx="440" cy="396" r="1.3"/><circle class="grid" cx="440" cy="418" r="1.3"/><circle class="grid" cx="440" cy="440" r="1.3"/><circle class="grid" cx="440" cy="462" r="1.3"/><circle class="grid" cx="440" cy="484" r="1.3"/><circle class="grid" cx="440" cy="506" r="1.3"/><circle class="grid" cx="440" cy="528" r="1.3"/><circle class="grid" cx="440" cy="550" r="1.3"/><circle class="grid" cx="462" cy="0" r="1.3"/><circle class="grid" cx="462" cy="22" r="1.3"/><circle class="grid" cx="462" cy="44" r="1.3"/><circle class="grid" cx="462" cy="66" r="1.3"/><circle class="grid" cx="462" cy="88" r="1.3"/><circle class="grid" cx="462" cy="110" r="1.3"/><circle class="grid" cx="462" cy="132" r="1.3"/><circle class="grid" cx="462" cy="154" r="1.3"/><circle class="grid" cx="462" cy="176" r="1.3"/><circle class="grid" cx="462" cy="198" r="1.3"/><circle class="grid" cx="462" cy="220" r="1.3"/><circle class="grid" cx="462" cy="242" r="1.3"/><circle class="grid" cx="462" cy="264" r="1.3"/><circle class="grid" cx="462" cy="286" r="1.3"/><circle class="grid" cx="462" cy="308" r="1.3"/><circle class="grid" cx="462" cy="330" r="1.3"/><circle class="grid" cx="462" cy="352" r="1.3"/><circle class="grid" cx="462" cy="374" r="1.3"/><circle class="grid" cx="462" cy="396" r="1.3"/><circle class="grid" cx="462" cy="418" r="1.3"/><circle class="grid" cx="462" cy="440" r="1.3"/><circle class="grid" cx="462" cy="462" r="1.3"/><circle class="grid" cx="462" cy="484" r="1.3"/><circle class="grid" cx="462" cy="506" r="1.3"/><circle class="grid" cx="462" cy="528" r="1.3"/><circle class="grid" cx="462" cy="550" r="1.3"/><circle class="grid" cx="484" cy="0" r="1.3"/><circle class="grid" cx="484" cy="22" r="1.3"/><circle class="grid" cx="484" cy="44" r="1.3"/><circle class="grid" cx="484" cy="66" r="1.3"/><circle class="grid" cx="484" cy="88" r="1.3"/><circle class="grid" cx="484" cy="110" r="1.3"/><circle class="grid" cx="484" cy="132" r="1.3"/><circle class="grid" cx="484" cy="154" r="1.3"/><circle class="grid" cx="484" cy="176" r="1.3"/><circle class="grid" cx="484" cy="198" r="1.3"/><circle class="grid" cx="484" cy="220" r="1.3"/><circle class="grid" cx="484" cy="242" r="1.3"/><circle class="grid" cx="484" cy="264" r="1.3"/><circle class="grid" cx="484" cy="286" r="1.3"/><circle class="grid" cx="484" cy="308" r="1.3"/><circle class="grid" cx="484" cy="330" r="1.3"/><circle class="grid" cx="484" cy="352" r="1.3"/><circle class="grid" cx="484" cy="374" r="1.3"/><circle class="grid" cx="484" cy="396" r="1.3"/><circle class="grid" cx="484" cy="418" r="1.3"/><circle class="grid" cx="484" cy="440" r="1.3"/><circle class="grid" cx="484" cy="462" r="1.3"/><circle class="grid" cx="484" cy="484" r="1.3"/><circle class="grid" cx="484" cy="506" r="1.3"/><circle class="grid" cx="484" cy="528" r="1.3"/><circle class="grid" cx="484" cy="550" r="1.3"/><circle class="grid" cx="506" cy="0" r="1.3"/><circle class="grid" cx="506" cy="22" r="1.3"/><circle class="grid" cx="506" cy="44" r="1.3"/><circle class="grid" cx="506" cy="66" r="1.3"/><circle class="grid" cx="506" cy="88" r="1.3"/><circle class="grid" cx="506" cy="110" r="1.3"/><circle class="grid" cx="506" cy="132" r="1.3"/><circle class="grid" cx="506" cy="154" r="1.3"/><circle class="grid" cx="506" cy="176" r="1.3"/><circle class="grid" cx="506" cy="198" r="1.3"/><circle class="grid" cx="506" cy="220" r="1.3"/><circle class="grid" cx="506" cy="242" r="1.3"/><circle class="grid" cx="506" cy="264" r="1.3"/><circle class="grid" cx="506" cy="286" r="1.3"/><circle class="grid" cx="506" cy="308" r="1.3"/><circle class="grid" cx="506" cy="330" r="1.3"/><circle class="grid" cx="506" cy="352" r="1.3"/><circle class="grid" cx="506" cy="374" r="1.3"/><circle class="grid" cx="506" cy="396" r="1.3"/><circle class="grid" cx="506" cy="418" r="1.3"/><circle class="grid" cx="506" cy="440" r="1.3"/><circle class="grid" cx="506" cy="462" r="1.3"/><circle class="grid" cx="506" cy="484" r="1.3"/><circle class="grid" cx="506" cy="506" r="1.3"/><circle class="grid" cx="506" cy="528" r="1.3"/><circle class="grid" cx="506" cy="550" r="1.3"/><circle class="grid" cx="528" cy="0" r="1.3"/><circle class="grid" cx="528" cy="22" r="1.3"/><circle class="grid" cx="528" cy="44" r="1.3"/><circle class="grid" cx="528" cy="66" r="1.3"/><circle class="grid" cx="528" cy="88" r="1.3"/><circle class="grid" cx="528" cy="110" r="1.3"/><circle class="grid" cx="528" cy="132" r="1.3"/><circle class="grid" cx="528" cy="154" r="1.3"/><circle class="grid" cx="528" cy="176" r="1.3"/><circle class="grid" cx="528" cy="198" r="1.3"/><circle class="grid" cx="528" cy="220" r="1.3"/><circle class="grid" cx="528" cy="242" r="1.3"/><circle class="grid" cx="528" cy="264" r="1.3"/><circle class="grid" cx="528" cy="286" r="1.3"/><circle class="grid" cx="528" cy="308" r="1.3"/><circle class="grid" cx="528" cy="330" r="1.3"/><circle class="grid" cx="528" cy="352" r="1.3"/><circle class="grid" cx="528" cy="374" r="1.3"/><circle class="grid" cx="528" cy="396" r="1.3"/><circle class="grid" cx="528" cy="418" r="1.3"/><circle class="grid" cx="528" cy="440" r="1.3"/><circle class="grid" cx="528" cy="462" r="1.3"/><circle class="grid" cx="528" cy="484" r="1.3"/><circle class="grid" cx="528" cy="506" r="1.3"/><circle class="grid" cx="528" cy="528" r="1.3"/><circle class="grid" cx="528" cy="550" r="1.3"/><circle class="grid" cx="550" cy="0" r="1.3"/><circle class="grid" cx="550" cy="22" r="1.3"/><circle class="grid" cx="550" cy="44" r="1.3"/><circle class="grid" cx="550" cy="66" r="1.3"/><circle class="grid" cx="550" cy="88" r="1.3"/><circle class="grid" cx="550" cy="110" r="1.3"/><circle class="grid" cx="550" cy="132" r="1.3"/><circle class="grid" cx="550" cy="154" r="1.3"/><circle class="grid" cx="550" cy="176" r="1.3"/><circle class="grid" cx="550" cy="198" r="1.3"/><circle class="grid" cx="550" cy="220" r="1.3"/><circle class="grid" cx="550" cy="242" r="1.3"/><circle class="grid" cx="550" cy="264" r="1.3"/><circle class="grid" cx="550" cy="286" r="1.3"/><circle class="grid" cx="550" cy="308" r="1.3"/><circle class="grid" cx="550" cy="330" r="1.3"/><circle class="grid" cx="550" cy="352" r="1.3"/><circle class="grid" cx="550" cy="374" r="1.3"/><circle class="grid" cx="550" cy="396" r="1.3"/><circle class="grid" cx="550" cy="418" r="1.3"/><circle class="grid" cx="550" cy="440" r="1.3"/><circle class="grid" cx="550" cy="462" r="1.3"/><circle class="grid" cx="550" cy="484" r="1.3"/><circle class="grid" cx="550" cy="506" r="1.3"/><circle class="grid" cx="550" cy="528" r="1.3"/><circle class="grid" cx="550" cy="550" r="1.3"/><circle class="grid" cx="572" cy="0" r="1.3"/><circle class="grid" cx="572" cy="22" r="1.3"/><circle class="grid" cx="572" cy="44" r="1.3"/><circle class="grid" cx="572" cy="66" r="1.3"/><circle class="grid" cx="572" cy="88" r="1.3"/><circle class="grid" cx="572" cy="110" r="1.3"/><circle class="grid" cx="572" cy="132" r="1.3"/><circle class="grid" cx="572" cy="154" r="1.3"/><circle class="grid" cx="572" cy="176" r="1.3"/><circle class="grid" cx="572" cy="198" r="1.3"/><circle class="grid" cx="572" cy="220" r="1.3"/><circle class="grid" cx="572" cy="242" r="1.3"/><circle class="grid" cx="572" cy="264" r="1.3"/><circle class="grid" cx="572" cy="286" r="1.3"/><circle class="grid" cx="572" cy="308" r="1.3"/><circle class="grid" cx="572" cy="330" r="1.3"/><circle class="grid" cx="572" cy="352" r="1.3"/><circle class="grid" cx="572" cy="374" r="1.3"/><circle class="grid" cx="572" cy="396" r="1.3"/><circle class="grid" cx="572" cy="418" r="1.3"/><circle class="grid" cx="572" cy="440" r="1.3"/><circle class="grid" cx="572" cy="462" r="1.3"/><circle class="grid" cx="572" cy="484" r="1.3"/><circle class="grid" cx="572" cy="506" r="1.3"/><circle class="grid" cx="572" cy="528" r="1.3"/><circle class="grid" cx="572" cy="550" r="1.3"/><circle class="grid" cx="594" cy="0" r="1.3"/><circle class="grid" cx="594" cy="22" r="1.3"/><circle class="grid" cx="594" cy="44" r="1.3"/><circle class="grid" cx="594" cy="66" r="1.3"/><circle class="grid" cx="594" cy="88" r="1.3"/><circle class="grid" cx="594" cy="110" r="1.3"/><circle class="grid" cx="594" cy="132" r="1.3"/><circle class="grid" cx="594" cy="154" r="1.3"/><circle class="grid" cx="594" cy="176" r="1.3"/><circle class="grid" cx="594" cy="198" r="1.3"/><circle class="grid" cx="594" cy="220" r="1.3"/><circle class="grid" cx="594" cy="242" r="1.3"/><circle class="grid" cx="594" cy="264" r="1.3"/><circle class="grid" cx="594" cy="286" r="1.3"/><circle class="grid" cx="594" cy="308" r="1.3"/><circle class="grid" cx="594" cy="330" r="1.3"/><circle class="grid" cx="594" cy="352" r="1.3"/><circle class="grid" cx="594" cy="374" r="1.3"/><circle class="grid" cx="594" cy="396" r="1.3"/><circle class="grid" cx="594" cy="418" r="1.3"/><circle class="grid" cx="594" cy="440" r="1.3"/><circle class="grid" cx="594" cy="462" r="1.3"/><circle class="grid" cx="594" cy="484" r="1.3"/><circle class="grid" cx="594" cy="506" r="1.3"/><circle class="grid" cx="594" cy="528" r="1.3"/><circle class="grid" cx="594" cy="550" r="1.3"/><circle class="grid" cx="616" cy="0" r="1.3"/><circle class="grid" cx="616" cy="22" r="1.3"/><circle class="grid" cx="616" cy="44" r="1.3"/><circle class="grid" cx="616" cy="66" r="1.3"/><circle class="grid" cx="616" cy="88" r="1.3"/><circle class="grid" cx="616" cy="110" r="1.3"/><circle class="grid" cx="616" cy="132" r="1.3"/><circle class="grid" cx="616" cy="154" r="1.3"/><circle class="grid" cx="616" cy="176" r="1.3"/><circle class="grid" cx="616" cy="198" r="1.3"/><circle class="grid" cx="616" cy="220" r="1.3"/><circle class="grid" cx="616" cy="242" r="1.3"/><circle class="grid" cx="616" cy="264" r="1.3"/><circle class="grid" cx="616" cy="286" r="1.3"/><circle class="grid" cx="616" cy="308" r="1.3"/><circle class="grid" cx="616" cy="330" r="1.3"/><circle class="grid" cx="616" cy="352" r="1.3"/><circle class="grid" cx="616" cy="374" r="1.3"/><circle class="grid" cx="616" cy="396" r="1.3"/><circle class="grid" cx="616" cy="418" r="1.3"/><circle class="grid" cx="616" cy="440" r="1.3"/><circle class="grid" cx="616" cy="462" r="1.3"/><circle class="grid" cx="616" cy="484" r="1.3"/><circle class="grid" cx="616" cy="506" r="1.3"/><circle class="grid" cx="616" cy="528" r="1.3"/><circle class="grid" cx="616" cy="550" r="1.3"/><circle class="grid" cx="638" cy="0" r="1.3"/><circle class="grid" cx="638" cy="22" r="1.3"/><circle class="grid" cx="638" cy="44" r="1.3"/><circle class="grid" cx="638" cy="66" r="1.3"/><circle class="grid" cx="638" cy="88" r="1.3"/><circle class="grid" cx="638" cy="110" r="1.3"/><circle class="grid" cx="638" cy="132" r="1.3"/><circle class="grid" cx="638" cy="154" r="1.3"/><circle class="grid" cx="638" cy="176" r="1.3"/><circle class="grid" cx="638" cy="198" r="1.3"/><circle class="grid" cx="638" cy="220" r="1.3"/><circle class="grid" cx="638" cy="242" r="1.3"/><circle class="grid" cx="638" cy="264" r="1.3"/><circle class="grid" cx="638" cy="286" r="1.3"/><circle class="grid" cx="638" cy="308" r="1.3"/><circle class="grid" cx="638" cy="330" r="1.3"/><circle class="grid" cx="638" cy="352" r="1.3"/><circle class="grid" cx="638" cy="374" r="1.3"/><circle class="grid" cx="638" cy="396" r="1.3"/><circle class="grid" cx="638" cy="418" r="1.3"/><circle class="grid" cx="638" cy="440" r="1.3"/><circle class="grid" cx="638" cy="462" r="1.3"/><circle class="grid" cx="638" cy="484" r="1.3"/><circle class="grid" cx="638" cy="506" r="1.3"/><circle class="grid" cx="638" cy="528" r="1.3"/><circle class="grid" cx="638" cy="550" r="1.3"/><circle class="grid" cx="660" cy="0" r="1.3"/><circle class="grid" cx="660" cy="22" r="1.3"/><circle class="grid" cx="660" cy="44" r="1.3"/><circle class="grid" cx="660" cy="66" r="1.3"/><circle class="grid" cx="660" cy="88" r="1.3"/><circle class="grid" cx="660" cy="110" r="1.3"/><circle class="grid" cx="660" cy="132" r="1.3"/><circle class="grid" cx="660" cy="154" r="1.3"/><circle class="grid" cx="660" cy="176" r="1.3"/><circle class="grid" cx="660" cy="198" r="1.3"/><circle class="grid" cx="660" cy="220" r="1.3"/><circle class="grid" cx="660" cy="242" r="1.3"/><circle class="grid" cx="660" cy="264" r="1.3"/><circle class="grid" cx="660" cy="286" r="1.3"/><circle class="grid" cx="660" cy="308" r="1.3"/><circle class="grid" cx="660" cy="330" r="1.3"/><circle class="grid" cx="660" cy="352" r="1.3"/><circle class="grid" cx="660" cy="374" r="1.3"/><circle class="grid" cx="660" cy="396" r="1.3"/><circle class="grid" cx="660" cy="418" r="1.3"/><circle class="grid" cx="660" cy="440" r="1.3"/><circle class="grid" cx="660" cy="462" r="1.3"/><circle class="grid" cx="660" cy="484" r="1.3"/><circle class="grid" cx="660" cy="506" r="1.3"/><circle class="grid" cx="660" cy="528" r="1.3"/><circle class="grid" cx="660" cy="550" r="1.3"/><circle class="grid" cx="682" cy="0" r="1.3"/><circle class="grid" cx="682" cy="22" r="1.3"/><circle class="grid" cx="682" cy="44" r="1.3"/><circle class="grid" cx="682" cy="66" r="1.3"/><circle class="grid" cx="682" cy="88" r="1.3"/><circle class="grid" cx="682" cy="110" r="1.3"/><circle class="grid" cx="682" cy="132" r="1.3"/><circle class="grid" cx="682" cy="154" r="1.3"/><circle class="grid" cx="682" cy="176" r="1.3"/><circle class="grid" cx="682" cy="198" r="1.3"/><circle class="grid" cx="682" cy="220" r="1.3"/><circle class="grid" cx="682" cy="242" r="1.3"/><circle class="grid" cx="682" cy="264" r="1.3"/><circle class="grid" cx="682" cy="286" r="1.3"/><circle class="grid" cx="682" cy="308" r="1.3"/><circle class="grid" cx="682" cy="330" r="1.3"/><circle class="grid" cx="682" cy="352" r="1.3"/><circle class="grid" cx="682" cy="374" r="1.3"/><circle class="grid" cx="682" cy="396" r="1.3"/><circle class="grid" cx="682" cy="418" r="1.3"/><circle class="grid" cx="682" cy="440" r="1.3"/><circle class="grid" cx="682" cy="462" r="1.3"/><circle class="grid" cx="682" cy="484" r="1.3"/><circle class="grid" cx="682" cy="506" r="1.3"/><circle class="grid" cx="682" cy="528" r="1.3"/><circle class="grid" cx="682" cy="550" r="1.3"/><circle class="grid" cx="704" cy="0" r="1.3"/><circle class="grid" cx="704" cy="22" r="1.3"/><circle class="grid" cx="704" cy="44" r="1.3"/><circle class="grid" cx="704" cy="66" r="1.3"/><circle class="grid" cx="704" cy="88" r="1.3"/><circle class="grid" cx="704" cy="110" r="1.3"/><circle class="grid" cx="704" cy="132" r="1.3"/><circle class="grid" cx="704" cy="154" r="1.3"/><circle class="grid" cx="704" cy="176" r="1.3"/><circle class="grid" cx="704" cy="198" r="1.3"/><circle class="grid" cx="704" cy="220" r="1.3"/><circle class="grid" cx="704" cy="242" r="1.3"/><circle class="grid" cx="704" cy="264" r="1.3"/><circle class="grid" cx="704" cy="286" r="1.3"/><circle class="grid" cx="704" cy="308" r="1.3"/><circle class="grid" cx="704" cy="330" r="1.3"/><circle class="grid" cx="704" cy="352" r="1.3"/><circle class="grid" cx="704" cy="374" r="1.3"/><circle class="grid" cx="704" cy="396" r="1.3"/><circle class="grid" cx="704" cy="418" r="1.3"/><circle class="grid" cx="704" cy="440" r="1.3"/><circle class="grid" cx="704" cy="462" r="1.3"/><circle class="grid" cx="704" cy="484" r="1.3"/><circle class="grid" cx="704" cy="506" r="1.3"/><circle class="grid" cx="704" cy="528" r="1.3"/><circle class="grid" cx="704" cy="550" r="1.3"/><circle class="grid" cx="726" cy="0" r="1.3"/><circle class="grid" cx="726" cy="22" r="1.3"/><circle class="grid" cx="726" cy="44" r="1.3"/><circle class="grid" cx="726" cy="66" r="1.3"/><circle class="grid" cx="726" cy="88" r="1.3"/><circle class="grid" cx="726" cy="110" r="1.3"/><circle class="grid" cx="726" cy="132" r="1.3"/><circle class="grid" cx="726" cy="154" r="1.3"/><circle class="grid" cx="726" cy="176" r="1.3"/><circle class="grid" cx="726" cy="198" r="1.3"/><circle class="grid" cx="726" cy="220" r="1.3"/><circle class="grid" cx="726" cy="242" r="1.3"/><circle class="grid" cx="726" cy="264" r="1.3"/><circle class="grid" cx="726" cy="286" r="1.3"/><circle class="grid" cx="726" cy="308" r="1.3"/><circle class="grid" cx="726" cy="330" r="1.3"/><circle class="grid" cx="726" cy="352" r="1.3"/><circle class="grid" cx="726" cy="374" r="1.3"/><circle class="grid" cx="726" cy="396" r="1.3"/><circle class="grid" cx="726" cy="418" r="1.3"/><circle class="grid" cx="726" cy="440" r="1.3"/><circle class="grid" cx="726" cy="462" r="1.3"/><circle class="grid" cx="726" cy="484" r="1.3"/><circle class="grid" cx="726" cy="506" r="1.3"/><circle class="grid" cx="726" cy="528" r="1.3"/><circle class="grid" cx="726" cy="550" r="1.3"/><circle class="grid" cx="748" cy="0" r="1.3"/><circle class="grid" cx="748" cy="22" r="1.3"/><circle class="grid" cx="748" cy="44" r="1.3"/><circle class="grid" cx="748" cy="66" r="1.3"/><circle class="grid" cx="748" cy="88" r="1.3"/><circle class="grid" cx="748" cy="110" r="1.3"/><circle class="grid" cx="748" cy="132" r="1.3"/><circle class="grid" cx="748" cy="154" r="1.3"/><circle class="grid" cx="748" cy="176" r="1.3"/><circle class="grid" cx="748" cy="198" r="1.3"/><circle class="grid" cx="748" cy="220" r="1.3"/><circle class="grid" cx="748" cy="242" r="1.3"/><circle class="grid" cx="748" cy="264" r="1.3"/><circle class="grid" cx="748" cy="286" r="1.3"/><circle class="grid" cx="748" cy="308" r="1.3"/><circle class="grid" cx="748" cy="330" r="1.3"/><circle class="grid" cx="748" cy="352" r="1.3"/><circle class="grid" cx="748" cy="374" r="1.3"/><circle class="grid" cx="748" cy="396" r="1.3"/><circle class="grid" cx="748" cy="418" r="1.3"/><circle class="grid" cx="748" cy="440" r="1.3"/><circle class="grid" cx="748" cy="462" r="1.3"/><circle class="grid" cx="748" cy="484" r="1.3"/><circle class="grid" cx="748" cy="506" r="1.3"/><circle class="grid" cx="748" cy="528" r="1.3"/><circle class="grid" cx="748" cy="550" r="1.3"/><circle class="grid" cx="770" cy="0" r="1.3"/><circle class="grid" cx="770" cy="22" r="1.3"/><circle class="grid" cx="770" cy="44" r="1.3"/><circle class="grid" cx="770" cy="66" r="1.3"/><circle class="grid" cx="770" cy="88" r="1.3"/><circle class="grid" cx="770" cy="110" r="1.3"/><circle class="grid" cx="770" cy="132" r="1.3"/><circle class="grid" cx="770" cy="154" r="1.3"/><circle class="grid" cx="770" cy="176" r="1.3"/><circle class="grid" cx="770" cy="198" r="1.3"/><circle class="grid" cx="770" cy="220" r="1.3"/><circle class="grid" cx="770" cy="242" r="1.3"/><circle class="grid" cx="770" cy="264" r="1.3"/><circle class="grid" cx="770" cy="286" r="1.3"/><circle class="grid" cx="770" cy="308" r="1.3"/><circle class="grid" cx="770" cy="330" r="1.3"/><circle class="grid" cx="770" cy="352" r="1.3"/><circle class="grid" cx="770" cy="374" r="1.3"/><circle class="grid" cx="770" cy="396" r="1.3"/><circle class="grid" cx="770" cy="418" r="1.3"/><circle class="grid" cx="770" cy="440" r="1.3"/><circle class="grid" cx="770" cy="462" r="1.3"/><circle class="grid" cx="770" cy="484" r="1.3"/><circle class="grid" cx="770" cy="506" r="1.3"/><circle class="grid" cx="770" cy="528" r="1.3"/><circle class="grid" cx="770" cy="550" r="1.3"/><circle class="grid" cx="792" cy="0" r="1.3"/><circle class="grid" cx="792" cy="22" r="1.3"/><circle class="grid" cx="792" cy="44" r="1.3"/><circle class="grid" cx="792" cy="66" r="1.3"/><circle class="grid" cx="792" cy="88" r="1.3"/><circle class="grid" cx="792" cy="110" r="1.3"/><circle class="grid" cx="792" cy="132" r="1.3"/><circle class="grid" cx="792" cy="154" r="1.3"/><circle class="grid" cx="792" cy="176" r="1.3"/><circle class="grid" cx="792" cy="198" r="1.3"/><circle class="grid" cx="792" cy="220" r="1.3"/><circle class="grid" cx="792" cy="242" r="1.3"/><circle class="grid" cx="792" cy="264" r="1.3"/><circle class="grid" cx="792" cy="286" r="1.3"/><circle class="grid" cx="792" cy="308" r="1.3"/><circle class="grid" cx="792" cy="330" r="1.3"/><circle class="grid" cx="792" cy="352" r="1.3"/><circle class="grid" cx="792" cy="374" r="1.3"/><circle class="grid" cx="792" cy="396" r="1.3"/><circle class="grid" cx="792" cy="418" r="1.3"/><circle class="grid" cx="792" cy="440" r="1.3"/><circle class="grid" cx="792" cy="462" r="1.3"/><circle class="grid" cx="792" cy="484" r="1.3"/><circle class="grid" cx="792" cy="506" r="1.3"/><circle class="grid" cx="792" cy="528" r="1.3"/><circle class="grid" cx="792" cy="550" r="1.3"/><path class="arc" d="M567,327 Q595,267 623,345"/><path class="arc" d="M567,327 Q452,267 337,466"/><path class="arc" d="M567,327 Q346,37 125,97"/><path class="arc" d="M567,327 Q430,267 294,399"/><path class="arc" d="M567,327 Q526,237 485,297"/><path class="arc" d="M567,327 Q566,163 565,223"/><path class="arc" d="M567,327 Q600,108 633,168"/><path class="arc" d="M567,327 Q325,11 84,71"/><g class="node"><circle class="p" cx="567" cy="327" r="5"/><circle class="c" cx="567" cy="327" r="6"/><text x="577" y="317" text-anchor="start" direction="rtl">إسطنبول</text><text class="s" x="577" y="332" text-anchor="start" direction="rtl">المقر الرئيسي</text></g><g class="node"><circle class="p" cx="623" cy="345" r="5"/><circle class="c" cx="623" cy="345" r="4.5"/><text x="633" y="361" text-anchor="start" direction="rtl">أنقرة</text><text class="s" x="633" y="376" text-anchor="start" direction="rtl">مكتب</text></g><g class="node"><circle class="p" cx="337" cy="466" r="5"/><circle class="c" cx="337" cy="466" r="4.5"/><text x="347" y="470" text-anchor="start" direction="rtl">طرابلس</text><text class="s" x="347" y="485" text-anchor="start" direction="rtl">فرع ليبيا</text></g><g class="node"><circle class="p" cx="125" cy="97" r="5"/><circle class="c" cx="125" cy="97" r="4.5"/><text x="135" y="111" text-anchor="start" direction="rtl">المملكة المتحدة</text><text class="s" x="135" y="126" text-anchor="start" direction="rtl">التنسيق الأكاديمي</text></g><g class="node"><circle class="p" cx="294" cy="399" r="5"/><circle class="c" cx="294" cy="399" r="4.5"/><text x="284" y="389" text-anchor="end" direction="rtl">تونس</text><text class="s" x="284" y="404" text-anchor="end" direction="rtl">شريك تنفيذ</text></g><g class="node u"><circle class="p" cx="485" cy="297" r="5"/><circle class="c" cx="485" cy="297" r="4.5"/><text x="475" y="287" text-anchor="end" direction="rtl">صوفيا</text><text class="s" x="475" y="302" text-anchor="end" direction="rtl">تعاون أكاديمي</text></g><g class="node u"><circle class="p" cx="565" cy="223" r="5"/><circle class="c" cx="565" cy="223" r="4.5"/><text x="575" y="217" text-anchor="start" direction="rtl">كيشيناو</text><text class="s" x="575" y="232" text-anchor="start" direction="rtl">تعاون أكاديمي</text></g><g class="node u"><circle class="p" cx="633" cy="168" r="5"/><circle class="c" cx="633" cy="168" r="4.5"/><text x="643" y="162" text-anchor="start" direction="rtl">أوكرانيا</text><text class="s" x="643" y="177" text-anchor="start" direction="rtl">تعاون أكاديمي</text></g><g class="node u"><circle class="p" cx="84" cy="71" r="5"/><circle class="c" cx="84" cy="71" r="4.5"/><text x="74" y="59" text-anchor="end" direction="rtl">غلاسكو</text><text class="s" x="74" y="74" text-anchor="end" direction="rtl">كلية بريطانية</text></g></svg><div class="legend"><span><i></i>مكاتب GH وشريك التنفيذ</span><span><i class="u"></i>جامعات وكليات تعاونّا معها</span></div></div></div><div class="rise d1"><div class="offs"><div><b>إسطنبول</b><span>المقر الرئيسي · تصميم البرامج والتنسيق مع الشركاء</span><em>HQ</em></div><div><b>أنقرة</b><span>مكتب تركيا · مقر التأسيس عام 2014</span><em>TR</em></div><div><b>طرابلس</b><span>فرع ليبيا المعتمد والمسجل لدى وزارة الاقتصاد</span><em>LY</em></div><div><b>المملكة المتحدة</b><span>فرع التنسيق الأكاديمي والشراكة مع الكليات البريطانية</span><em>UK</em></div><div><b>تونس</b><span>شريك التنفيذ: معهد التكنولوجيات الحديثة INT</span><em>TN</em></div></div><div class="partners"><span>جامعة قسطموني</span><span>جامعة كارابوك</span><span>جامعة جوروم</span><span>جامعة يني يوزيل</span><span>جامعة إسطنبول توبكابي</span><span>جامعة Siirt</span><span>جامعة صوفيا، بلغاريا</span><span>الجامعة الأوروبية، مولدوفا</span><span>جامعة خاركيف، أوكرانيا</span><span>معهد كييف للبوليتكنيك KPI</span><span>City of Glasgow College</span><span>Forth Valley College</span><span>Middlesbrough College</span><span>TTE International</span><span>معهد التخطيط – طرابلس</span></div></div></div>
+</div></section>
+<section class="band" id="knowledge"><div class="wrap">
+ <div class="head-row rise"><div><span class="kick">AFAQ LIBYA</span><h2 class="h2">المعرفة التي تعود إليها</h2><p class="lede">مجلة «آفاق ليبيا» الاقتصادية التنموية، وأخبار الاقتصاد الليبي، يحدَّث محتواها باستمرار.</p></div><a class="link" href="magazine.html">كل المقالات <span class="arrow" aria-hidden="true">←</span></a></div>
+ <div class="mag"><a class="lead rise" href="mag-ihya.html"><img src="mag/mag-coastal-city.webp" alt="" loading="lazy" width="1536" height="1024"><div><small>الافتتاحية</small><h3>توطين الخبرة: أن تبقى المعرفة في الدار</h3><p>افتتاحية العدد الأول. عن عشر سنوات مع طلبة ليبيا، وعن فكرة واحدة نراها مفتاح النهضة: أن تأتي الخبرة إلى البلاد وتبقى فيها.</p></div></a><div class="list rise d1"><a class="it" href="mag-nahda.html"><img src="mag/mag-city-panorama.webp" alt="" loading="lazy" width="220" height="168"><span><small>ملف العدد</small><h4>محاور نهضة ليبيا: من أين نبدأ؟</h4></span></a><a class="it" href="mag-technical-education.html"><img src="mag/train-oil.webp" alt="" loading="lazy" width="220" height="168"><span><small>التنمية والمجتمع</small><h4>التعليم التقني: جسر بين المعهد والمصنع</h4></span></a><a class="it" href="mag-green.html"><img src="mag/mag-solar-field.webp" alt="" loading="lazy" width="220" height="168"><span><small>البيئة والطاقة</small><h4>النمو الأخضر: ثروة الشمس التي لا تنضب</h4></span></a><a class="it" href="mag-oracle.html"><img src="img-oracle.webp" alt="" loading="lazy" width="220" height="168"><span><small>الإدارة والتحول الرقمي</small><h4>النظام لا يكفي: حين يتبنّى الموظف التقنية</h4></span></a></div></div>
+ <div class="head-row" style="margin-top:56px"><h3 style="font-size:22px">أحدث الأخبار</h3><a class="link" href="mag-news.html">كل الأخبار <span class="arrow" aria-hidden="true">←</span></a></div>
+ <div class="newsgrid rise"><a href="mag-news.html"><small>النفط والكهرباء</small><b>كوادر ليبية تُنجز تطوير منظومة إمداد الغاز لمحطة السرير في وقت قياسي</b></a><a href="mag-news.html"><small>التحول الرقمي</small><b>إطلاق خدمة «سداد ليبيا» للدفع الإلكتروني في معرض «تقنية 2026»</b></a><a href="mag-news.html"><small>الاستثمار والصناعة</small><b>معرض «تكامل» في تاجوراء يجمع أكثر من 70 شركة ومؤسسة</b></a><a href="mag-news.html"><small>الاقتصاد</small><b>تعاون مع بنك التنمية الأفريقي لإصلاح بيئة الأعمال</b></a><a href="mag-news.html"><small>المصارف</small><b>المصرف الإسلامي الليبي يبحث التعاون مع «أريس بنك» الإسباني</b></a><a href="mag-news.html"><small>الاستثمار والاتصالات</small><b>«O3» الليبية تستثمر قرابة مليار دولار لتحويل ليبيا إلى مركز رقمي</b></a></div>
+</div></section>
+<section class="band ctaband" id="contact"><img src="mag/ist-suleymaniye.webp" alt="" loading="lazy" width="1536" height="1024"><div class="wrap">
+ <div class="rise"><h2>لنبدأ من احتياج جهتك</h2><p>أخبرنا بما تحتاجه، ونعود إليك بتصوّر أولي ونطاق عمل مقترح. التواصل بالبريد الإلكتروني أو الهاتف.</p></div>
+ <div class="cta rise d1"><a class="btn gold" href="request.html">اطلب برنامجًا أو عرضًا <span class="arrow" aria-hidden="true">←</span></a><a class="btn line ltr" href="mailto:info@ghgroup.tr"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> info@ghgroup.tr</a></div>
+</div></section>
 </main>
-
-<footer>
+<footer class="foot">
  <div class="wrap">
-  <div class="fmap">
-   <div class="fbrand">
-    <a class="brand" href="index.html"><img src="logo96.png" alt="" width="42" height="42"><span><b>GH Group</b><small>SINCE 2014</small></span></a>
-    <p>مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</p>
-    <ul style="margin-top:16px">
-     <li><a href="mailto:info@ghgroup.tr?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20GH%20Group">info@ghgroup.tr</a></li>
-     <li><a href="https://www.facebook.com/ghgrup">facebook.com/ghgrup</a></li>
-    </ul>
-   </div>
-   <div>
-    <h4>البوابات والمسارات</h4>
-    <ul>
-     <li><a href="track-academic.html">التعليم العالي والماجستير</a></li>
-     <li><a href="track-professional.html">التأهيل والدبلومات المهنية</a></li>
-     <li><a href="track-executive.html">الدورات التنفيذية والتخصصية</a></li>
-     <li><a href="track-local.html">التدريب والتطوير داخل ليبيا</a></li>
-     <li><a href="topic.html#digital">Oracle والتحول الرقمي</a></li>
-     <li><a href="programs.html">برامج الشهادات</a></li>
-     <li><a href="programs.html#crime">برنامج مكافحة الجريمة</a></li>
-    </ul>
-   </div>
-   <div>
-    <h4>برامج نوعية</h4>
-    <ul>
-     <li><a href="topic.html#fire">مكافحة الحريق والطوارئ</a></li>
-     <li><a href="topic.html#eod">التعامل مع المتفجرات (EOD)</a></li>
-     <li><a href="topic.html#tccc">الإسعاف التكتيكي (TCCC)</a></li>
-     <li><a href="topic.html#security">الأمن الصناعي</a></li>
-     <li><a href="topic.html#hse">الصحة والسلامة والبيئة</a></li>
-     <li><a href="topic.html#smart">السلامة الذكية</a></li>
-     <li><a href="topic.html#quality">الجودة والبنية التحتية للجودة</a></li>
-     <li><a href="topic.html#applied">التدريب التطبيقي</a></li>
-    </ul>
-   </div>
-   <div>
-    <h4>المجموعة</h4>
-    <ul>
-     <li><a href="about.html">من نحن</a></li>
-     <li><a href="magazine.html">مجلة آفاق ليبيا</a></li>
-     <li><a href="mag-ihya.html">افتتاحية العدد الأول</a></li>
-     <li><a href="https://training.ghgroup.tr/GH_Training_intro.html">المنصة النفطية</a></li>
-     <li><a href="contact.html">تواصل معنا</a></li>
-     <li><a href="discover.html">كل المحتوى في صفحة واحدة</a></li>
-     <li><a href="discover.html#why">ما يميزنا</a></li>
-     <li><a href="discover.html#method">منهجنا</a></li>
-     <li><a href="discover.html#search">ابحث عن دورة</a></li>
-     <li><a href="discover.html#academic">الدراسات العليا</a></li>
-    </ul>
-   </div>
-   <div>
-    <h4>القطاعات</h4>
-    <ul class="fsectors" id="fsec">
-     <li><a href="sector.html#oil">النفط والغاز</a></li>
-     <li><a href="sector.html#power">الكهرباء</a></li>
-     <li><a href="sector.html#energy">الطاقة والطاقة المتجددة</a></li>
-     <li><a href="sector.html#bank">المصارف والمالية</a></li>
-     <li><a href="sector.html#it">التحول الرقمي وتقنية المعلومات</a></li>
-     <li><a href="sector.html#hse">الصحة والسلامة المهنية</a></li>
-     <li><a href="sector.html#quality">الجودة والمعايير والاعتماد</a></li>
-     <li><a href="sector.html#security">الأمن والجهات الأمنية</a></li>
-     <li><a href="sector.html#mgmt">الإدارة والقيادة</a></li>
-     <li><a href="sector.html#hr">الموارد البشرية</a></li>
-     <li><a href="sector.html#env">البيئة</a></li>
-     <li><a href="sector.html#maint">الصيانة والهندسة والتشغيل</a></li>
-     <li><a href="sector.html#law">القانون والعقود</a></li>
-     <li><a href="sector.html#marketing">التسويق والمبيعات وخدمة العملاء</a></li>
-     <li><a href="sector.html#edu">التعليم والتدريب</a></li>
-     <li><a href="sector.html#health">الصحة والطب</a></li>
-     <li><a href="sector.html#transport">النقل والطيران</a></li>
-     <li><a href="sector.html#lang">اللغات</a></li>
-     <li><a href="sector.html#community">التنمية المجتمعية</a></li>
-    </ul>
-   </div>
+  <div class="cols">
+   <div><a class="brand" href="index.html" style="color:#fff"><img src="logo96.png" alt="" width="42" height="42" loading="lazy"><span><b>GH Group</b><small>GH GROUP · SINCE 2014</small></span></a>
+    <p class="slogan" style="margin-top:22px">خبرة عالمية.<span>قدرات وطنية.</span></p>
+    <p style="margin-top:14px">مجموعة جي إتش للتدريب والتطوير والتخطيط والاستشارات</p></div>
+   <div><h4>البوابات</h4><ul><li><a href="gate-academic.html">التعليم العالي والدراسات العليا</a></li><li><a href="gate-professional.html">التأهيل والدبلومات المهنية</a></li><li><a href="gate-training.html">التدريب التنفيذي والتخصصي</a></li><li><a href="gate-consulting.html">الاستشارات والتطوير المؤسسي</a></li><li><a href="gate-ai.html">التقنية والذكاء الاصطناعي</a></li><li><a href="gate-sectors.html">القطاعات</a></li></ul></div>
+   <div><h4>المنصات والأدوات</h4><ul><li><a href="platforms.html">المنصات والأدوات</a></li><li><a href="https://training.ghgroup.tr/GH_Training_intro.html">منصة التدريب النفطية</a></li><li><a href="gate-training.html#finder">ابحث عن دورة</a></li><li><a href="programs.html">دليل البرامج</a></li><li><a href="magazine.html">مجلة آفاق ليبيا</a></li><li><a href="mag-news.html">أخبار ليبيا الاقتصادية</a></li></ul></div>
+   <div><h4>المجموعة</h4><ul><li><a href="about.html">من نحن</a></li><li><a href="track-academic.html">GH Academic</a></li><li><a href="track-professional.html">GH Professional</a></li><li><a href="track-executive.html">GH Executive</a></li><li><a href="track-local.html">GH Local</a></li><li><a href="discover.html">المحتوى الكامل السابق</a></li></ul></div>
+   <div><h4>تواصل</h4><ul><li><a href="mailto:info@ghgroup.tr" class="ltr">info@ghgroup.tr</a></li><li><a href="tel:+218944527000" class="ltr">+218 94 452 7000</a></li><li><a href="tel:+905054177719" class="ltr">+90 505 417 77 19</a></li><li><a href="request.html">تواصل</a></li><li><a href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener">فيسبوك</a></li></ul></div>
   </div>
-  <div class="fbottom">
-   <span>© <span id="yr">2026</span> GH Group. جميع الحقوق محفوظة.</span>
-   <span><a href="en.html">English</a> · <a href="tr.html">Türkçe</a> · <a href="ku.html">کوردی</a></span>
-  </div>
+  <div class="secs"><a href="topic.html#tccc">الإسعاف التكتيكي TCCC</a><a href="topic.html#eod">الأجسام المشبوهة EOD</a><a href="programs.html#crime">مسرح الجريمة</a><a href="topic.html#fire">مكافحة الحريق</a><a href="topic.html#security">الأمن الصناعي</a><a href="topic.html#hse">الصحة والسلامة والبيئة</a><a href="topic.html#smart">السلامة الذكية</a><a href="topic.html#quality">الجودة</a><a href="topic.html#digital">Oracle والتحول الرقمي</a><a href="topic.html#applied">التدريب التطبيقي</a></div>
+  <div class="secs"><a href="sector.html#oil">النفط والغاز</a><a href="sector.html#power">الكهرباء</a><a href="sector.html#energy">الطاقة والطاقة المتجددة</a><a href="sector.html#bank">المصارف والمالية</a><a href="sector.html#it">التحول الرقمي وتقنية المعلومات</a><a href="sector.html#hse">الصحة والسلامة المهنية</a><a href="sector.html#quality">الجودة والمعايير والاعتماد</a><a href="sector.html#security">الأمن والجهات الأمنية</a><a href="sector.html#mgmt">الإدارة والقيادة</a><a href="sector.html#hr">الموارد البشرية</a><a href="sector.html#env">البيئة</a><a href="sector.html#maint">الصيانة والهندسة والتشغيل</a><a href="sector.html#law">القانون والعقود</a><a href="sector.html#marketing">التسويق والمبيعات وخدمة العملاء</a><a href="sector.html#edu">التعليم والتدريب</a><a href="sector.html#health">الصحة والطب</a><a href="sector.html#transport">النقل والطيران</a><a href="sector.html#lang">اللغات</a><a href="sector.html#community">التنمية المجتمعية</a></div>
+  <div class="base"><span>© <span data-year>2026</span> GH Group · جميع الحقوق محفوظة.</span><span class="ltr">www.ghgroup.tr</span></div>
  </div>
 </footer>
-
-<a class="proto" href="discover.html" title="هذه نسخة تجريبية للتصور الجديد">تصور تجريبي · النسخة الكاملة ←</a>
-
-<script src="sectors.js"></script>
+<div class="fab"><a class="m" href="mailto:info@ghgroup.tr" aria-label="راسلنا بالبريد" title="راسلنا بالبريد"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a href="tel:+218944527000" aria-label="اتصل بنا" title="اتصل بنا"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg></a></div>
+<a class="proto" href="discover.html"><b>تصور تجريبي</b> · المحتوى الكامل السابق ←</a><script src="assets/gh2.js" defer></script>
 <script src="live.js" defer></script>
-<script>
-(()=>{
- const $=id=>document.getElementById(id);
- $('yr').textContent=new Date().getFullYear();
- /* الترويسة: شفافة فوق الصورة ثم داكنة عند النزول */
- const hdr=$('hdr'),onScroll=()=>hdr.classList.toggle('solid',scrollY>40||hdr.classList.contains('open'));
- addEventListener('scroll',onScroll,{passive:true});onScroll();
- const burger=$('burger');
- burger.addEventListener('click',()=>{const o=hdr.classList.toggle('open');burger.setAttribute('aria-expanded',o);onScroll();});
- $('menu').addEventListener('click',e=>{if(e.target.closest('a')){hdr.classList.remove('open');burger.setAttribute('aria-expanded','false');onScroll();}});
- /* الظهور التدريجي */
- const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'}):null;
- document.querySelectorAll('.rise').forEach(el=>io?io.observe(el):el.classList.add('in'));
- /* القطاعات: من ملف لوحة التحكم sectors.json، ثم sectors.js احتياطيًا */
- const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- const safeId=s=>/^[a-z0-9_-]+$/i.test(s)?s:'';
- const draw=list=>{
-  list=(list||[]).filter(s=>safeId(s.id)&&s.name);if(!list.length)return;
-  const home=list.filter(s=>s.home);
-  $('rail').innerHTML=(home.length?home:list).map(s=>`<a class="sec" href="sector.html#${s.id}"><img src="${esc(s.image||'img-'+s.id+'.webp')}" alt="" loading="lazy" width="1600" height="1200"><div><b>${esc(s.name)}</b><span class="arrow">←</span></div></a>`).join('');
-  $('allSec').innerHTML=list.map(s=>`<a href="sector.html#${s.id}">${esc(s.name)}<span class="arrow">←</span></a>`).join('');
-  $('secCount').textContent='('+list.length+')';
- };
- const fallback=window.GH_SECTORS?(window.GH_SECTORS.sectors||window.GH_SECTORS):null;
- if(Array.isArray(fallback))draw(fallback);
- fetch('sectors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>j&&draw(j.sectors||j)).catch(()=>{});
- const tg=$('secToggle');
- tg.addEventListener('click',()=>{const box=$('allSec'),open=box.hidden;box.hidden=!open;tg.setAttribute('aria-expanded',open);});
-})();
-</script>
 </body>
 </html>
