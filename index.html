@@ -503,13 +503,13 @@ textarea{min-height:110px;resize:vertical}
       <p class="lede">أخبرنا بما تحتاجه جهتك، ونعود إليك بتصوّر أولي ونطاق عمل مقترح.</p>
       <form id="f" novalidate>
         <div class="row"><label>الاسم الكامل *<input id="n" required autocomplete="name"></label><label>الجهة *<input id="o" required autocomplete="organization"></label></div>
-        <div class="row"><label>البريد الإلكتروني *<input id="e" type="email" required autocomplete="email" dir="ltr"></label><label>الهاتف أو واتساب<input id="ph" type="tel" autocomplete="tel" dir="ltr"></label></div>
+        <div class="row"><label>البريد الإلكتروني *<input id="e" type="email" required autocomplete="email" dir="ltr"></label><label>الهاتف<input id="ph" type="tel" autocomplete="tel" dir="ltr"></label></div>
         <div class="row"><label>المجال *<select id="t" required></select></label><label>عدد المشاركين التقريبي<input id="c" inputmode="numeric"></label></div>
         <label>التفاصيل والأهداف<textarea id="d"></textarea></label>
         <button class="btn p" type="submit">جهّز الطلب</button>
       </form>
       <div class="out" id="out" aria-live="polite"><b>طلبك جاهز. أرسله بإحدى الطريقتين:</b><pre id="msg"></pre>
-        <div class="acts"><a class="btn p" id="wa" href="#">إرسال عبر واتساب</a><a class="btn g" id="ml" href="#">إرسال بالبريد</a><button class="btn g" id="cp" type="button">نسخ النص</button></div></div>
+        <div class="acts"><a class="btn p" id="ml" href="#">إرسال بالبريد</a><button class="btn g" id="cp" type="button">نسخ النص</button></div></div>
     </div>
     <div>
       <h2>مكاتبنا</h2>
@@ -521,7 +521,7 @@ textarea{min-height:110px;resize:vertical}
         <div><b>تونس (شريك التنفيذ)</b><span>معهد التكنولوجيات الحديثة (INT)</span><span class="ltr">08, rue Ibn Al Jazzar – Lafayette – 1002 Tunis</span><span class="ltr">+216 71 781 515</span></div>
         <div><b>البريد الإلكتروني</b><span class="ltr">info@ghgroup.tr</span></div>
         <div><b>فيسبوك</b><a class="ltr" href="https://www.facebook.com/ghgrup" target="_blank" rel="noopener" style="color:inherit">facebook.com/ghgrup</a></div>
-      </div><style>.qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.qrb img{width:132px;height:132px;flex:none}.qrb b{display:block;margin-bottom:4px}.qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="رمز QR لصفحة التواصل"><span><b>امسح الرمز بهاتفك</b>تفتح صفحة التواصل: الأرقام والعناوين وواتساب والخريطة</span></div>
+      </div><style>.qrb{display:flex;gap:16px;align-items:center;margin-top:20px;padding:14px;border:1px solid var(--line,#ddd);border-radius:10px;background:#fff}.qrb img{width:132px;height:132px;flex:none}.qrb b{display:block;margin-bottom:4px}.qrb span{font-size:14.5px;color:var(--mute,#555)}</style><div class="qrb"><img src="qr-contact.png" width="132" height="132" alt="رمز QR لصفحة التواصل"><span><b>امسح الرمز بهاتفك</b>تفتح صفحة التواصل: الأرقام والعناوين والبريد والخريطة</span></div>
     </div>
   </div>
 </section>
@@ -667,7 +667,6 @@ $('f').addEventListener('submit',e=>{
  if(!ok)return;
  txt=`طلب برنامج تدريبي — GH Group\nالاسم: ${v('n')}\nالجهة: ${v('o')}\nالبريد: ${v('e')}\nالهاتف: ${v('ph')||'—'}\nالمجال: ${v('t')}\nعدد المشاركين: ${v('c')||'—'}\nالتفاصيل: ${v('d')||'—'}`;
  $('msg').textContent=txt;
- $('wa').href='https://wa.me/218944527000?text='+encodeURIComponent(txt);
  $('ml').href='mailto:info@ghgroup.tr?subject='+encodeURIComponent('طلب برنامج — '+v('o'))+'&body='+encodeURIComponent(txt);
  $('out').classList.add('show');$('out').scrollIntoView({block:'nearest'});
 });
@@ -676,5 +675,5 @@ $('yr').textContent=new Date().getFullYear();
 try{const rq=sessionStorage.getItem('gh_req');if(rq&&location.hash==='#contact'){$('d').value='أرغب في دورة: '+rq;sessionStorage.removeItem('gh_req')}}catch(_){}
 })();
 </script>
-<!--fab--><style>.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.fab .w{background:#25d366}.fab .c{background:#282446;border:1px solid #e4bd51}.fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.fab a span{display:none}.fab a{padding:13px}}@media print{.fab{display:none}}</style><div class="fab"><a class="w" href="https://wa.me/218944527000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20GH%20Group." target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span>واتساب</span></a><a class="c" href="tel:+218944527000" aria-label="اتصال"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>اتصال</span></a></div><!--/fab--></body>
+<!--fab--><style>.fab{position:fixed;inset-inline-end:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px}.fab a{display:flex;align-items:center;gap:8px;text-decoration:none;font:600 14px/1 system-ui,sans-serif;color:#fff;padding:12px 16px;border-radius:30px;box-shadow:0 6px 18px #0004}.fab .w{background:#1C4266;border:1px solid #e4bd51}.fab .c{background:#282446;border:1px solid #e4bd51}.fab svg{width:20px;height:20px;fill:currentColor;flex:none}@media(max-width:600px){.fab a span{display:none}.fab a{padding:13px}}@media print{.fab{display:none}}</style><div class="fab"><a class="w" href="mailto:info@ghgroup.tr?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20GH%20Group" aria-label="البريد"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>البريد</span></a><a class="c" href="tel:+218944527000" aria-label="اتصال"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>اتصال</span></a></div><!--/fab--></body>
 </html>
