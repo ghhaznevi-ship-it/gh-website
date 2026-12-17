@@ -66,6 +66,19 @@ if(cine){
  var slides=$$('.slide',cine),dots=$$('.dots button',cine),th=$('.theme .t',cine),i=0,target=0,timer=null,dur=6000,N=slides.length,serial=0,pending=false;
  var pb=$('.pause',cine),userPaused=Boolean(reduce),hovered=false,focused=false;
  var pv=$('.nav-p',cine),nx=$('.nav-n',cine);
+ // The headline and description belong to the very same active slide as its photograph.
+ var heroTitle=$('h1',cine),heroCopy=$('.sub',cine),heroKicker=$('.en',cine);
+ var originalCopy=heroCopy&&heroCopy.textContent,originalKicker=heroKicker&&heroKicker.textContent;
+ var paintHero=function(n,d){
+  if(!heroTitle||!d||!d.hasAttribute('data-hero-first'))return;
+  var first=d.getAttribute('data-hero-first'),second=d.getAttribute('data-hero-second');
+  var accent=D.createElement('span');accent.textContent=second||'';
+  heroTitle.textContent=first+' ';heroTitle.appendChild(accent);
+  var caption=th&&$('span',th),themeCode=th&&$('i',th);
+  if(heroCopy)heroCopy.textContent=n===0?originalCopy:(caption?caption.textContent:originalCopy);
+  if(heroKicker)heroKicker.textContent=n===0?originalKicker:(themeCode?themeCode.textContent.replace(/^\s*\d+\s*·\s*/,''):originalKicker);
+  cine.classList.toggle('hero-topic',n!==0);
+ };
  cine.style.setProperty('--dur',dur/1000+'s');
  var wrapIndex=function(n){return (n%N+N)%N};
  var load=function(n){var im=$('img',slides[n]);if(im&&im.dataset.src){im.src=im.dataset.src;im.removeAttribute('data-src')}return im};
@@ -84,6 +97,7 @@ if(cine){
    th.setAttribute('aria-live',manual?'polite':'off');
    th.innerHTML=dots[n].getAttribute('data-theme')||'';
   }
+  paintHero(n,dots[n]);
   resetProgress();if(N>1)load(wrapIndex(n+1));arm();
  };
  var cshow=function(n,manual){

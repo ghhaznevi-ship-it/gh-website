@@ -806,3 +806,12 @@ body[data-gate=specialized]{--ac:#f07a62;--ac2:#b8432c;--acs:#f07a6226;--tint:#1
  .js .rise{opacity:1;transform:none;transition:none}
  .top{background:#14122aed}
 }
+
+/* The slide's description now lives in the main hero; keep the controls compact. */
+.cine.hero-topic .theme .t>span{display:none}
+.cine.hero-topic h1{max-width:min(100%,17ch);overflow-wrap:break-word}
+html[dir=ltr] .cine.hero-topic h1{max-width:min(100%,20ch);font-size:clamp(40px,5.7vw,82px);line-height:1.12}
+@media(max-width:760px){
+ .cine.hero-topic h1,html[dir=ltr] .cine.hero-topic h1{font-size:clamp(30px,8.4vw,48px);max-width:100%;line-height:1.16}
+ .cine.hero-topic .theme .t{min-block-size:0}
+}
