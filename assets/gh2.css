@@ -733,3 +733,64 @@ body[data-gate=specialized]{--ac:#f07a62;--ac2:#b8432c;--acs:#f07a6226;--tint:#1
 .psheet>div{background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--ac,var(--gold));border-radius:12px;padding:18px 20px}
 .psheet dt{font:700 14px/1.4 var(--kufi);color:var(--ac2,var(--navy));margin-bottom:6px}
 .psheet dd{margin:0;color:var(--ink);line-height:1.75}
+
+/* 2027 review: mobile menu and carousel controls. Preserve the existing identity. */
+.cine.auto-suspended .dots button.on span::after{animation-play-state:paused}
+.cine.paused .slide.on img{animation-play-state:paused}
+.theme .t{flex:1;min-width:0;overflow-wrap:anywhere}
+.theme .t i{display:inline-block;unicode-bidi:isolate}
+.theme .nav-p,.theme .nav-n,.theme .pause{width:44px;height:44px;flex:none}
+.theme .pause:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:1180px){
+ .sheet{height:100vh;height:100dvh;inset-block-end:auto;overscroll-behavior:contain;padding-bottom:max(40px,env(safe-area-inset-bottom))}
+ .sheet .langs2 a{min-height:44px;min-width:44px;text-align:center}
+ .top .bar{gap:12px}
+}
+@media(max-width:760px){
+ .cine{min-height:100vh;min-height:100svh}
+ .cine .wrap{padding-top:116px;padding-bottom:20px}
+ .cine h1,html[dir=ltr] .cine h1{font-size:clamp(32px,8.8vw,50px);max-width:100%;overflow-wrap:break-word}
+ .cine .sub{font-size:16px;line-height:1.65}
+ .cine .cta{gap:9px;margin-top:22px}
+ .cine .cta .btn{min-height:48px;white-space:normal;text-align:center;padding:8px 18px}
+ .theme{gap:8px;margin-top:20px;align-items:center}
+ .theme .t{flex:0 0 100%;line-height:1.55}
+ .theme .t i{display:block;margin-bottom:4px}
+ .theme .t b{display:block;margin-bottom:2px}
+ .dots{gap:6px;margin-top:12px}
+ .dots button{min-height:30px;padding:8px 0}
+ .dots button span{height:4px}
+}
+@media(max-width:360px){
+ .brand{gap:8px}.brand img{width:44px;height:44px}.brand b{font-size:17px}.brand small{font-size:9.5px;letter-spacing:.06em}
+}
+@media(prefers-reduced-motion:reduce){
+ .cine .slide{transition:none!important}
+ .cine .slide.on img{animation:none!important;transform:none}
+}
+/* Longer localized headlines need more horizontal room on large screens. */
+@media(min-width:761px){
+ html[lang=ku] .cine h1,html[lang=tr] .cine h1{
+  font-size:clamp(42px,6vw,82px);max-width:min(100%,850px);line-height:1.16;
+ }
+}
+/* Put language switching within reach of every mobile visitor. */
+.cine .slide{transition-duration:.85s}
+@media(max-width:1180px){
+ .sheet{display:flex;flex-direction:column}
+ .sheet>*{flex-shrink:0}
+ .sheet .langs2{order:-1;margin-top:8px;margin-bottom:6px}
+ .sheet .row>img{flex:none}
+}
+@media(max-width:760px){
+ html[lang=en] .cine .en{display:none}
+ .cine .theme .t{min-block-size:92px}
+}
+@media(max-width:360px){
+ .cine .theme .t{min-block-size:112px}
+}
+@media(prefers-reduced-motion:reduce){.cine .slide{transition:none!important}}
+@media(max-width:1180px){
+ .sheet{pointer-events:none}
+ .top.open .sheet{pointer-events:auto}
+}
