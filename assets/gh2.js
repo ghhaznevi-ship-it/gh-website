@@ -21,7 +21,8 @@ if(top){
  var onScroll=function(){top.classList.toggle('solid',solidAlways||scrollY>30)};
  onScroll();addEventListener('scroll',onScroll,{passive:true});
  var bg=$('.burger',top);
- if(bg)bg.addEventListener('click',function(){var o=top.classList.toggle('open');bg.setAttribute('aria-expanded',o);D.body.classList.toggle('lock',o)});
+ var setMobile=function(on){top.classList.toggle('open',on);D.body.classList.toggle('lock',on);if(bg)bg.setAttribute('aria-expanded',String(on))};
+ if(bg)bg.addEventListener('click',function(){setMobile(!top.classList.contains('open'))});
  $$('.mm',top).forEach(function(m){
   var b=$('button',m),t;
   var set=function(on){m.classList.toggle('on',on);b.setAttribute('aria-expanded',on)};
@@ -31,10 +32,10 @@ if(top){
    m.addEventListener('mouseleave',function(){t=setTimeout(function(){set(false)},180)});
   }
   D.addEventListener('click',function(e){if(!m.contains(e.target))set(false)});
-  D.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);b.focus&&m.classList.contains('on')&&b.focus()}});
+  D.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('on')){clearTimeout(t);var restore=m.contains(D.activeElement);set(false);if(restore&&b.focus)b.focus()}});
  });
- D.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('open')){top.classList.remove('open');D.body.classList.remove('lock')}});
- $$('.sheet a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('open');D.body.classList.remove('lock')})});
+ D.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('open')){setMobile(false);if(bg&&bg.focus)bg.focus()}});
+ $('.sheet a').forEach(function(a){a.addEventListener('click',function(){setMobile(false)})});
 }
 /* الصفحات الداخلية المنقولة: تكفيها الترويسة والتذييل، ولسكربتاتها القديمة عملها الخاص */
 if(D.body.hasAttribute('data-legacy')){$$('.foot [data-year]').forEach(function(y){y.textContent=new Date().getFullYear()});return}
