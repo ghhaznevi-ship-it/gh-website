@@ -794,3 +794,15 @@ body[data-gate=specialized]{--ac:#f07a62;--ac2:#b8432c;--acs:#f07a6226;--tint:#1
  .sheet{pointer-events:none}
  .top.open .sheet{pointer-events:auto}
 }
+
+/* Keep long calls to action inside narrow mobile cards. */
+@media(max-width:360px){
+ .btn{max-width:100%;white-space:normal;text-align:center;padding-block:8px;padding-inline:16px}
+ .btn .arrow{flex-shrink:0}
+}
+
+/* On phones, content and navigation must be readable even during fast scrolling. */
+@media(max-width:760px){
+ .js .rise{opacity:1;transform:none;transition:none}
+ .top{background:#14122aed}
+}
