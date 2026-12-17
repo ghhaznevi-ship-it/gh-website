@@ -11,6 +11,11 @@ var T={
  ar:{all:'كل المجالات',allk:'كل الأنواع',res:' نتيجة',none:'لا توجد دورة مطابقة. اطلب برنامجًا مخصصًا ونصمّمه لجهتك.',req:'request.html',more:'عرض المزيد',hrs:' ساعة',crs:' دورة',secs:'كل القطاعات',close:'إخفاء القطاعات',ready:'طلبك جاهز. أرسله بالبريد أو انسخ النص.',copied:'تم النسخ',subj:'طلب برنامج / عرض — ',areaN:' مجالًا تخصصيًا',grp:'القطاعات',fld:'المجالات'},
  en:{all:'All fields',allk:'All types',res:' results',none:'No matching course. Request a custom program and we will design it for your organization.',req:'request-en.html',more:'Show more',hrs:' h',crs:' courses',secs:'All sectors',close:'Hide sectors',ready:'Your request is ready. Send it by email or copy the text.',copied:'Copied',subj:'Program / proposal request — ',areaN:' specialist areas',grp:'Sectors',fld:'Fields'}
 }[EN?'en':'ar'];
+// Keep the separate training service in the visitor's supported language.
+if(L==='en'||L==='tr')$$('a[href^="https://training.ghgroup.tr/"]').forEach(function(a){
+ var u=new URL(a.href);if(u.origin==='https://training.ghgroup.tr'){u.searchParams.set('lang','en');a.href=u.href}
+});
+var normalizeSearch=function(t){return String(t||'').normalize('NFKD').replace(/\p{M}/gu,'').replace(/ـ/g,'').replace(/ى/g,'ي').toLowerCase().trim()};
 H.classList.add('js');
 requestAnimationFrame(function(){H.classList.add('load')});
 
@@ -261,8 +266,8 @@ $$('.hx-find').forEach(function(f){f.addEventListener('submit',function(e){
 /* التصفية والبحث: مستكشف التخصصات ودليل الجامعات */
 $$('[data-flt]').forEach(function(box){
  var items=$$('[data-item]',box),q=$('[data-xq]',box),cnt=$('[data-fcount]',box),emp=$('.xempty',box),st={};
- var run=function(){var t=q?q.value.trim().toLowerCase():'',n=0;
-  items.forEach(function(it){var ok=(!t||(it.getAttribute('data-s')||'').indexOf(t)>=0);
+ var run=function(){var t=normalizeSearch(q&&q.value),words=t?t.split(/\s+/):[],n=0;
+  items.forEach(function(it){var hay=normalizeSearch(it.getAttribute('data-s'));var ok=words.every(function(w){return hay.indexOf(w)>=0});
    Object.keys(st).forEach(function(g){var v=st[g];if(v&&((it.getAttribute('data-'+g)||'').split(' ').indexOf(v)<0))ok=false});
    it.hidden=!ok;if(ok)n++});
   if(cnt)cnt.textContent=EN?(n+' of '+items.length+' shown'):('يظهر '+n+' من '+items.length);

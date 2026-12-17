@@ -167,6 +167,7 @@ def page(title, desc, img, body, cur=''):
 {head_css}
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 {CSS}
+<link rel="stylesheet" href="assets/magazine-search.css"><script src="assets/magazine-search.js" defer></script>
 </head>
 <body>
 {nav(cur)}
@@ -266,7 +267,7 @@ idx = f"""
 <section class="band"><div class="wrap">
 <span class="k">في هذا العدد</span>
 <h2 style="margin-top:6px">افتتاحية وستة عشر ملفًا لليبيا التي نريد</h2>
-<div class="toc">{toc}</div>
+<div class="issue-search" data-issue-search hidden><label for="issue-query">ابحث في مقالات العدد</label><div class="issue-search-row"><input id="issue-query" type="search" placeholder="العنوان أو الموضوع"><button type="button" data-clear-issue>مسح البحث</button></div><p role="status" aria-live="polite" data-issue-count></p></div><div class="toc">{toc}</div>
 <p style="margin-top:26px"><a class="btn g" href="mag-news.html">أخبار وتقارير اقتصادية من ليبيا ←</a></p>
 </div></section>
 <section class="band" id="next"><div class="wrap">

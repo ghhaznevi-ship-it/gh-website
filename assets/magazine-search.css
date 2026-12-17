@@ -1,0 +1,10 @@
+.issue-search[hidden],.toc .it[hidden]{display:none!important}
+.issue-search{margin:20px 0 24px;max-width:680px}
+.issue-search label{display:block;font-weight:700;margin-bottom:8px}
+.issue-search-row{display:flex;gap:8px;align-items:stretch}
+.issue-search input{flex:1;min-width:0;border:1px solid #a6a0b2;border-radius:6px;padding:10px 12px;font:inherit;color:#171326;background:#fff}
+.issue-search button{border:1px solid #b8922a;border-radius:6px;padding:8px 12px;color:#171326;background:#f6e6b9;font:inherit;cursor:pointer}
+.issue-search button:disabled{opacity:.55;cursor:default}
+.issue-search input:focus-visible,.issue-search button:focus-visible{outline:3px solid #b8922a;outline-offset:2px}
+.issue-search p{margin:8px 0 0;font-size:.9em}
+@media(max-width:360px){.issue-search-row{flex-wrap:wrap}.issue-search input{flex-basis:100%}}
